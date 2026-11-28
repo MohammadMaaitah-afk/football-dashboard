@@ -54,103 +54,6 @@
   }
  },
  {
-  "league": "الدوري الإيطالي",
-  "type": "top",
-  "en": "Serie A",
-  "id": 1550214,
-  "kickoff": "2026-11-28T20:00:00+03:00",
-  "home": "Torino",
-  "away": "Lazio",
-  "p": [
-   0.2724106524827863,
-   0.2827352544719297,
-   0.44485409304528395
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "R. Belghali",
-    "A. Ismajli",
-    "F. Israel",
-    "C. Biraghi"
-   ],
-   "away": [
-    "A. Furlanetto",
-    "A. Marusic",
-    "J. Sutalo",
-    "N. Tavares",
-    "K. Taylor"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Lucas Perri",
-     "N. Patterson",
-     "Saúl Coco",
-     "P. Comuzzo",
-     "A. Cacciamani",
-     "C. Casadei",
-     "R. Mandragora",
-     "G. Gineitis",
-     "N. Vlašić",
-     "C. Adams",
-     "G. Simeone"
-    ]
-   },
-   "away": {
-    "formation": "4-3-3",
-    "xi": [
-     "C. Mandas",
-     "R. Floriani Mussolini",
-     "D. Doekhi",
-     "O. Provstgaard",
-     "Pedraza",
-     "F. Dele-Bashiru",
-     "R. Belahyane",
-     "D. Frattesi",
-     "G. Isaksen",
-     "T. Noslin",
-     "M. Zaccagni"
-    ]
-   }
-  },
-  "ou": [
-   0.502577319587629,
-   0.4974226804123712
-  ],
-  "btts": [
-   0.5533414398504715,
-   0.4466585601495285
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 3.56,
-    "edge": -0.030218077161280776
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.68,
-    "edge": 0.04046573645670137
-   },
-   {
-    "book": "1xBet",
-    "odd": 2.22,
-    "edge": -0.01242391343946958
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 86,
-   "gh": 1,
-   "ga": 2,
-   "at": "2026-11-28T18:45:43.004230+00:00"
-  }
- },
- {
   "league": "الدوري الإنجليزي",
   "type": "top",
   "en": "Premier League",
@@ -233,10 +136,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 58,
+   "min": 73,
    "gh": 2,
    "ga": 2,
-   "at": "2026-11-28T18:45:43.004230+00:00"
+   "at": "2026-11-28T19:01:11.584690+00:00"
   }
  },
  {
@@ -329,10 +232,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 56,
+   "min": 71,
    "gh": 2,
    "ga": 3,
-   "at": "2026-11-28T18:45:43.004230+00:00"
+   "at": "2026-11-28T19:01:11.584690+00:00"
   }
  },
  {
@@ -418,10 +321,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 55,
+   "min": 70,
    "gh": 2,
-   "ga": 1,
-   "at": "2026-11-28T18:45:43.004230+00:00"
+   "ga": 2,
+   "at": "2026-11-28T19:01:11.584690+00:00"
   }
  },
  {
@@ -504,10 +407,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 54,
+   "min": 70,
    "gh": 1,
    "ga": 1,
-   "at": "2026-11-28T18:45:43.004230+00:00"
+   "at": "2026-11-28T19:01:11.584690+00:00"
   }
  },
  {
