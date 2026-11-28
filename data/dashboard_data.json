@@ -1,199 +1,5 @@
 [
  {
-  "league": "الدوري الإنجليزي",
-  "type": "top",
-  "en": "Premier League",
-  "id": 1557483,
-  "kickoff": "2026-11-28T18:00:00+03:00",
-  "home": "Leeds",
-  "away": "Coventry",
-  "p": [
-   0.6430274865659746,
-   0.21625200550437004,
-   0.14072050792965532
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "M. Joseph"
-   ],
-   "away": [
-    "A. Amenda",
-    "T. Awoniyi",
-    "J. Eccles",
-    "L. Woolfenden",
-    "H. Wright"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "J. Trafford",
-     "J. Justin",
-     "N. Elvedi",
-     "T. Muharemović",
-     "J. Bogle",
-     "E. Ampadu",
-     "A. Tanaka",
-     "G. Gudmundsson",
-     "S. Longstaff",
-     "N. Okafor",
-     "D. Calvert-Lewin"
-    ]
-   },
-   "away": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "C. Rushworth",
-     "B. Thomas",
-     "E. Pinnock",
-     "S. Mfuni",
-     "M. van Ewijk",
-     "F. Onyeka",
-     "G. Hamer",
-     "J. Dasilva",
-     "T. Sakamoto",
-     "J. Rudoni",
-     "S. Cherif"
-    ]
-   }
-  },
-  "ou": [
-   0.5535714285714286,
-   0.44642857142857145
-  ],
-  "btts": [
-   0.5189764443220082,
-   0.4810235556779919
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 1.53,
-    "edge": -0.01616794555405876
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.72,
-    "edge": 0.020709465980626618
-   },
-   {
-    "book": "Betfair",
-    "odd": 7.0,
-    "edge": -0.014956444492412735
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 89,
-   "gh": 3,
-   "ga": 0,
-   "at": "2026-11-28T16:45:42.346019+00:00"
-  }
- },
- {
-  "league": "الدوري الإنجليزي",
-  "type": "top",
-  "en": "Premier League",
-  "id": 1557484,
-  "kickoff": "2026-11-28T18:00:00+03:00",
-  "home": "Manchester United",
-  "away": "Brentford",
-  "p": [
-   0.41555215896064196,
-   0.2548719908291937,
-   0.3295758502101643
-  ],
-  "source": "متوسط 1 شركات",
-  "out": {
-   "home": [
-    "C. Baleba",
-    "M. Rashford",
-    "B. Sesko",
-    "M. Ugarte",
-    "A. Diallo",
-    "B. Fernandes"
-   ],
-   "away": [
-    "N. Collins",
-    "J. Dasilva",
-    "K. Furo",
-    "R. Henry",
-    "A. Hickey",
-    "I. Thiago"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "S. Lammens",
-     "L. Yoro",
-     "H. Maguire",
-     "Lisandro Martínez",
-     "Diogo Dalot",
-     "Y. Tielemans",
-     "K. Mainoo",
-     "A. Diallo",
-     "Bruno Fernandes",
-     "P. Dorgu",
-     "J. Zirkzee"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "C. Kelleher",
-     "M. Kayode",
-     "K. Ajer",
-     "S. van den Berg",
-     "K. Lewis-Potter",
-     "M. Sangaré",
-     "V. Janelt",
-     "D. Ouattara",
-     "M. Damsgaard",
-     "J. Anthony",
-     "C. Wilson"
-    ]
-   }
-  },
-  "ou": [
-   0.6025316455696202,
-   0.39746835443037976
-  ],
-  "btts": [
-   0.625,
-   0.375
-  ],
-  "best": [
-   {
-    "book": "Bet365",
-    "odd": 2.3,
-    "edge": -0.04423003439052353
-   },
-   {
-    "book": "Bet365",
-    "odd": 3.75,
-    "edge": -0.04423003439052364
-   },
-   {
-    "book": "Bet365",
-    "odd": 2.9,
-    "edge": -0.04423003439052364
-   }
-  ],
-  "nbooks": 1,
-  "live": {
-   "st": "2H",
-   "min": 88,
-   "gh": 0,
-   "ga": 3,
-   "at": "2026-11-28T16:45:42.346019+00:00"
-  }
- },
- {
   "league": "الدوري الإسباني",
   "type": "top",
   "en": "La Liga",
@@ -284,10 +90,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 70,
-   "gh": 2,
+   "min": 85,
+   "gh": 3,
    "ga": 4,
-   "at": "2026-11-28T16:45:42.346019+00:00"
+   "at": "2026-11-28T17:01:16.150706+00:00"
   }
  },
  {
@@ -370,10 +176,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 57,
+   "min": 73,
    "gh": 1,
-   "ga": 0,
-   "at": "2026-11-28T16:45:42.346019+00:00"
+   "ga": 1,
+   "at": "2026-11-28T17:01:16.150706+00:00"
   }
  },
  {
@@ -517,10 +323,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 31,
+   "min": 45,
    "gh": 1,
-   "ga": 0,
-   "at": "2026-11-28T16:45:42.346019+00:00"
+   "ga": 1,
+   "at": "2026-11-28T17:01:16.150706+00:00"
   }
  },
  {
@@ -603,10 +409,10 @@
   "nbooks": 8,
   "live": {
    "st": "1H",
-   "min": 9,
+   "min": 25,
    "gh": 0,
    "ga": 0,
-   "at": "2026-11-28T16:45:42.346019+00:00"
+   "at": "2026-11-28T17:01:16.150706+00:00"
   }
  },
  {
@@ -656,10 +462,10 @@
   "nbooks": 8,
   "live": {
    "st": "1H",
-   "min": 16,
+   "min": 31,
    "gh": 0,
-   "ga": 2,
-   "at": "2026-11-28T16:45:42.346019+00:00"
+   "ga": 3,
+   "at": "2026-11-28T17:01:16.150706+00:00"
   }
  },
  {
@@ -781,7 +587,40 @@
     "M. Ruggeri"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "C. Walton",
+     "A. Ouattara",
+     "I. Diop",
+     "D. O&apos;Shea",
+     "L. Davis",
+     "S. Lukić",
+     "E. Palacios",
+     "A. Fatawu",
+     "J. Enciso",
+     "J. Clarke",
+     "Emersonn"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Z. Suzuki",
+     "T. Harwood-Bellis",
+     "V. Lindelöf",
+     "Pau Torres",
+     "I. Maatsen",
+     "B. Kamara",
+     "João Gomes",
+     "Alysson Edward",
+     "J.  McGinn",
+     "J. Manzambi",
+     "N. Jackson"
+    ]
+   }
+  },
   "ou": [
    0.5885286783042394,
    0.4114713216957606
@@ -845,7 +684,40 @@
     "A. Sorloth"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "M. Dituro",
+     "Buba Sangaré",
+     "F. Redondo",
+     "Víctor Chust",
+     "R. Revivo",
+     "Martim Neto",
+     "J. Morcillo",
+     "Gonzalo Villar",
+     "L. Cepeda",
+     "Fer Niño",
+     "Germán Valera"
+    ]
+   },
+   "away": {
+    "formation": "4-4-2",
+    "xi": [
+     "J. Oblak",
+     "Marcos Llorente",
+     "Marc Pubill",
+     "D. Hancko",
+     "Álex Grimaldo",
+     "G. Simeone",
+     "Pablo Barrios",
+     "M. Hjulmand",
+     "Álex Baena",
+     "Lee Kang-In",
+     "J. Álvarez"
+    ]
+   }
+  },
   "ou": [
    0.5535714285714286,
    0.44642857142857145
@@ -902,7 +774,40 @@
     "C. Uzun"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "D. Seimen",
+     "R. Hendriks",
+     "J. Chabot",
+     "L. Jaquez",
+     "J. Leweling",
+     "G. Prömel",
+     "A. Karazor",
+     "M. Mittelstädt",
+     "D. Undav",
+     "N. Nartey",
+     "E. Demirović"
+    ]
+   },
+   "away": {
+    "formation": "4-4-2",
+    "xi": [
+     "N. Atubolu",
+     "A. Knauff",
+     "R. Koch",
+     "L. Brassier",
+     "Elias Baum",
+     "R. Dōan",
+     "R. Onyedika",
+     "M. Götze",
+     "F. Chaïbi",
+     "Y. Ebnoutalib",
+     "J. Burkardt"
+    ]
+   }
+  },
   "ou": [
    0.7342276618819096,
    0.2657723381180905
@@ -956,7 +861,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "É. Mendy",
+     "Saeed Baattia",
+     "M. Demiral",
+     "Mohammed Bakor",
+     "Saad Yaslam",
+     "V. Atangana Edoa",
+     "Ziyad Al Johani",
+     "E. Spertsyan",
+     "Trincão",
+     "I. Toney",
+     "Galeno"
+    ]
+   },
+   "away": {
+    "formation": "5-4-1",
+    "xi": [
+     "Mailson",
+     "Mohammed Bassam Al Hurayji",
+     "Ibrahim Mahnashi",
+     "Z. Belaïd",
+     "Muteb Al Mufarrij",
+     "M. Petkov",
+     "Mohammed Al Kuwaykibi",
+     "A. El Mahdioui",
+     "Faris Al Ghamdi",
+     "N. Bajrami",
+     "A. Hamed Allah"
+    ]
+   }
+  },
   "ou": [
    0.5852417302798981,
    0.41475826972010177
@@ -1927,9 +1865,9 @@
   "home": "Al Karkh",
   "away": "Al Zawra'a",
   "p": [
-   0.23477961090157154,
-   0.27485110499130705,
-   0.49036928410712144
+   0.24117579978783804,
+   0.2749450249857466,
+   0.4838791752264153
   ],
   "source": "متوسط 4 شركات",
   "out": {
@@ -1938,36 +1876,36 @@
   },
   "lineups": null,
   "ou": [
-   0.4539591823757636,
-   0.5460408176242364
+   0.45924410045405484,
+   0.5407558995459452
   ],
   "btts": [
-   0.48836347576129585,
-   0.5116365242387041
+   0.5020435967302452,
+   0.49795640326975477
   ],
   "best": [
    {
-    "book": "1xBet",
-    "odd": 3.92,
-    "edge": -0.07966392526583954
+    "book": "Betano",
+    "odd": 3.8,
+    "edge": -0.0835319608062155
    },
    {
     "book": "Bet365",
     "odd": 3.3,
-    "edge": -0.09299135352868682
+    "edge": -0.0926814175470363
    },
    {
-    "book": "Betano",
+    "book": "1xBet",
     "odd": 1.87,
-    "edge": -0.0830094387196828
+    "edge": -0.09514594232660334
    }
   ],
   "nbooks": 4,
   "move": {
    "diff": [
-    0.0008936558515388326,
-    0.00014943712212522886,
-    -0.0010430929736640615
+    0.007289844737805334,
+    0.00024335711656475745,
+    -0.007533201854370175
    ],
    "since": "28/11 13:01"
   }
