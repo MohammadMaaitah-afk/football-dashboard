@@ -54,201 +54,6 @@
   }
  },
  {
-  "league": "الدوري الفرنسي",
-  "type": "top",
-  "en": "Ligue 1",
-  "id": 1552831,
-  "kickoff": "2026-11-28T22:45:00+03:00",
-  "home": "Le Havre",
-  "away": "Strasbourg",
-  "p": [
-   0.2853945767425691,
-   0.27494350773509474,
-   0.43966191552233613
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "E. Koffi",
-    "F. Mambimbi",
-    "D. Mosengo",
-    "L. Mpasi-Nzau",
-    "T. Pembele",
-    "S. Zagadou"
-   ],
-   "away": [
-    "F. Balde",
-    "D. Essugo",
-    "J. Mitchell",
-    "Oso",
-    "J. Panichelli"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "A. Bodart",
-     "A. Seko",
-     "J. Mwanga",
-     "A. Touba",
-     "D. Ouziad",
-     "K. Mizuta",
-     "A. Richardson",
-     "E. Jelert",
-     "Hakim Dongopandji",
-     "M. Samatta",
-     "J. Maja"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "F. Jörgensen",
-     "L. Høgsberg",
-     "I. Doukouré",
-     "Abdoul Karim Coulibaly",
-     "M. Del Blanco",
-     "S. El Mourabet",
-     "P. Diop",
-     "Gessime Yassine",
-     "S. Nanasi",
-     "M. Godo",
-     "C. Harder"
-    ]
-   }
-  },
-  "ou": [
-   0.5421994884910486,
-   0.45780051150895135
-  ],
-  "btts": [
-   0.5814461123969151,
-   0.418553887603085
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 3.42,
-    "edge": -0.023950547540413814
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.78,
-    "edge": 0.039286459238658145
-   },
-   {
-    "book": "1xBet",
-    "odd": 2.23,
-    "edge": -0.019553928385190433
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 1,
-   "ga": 3,
-   "at": "2026-11-28T21:45:41.708453+00:00"
-  }
- },
- {
-  "league": "الدوري الإسباني",
-  "type": "top",
-  "en": "La Liga",
-  "id": 1570470,
-  "kickoff": "2026-11-28T23:00:00+03:00",
-  "home": "Real Madrid",
-  "away": "Alaves",
-  "p": [
-   0.8536760445668169,
-   0.09790650812939349,
-   0.04841744730378961
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "T. Alexander-Arnold",
-    "R. Asencio",
-    "Endrick",
-    "Rodrygo"
-   ],
-   "away": [
-    "F. Garces",
-    "H. Novoa Ramos",
-    "C. Protesoni",
-    "M. Rodriguez"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "T. Courtois",
-     "F. Valverde",
-     "I. Konaté",
-     "D. Huijsen",
-     "Marc Cucurella",
-     "A. Güler",
-     "A. Tchouaméni",
-     "Brahim Díaz",
-     "J. Bellingham",
-     "Vinícius Júnior",
-     "Kylian Mbappé"
-    ]
-   },
-   "away": {
-    "formation": "5-3-2",
-    "xi": [
-     "Sivera",
-     "Angel Pérez",
-     "N. Tenaglia",
-     "V. Koski",
-     "Jonny",
-     "A. Rebbach",
-     "Pablo Ibáñez",
-     "Antonio Blanco",
-     "Denis Suárez",
-     "Toni Martínez",
-     "M. Díaz"
-    ]
-   }
-  },
-  "ou": [
-   0.726890756302521,
-   0.273109243697479
-  ],
-  "btts": [
-   0.49350953020268434,
-   0.5064904697973157
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 1.2,
-    "edge": 0.02441125348018014
-   },
-   {
-    "book": "Bet365",
-    "odd": 10.0,
-    "edge": -0.02093491870606512
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 20.1,
-    "edge": -0.026809309193828845
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 87,
-   "gh": 1,
-   "ga": 2,
-   "at": "2026-11-28T21:45:41.708453+00:00"
-  }
- },
- {
   "league": "الدوري الإيطالي",
   "type": "top",
   "en": "Serie A",
@@ -2287,9 +2092,9 @@
   "home": "Cagliari",
   "away": "AC Milan",
   "p": [
-   0.19022848822636473,
-   0.24464828359238805,
-   0.5651232281812473
+   0.19104107349251542,
+   0.2458320412708257,
+   0.563126885236659
   ],
   "source": "Pinnacle",
   "out": {
@@ -2326,26 +2131,26 @@
   "best": [
    {
     "book": "Pinnacle",
-    "odd": 5.08,
-    "edge": -0.03363927981006709
+    "odd": 5.07,
+    "edge": -0.031421757392946725
    },
    {
     "book": "1xBet",
     "odd": 4.03,
-    "edge": -0.014067417122676118
+    "edge": -0.009296873678572348
    },
    {
     "book": "1xBet",
     "odd": 1.77,
-    "edge": 0.0002681138808076078
+    "edge": -0.0032654131311136148
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    0.00011804617599142642,
-    -0.0004687330613927787,
-    0.0003506868854014078
+    0.0009306314421421158,
+    0.0007150246170448682,
+    -0.001645656059186873
    ],
    "since": "27/11 00:01"
   }
@@ -2367,7 +2172,6 @@
   "out": {
    "home": [
     "A. Calatrava",
-    "E. Exposito",
     "K. Garcia",
     "U. Gonzalez",
     "C. Riedel"
@@ -2387,8 +2191,8 @@
    0.6117936117936118
   ],
   "btts": [
-   0.44945993554449054,
-   0.5505400644555094
+   0.45169863700619267,
+   0.5483013629938073
   ],
   "best": [
    {
@@ -2403,8 +2207,8 @@
    },
    {
     "book": "Betfair",
-    "odd": 4.5,
-    "edge": 0.0342419525901847
+    "odd": 4.4,
+    "edge": 0.011258798088180644
    }
   ],
   "nbooks": 9,
