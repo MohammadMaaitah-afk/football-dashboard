@@ -54,366 +54,6 @@
   }
  },
  {
-  "league": "الدوري الإنجليزي",
-  "type": "top",
-  "en": "Premier League",
-  "id": 1557482,
-  "kickoff": "2026-11-28T20:30:00+03:00",
-  "home": "Ipswich",
-  "away": "Aston Villa",
-  "p": [
-   0.27800808065233923,
-   0.2595235008217316,
-   0.46246841852592924
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": [
-    "A. Onana",
-    "M. Ruggeri"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "C. Walton",
-     "A. Ouattara",
-     "I. Diop",
-     "D. O&apos;Shea",
-     "L. Davis",
-     "S. Lukić",
-     "E. Palacios",
-     "A. Fatawu",
-     "J. Enciso",
-     "J. Clarke",
-     "Emersonn"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Z. Suzuki",
-     "T. Harwood-Bellis",
-     "V. Lindelöf",
-     "Pau Torres",
-     "I. Maatsen",
-     "B. Kamara",
-     "João Gomes",
-     "Alysson Edward",
-     "J.  McGinn",
-     "J. Manzambi",
-     "N. Jackson"
-    ]
-   }
-  },
-  "ou": [
-   0.5885286783042394,
-   0.4114713216957606
-  ],
-  "btts": [
-   0.6274493257817103,
-   0.37255067421828963
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 3.54,
-    "edge": -0.01585139449071915
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.03,
-    "edge": 0.04587970831157828
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 2.11,
-    "edge": -0.02419163691028936
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 87,
-   "gh": 2,
-   "ga": 2,
-   "at": "2026-11-28T19:15:44.188928+00:00"
-  }
- },
- {
-  "league": "الدوري الإسباني",
-  "type": "top",
-  "en": "La Liga",
-  "id": 1570466,
-  "kickoff": "2026-11-28T20:30:00+03:00",
-  "home": "Elche",
-  "away": "Atletico Madrid",
-  "p": [
-   0.14616137507083124,
-   0.21630578498205605,
-   0.6375328399471126
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "A. Boayar",
-    "T. Lemar",
-    "R. Sanchez",
-    "Y. Santiago",
-    "M. Aguado"
-   ],
-   "away": [
-    "A. Lookman",
-    "C. Romero",
-    "A. Sorloth"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "M. Dituro",
-     "Buba Sangaré",
-     "F. Redondo",
-     "Víctor Chust",
-     "R. Revivo",
-     "Martim Neto",
-     "J. Morcillo",
-     "Gonzalo Villar",
-     "L. Cepeda",
-     "Fer Niño",
-     "Germán Valera"
-    ]
-   },
-   "away": {
-    "formation": "4-4-2",
-    "xi": [
-     "J. Oblak",
-     "Marcos Llorente",
-     "Marc Pubill",
-     "D. Hancko",
-     "Álex Grimaldo",
-     "G. Simeone",
-     "Pablo Barrios",
-     "M. Hjulmand",
-     "Álex Baena",
-     "Lee Kang-In",
-     "J. Álvarez"
-    ]
-   }
-  },
-  "ou": [
-   0.5535714285714286,
-   0.44642857142857145
-  ],
-  "btts": [
-   0.5238895260250127,
-   0.47611047397498724
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 6.63,
-    "edge": -0.03095008328038884
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.83,
-    "edge": 0.044756941463330646
-   },
-   {
-    "book": "Betano",
-    "odd": 1.55,
-    "edge": -0.011824098081975376
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 85,
-   "gh": 2,
-   "ga": 3,
-   "at": "2026-11-28T19:15:44.188928+00:00"
-  }
- },
- {
-  "league": "الدوري الألماني",
-  "type": "top",
-  "en": "Bundesliga",
-  "id": 1575231,
-  "kickoff": "2026-11-28T20:30:00+03:00",
-  "home": "VfB Stuttgart",
-  "away": "Eintracht Frankfurt",
-  "p": [
-   0.5313520725031053,
-   0.21608317615126282,
-   0.2525647513456319
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": [
-    "J. Ngankam",
-    "C. Uzun"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "D. Seimen",
-     "R. Hendriks",
-     "J. Chabot",
-     "L. Jaquez",
-     "J. Leweling",
-     "G. Prömel",
-     "A. Karazor",
-     "M. Mittelstädt",
-     "D. Undav",
-     "N. Nartey",
-     "E. Demirović"
-    ]
-   },
-   "away": {
-    "formation": "4-4-2",
-    "xi": [
-     "N. Atubolu",
-     "A. Knauff",
-     "R. Koch",
-     "L. Brassier",
-     "Elias Baum",
-     "R. Dōan",
-     "R. Onyedika",
-     "M. Götze",
-     "F. Chaïbi",
-     "Y. Ebnoutalib",
-     "J. Burkardt"
-    ]
-   }
-  },
-  "ou": [
-   0.7342276618819096,
-   0.2657723381180905
-  ],
-  "btts": [
-   0.7209349691747067,
-   0.2790650308252933
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 1.89,
-    "edge": 0.004255417030869069
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.62,
-    "edge": -0.0016957261811657576
-   },
-   {
-    "book": "Betfair",
-    "odd": 3.9,
-    "edge": -0.014997469752035641
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 84,
-   "gh": 2,
-   "ga": 2,
-   "at": "2026-11-28T19:15:44.188928+00:00"
-  }
- },
- {
-  "league": "الدوري السعودي",
-  "type": "arab",
-  "en": "Saudi-Arabia Pro League",
-  "id": 1603081,
-  "kickoff": "2026-11-28T20:30:00+03:00",
-  "home": "Al-Ahli Jeddah",
-  "away": "Al Taawon",
-  "p": [
-   0.6966106559560575,
-   0.18114540957939548,
-   0.12224393446454689
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "É. Mendy",
-     "Saeed Baattia",
-     "M. Demiral",
-     "Mohammed Bakor",
-     "Saad Yaslam",
-     "V. Atangana Edoa",
-     "Ziyad Al Johani",
-     "E. Spertsyan",
-     "Trincão",
-     "I. Toney",
-     "Galeno"
-    ]
-   },
-   "away": {
-    "formation": "5-4-1",
-    "xi": [
-     "Mailson",
-     "Mohammed Bassam Al Hurayji",
-     "Ibrahim Mahnashi",
-     "Z. Belaïd",
-     "Muteb Al Mufarrij",
-     "M. Petkov",
-     "Mohammed Al Kuwaykibi",
-     "A. El Mahdioui",
-     "Faris Al Ghamdi",
-     "N. Bajrami",
-     "A. Hamed Allah"
-    ]
-   }
-  },
-  "ou": [
-   0.5852417302798981,
-   0.41475826972010177
-  ],
-  "btts": [
-   0.5123139034139983,
-   0.48768609658600165
-  ],
-  "best": [
-   {
-    "book": "Bet365",
-    "odd": 1.42,
-    "edge": -0.01081286854239838
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 5.23,
-    "edge": -0.0526095078997616
-   },
-   {
-    "book": "Betfair",
-    "odd": 8.0,
-    "edge": -0.022048524283624915
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 84,
-   "gh": 2,
-   "ga": 1,
-   "at": "2026-11-28T19:15:44.188928+00:00"
-  }
- },
- {
   "league": "الدوري الإيطالي",
   "type": "top",
   "en": "Serie A",
@@ -923,7 +563,40 @@
     "M. Rodriguez"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "T. Courtois",
+     "F. Valverde",
+     "I. Konaté",
+     "D. Huijsen",
+     "Marc Cucurella",
+     "A. Güler",
+     "A. Tchouaméni",
+     "Brahim Díaz",
+     "J. Bellingham",
+     "Vinícius Júnior",
+     "Kylian Mbappé"
+    ]
+   },
+   "away": {
+    "formation": "5-3-2",
+    "xi": [
+     "Sivera",
+     "Angel Pérez",
+     "N. Tenaglia",
+     "V. Koski",
+     "Jonny",
+     "A. Rebbach",
+     "Pablo Ibáñez",
+     "Antonio Blanco",
+     "Denis Suárez",
+     "Toni Martínez",
+     "M. Díaz"
+    ]
+   }
+  },
   "ou": [
    0.726890756302521,
    0.273109243697479
@@ -995,8 +668,8 @@
    0.44642857142857145
   ],
   "btts": [
-   0.5928214298053441,
-   0.40717857019465586
+   0.5939998379604965,
+   0.40600016203950345
   ],
   "best": [
    {
@@ -2343,7 +2016,14 @@
    }
   ],
   "nbooks": 5,
-  "move": null
+  "move": {
+   "diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "since": "28/11 22:15"
+  }
  },
  {
   "league": "الدوري الكويتي",
@@ -2534,13 +2214,13 @@
   "best": [
    {
     "book": "1xBet",
-    "odd": 2.19,
-    "edge": -0.021186502215815084
+    "odd": 2.18,
+    "edge": -0.025655970242226767
    },
    {
-    "book": "Pinnacle",
-    "odd": 4.09,
-    "edge": -0.03012543826863856
+    "book": "1xBet",
+    "odd": 4.12,
+    "edge": -0.02301144392831067
    },
    {
     "book": "1xBet",
