@@ -202,8 +202,7 @@
     "S. Canos",
     "D. Foulquier",
     "D. Lopez",
-    "J. Vazquez",
-    "G. Rodriguez"
+    "J. Vazquez"
    ],
    "away": [
     "A. Bretones",
@@ -419,9 +418,9 @@
   "home": "Sassuolo",
   "away": "Napoli",
   "p": [
-   0.20492144531849157,
-   0.21589937988912503,
-   0.5791791747923835
+   0.204135737009544,
+   0.21990986214209968,
+   0.5759544008483564
   ],
   "source": "Pinnacle",
   "out": {
@@ -429,19 +428,17 @@
     "V. Adzic",
     "D. Boloca",
     "I. Kone",
-    "F. Leysen",
-    "C. Volpato",
-    "D. Bakola"
+    "F. Leysen"
    ],
    "away": [
     "Alisson Santos",
     "B. Badiashile",
     "A. Buongiorno",
+    "K. De Bruyne",
     "G. Di Lorenzo",
     "S. Lobotka",
     "A. Meret",
-    "A. Vergara",
-    "K. De Bruyne"
+    "A. Vergara"
    ]
   },
   "lineups": null,
@@ -457,25 +454,25 @@
    {
     "book": "Bet365",
     "odd": 5.0,
-    "edge": 0.024607226592457954
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 4.48,
-    "edge": -0.0327707780967198
+    "edge": 0.020678685047719858
    },
    {
     "book": "1xBet",
-    "odd": 1.71,
-    "edge": -0.009603611105024279
+    "odd": 4.46,
+    "edge": -0.019202014846235405
+   },
+   {
+    "book": "Betano",
+    "odd": 1.72,
+    "edge": -0.009358430540827078
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.0013035303780696839,
-    -0.0009367243108387435,
-    0.0022402546889085384
+    -0.0020892386870172697,
+    0.0030737579421359074,
+    -0.0009845192551185544
    ],
    "since": "26/11 00:01"
   }
@@ -505,7 +502,8 @@
    ],
    "away": [
     "D. Cornelius",
-    "Emerson"
+    "Emerson",
+    "G. Kondogbia"
    ]
   },
   "lineups": null,
@@ -529,9 +527,9 @@
     "edge": 0.028272462018311906
    },
    {
-    "book": "Pinnacle",
-    "odd": 2.03,
-    "edge": -0.030853204547741098
+    "book": "Betano",
+    "odd": 2.05,
+    "edge": -0.021304960257571004
    }
   ],
   "nbooks": 9,
@@ -1813,11 +1811,9 @@
   "source": "Pinnacle",
   "out": {
    "home": [
-    "J. Aramburu",
     "A. Barrenetxea",
     "Y. Herrera",
-    "A. Odriozola",
-    "L. Astiazaran"
+    "A. Odriozola"
    ],
    "away": [
     "J. A. Carmona",
