@@ -54,100 +54,6 @@
   }
  },
  {
-  "league": "الدوري الإيطالي",
-  "type": "top",
-  "en": "Serie A",
-  "id": 1550211,
-  "kickoff": "2026-11-28T22:45:00+03:00",
-  "home": "Inter",
-  "away": "Genoa",
-  "p": [
-   0.7409447248135541,
-   0.16150375865320402,
-   0.09755151653324182
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "A. Bastoni",
-    "A. Bonny",
-    "H. Calhanoglu"
-   ],
-   "away": [
-    "L. Colombo",
-    "L. Ostigard",
-    "T. Baldanzi"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-5-2",
-    "xi": [
-     "I. Provedel",
-     "Y. Bisseck",
-     "M. Akanji",
-     "Carlos Augusto",
-     "A. Diouf",
-     "N. Barella",
-     "C. Jones",
-     "P. Sučić",
-     "F. Dimarco",
-     "M. Thuram",
-     "Lautaro Martínez"
-    ]
-   },
-   "away": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "J. Bijlow",
-     "A. Marcandalli",
-     "S. Otoa",
-     "J. Vásquez",
-     "K. Ehizibue",
-     "S. Wiafe",
-     "H. Traorè",
-     "M. Mitaj",
-     "Junior Messias",
-     "M. Ellertsson",
-     "M. Osmajić"
-    ]
-   }
-  },
-  "ou": [
-   0.6428571428571429,
-   0.35714285714285715
-  ],
-  "btts": [
-   0.5103421021495915,
-   0.4896578978504085
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 1.33,
-    "edge": -0.014543515997972989
-   },
-   {
-    "book": "1xBet",
-    "odd": 6.09,
-    "edge": -0.01644210980198757
-   },
-   {
-    "book": "1xBet",
-    "odd": 10.6,
-    "edge": 0.03404607525236325
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 84,
-   "gh": 4,
-   "ga": 0,
-   "at": "2026-11-28T21:30:58.629107+00:00"
-  }
- },
- {
   "league": "الدوري الفرنسي",
   "type": "top",
   "en": "Ligue 1",
@@ -240,294 +146,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 79,
-   "gh": 0,
-   "ga": 2,
-   "at": "2026-11-28T21:30:58.629107+00:00"
-  }
- },
- {
-  "league": "الدوري الفرنسي",
-  "type": "top",
-  "en": "Ligue 1",
-  "id": 1552832,
-  "kickoff": "2026-11-28T22:45:00+03:00",
-  "home": "Le Mans",
-  "away": "Lille",
-  "p": [
-   0.23252715279959002,
-   0.27291001967234796,
-   0.494562827528062
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "A. Bourabaa",
-    "D. Sidibe"
-   ],
-   "away": [
-    "H. Igamane",
-    "T. Nianzou",
-    "T. Santos"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-1-4-2",
-    "xi": [
-     "N. Kocik",
-     "R. Bamba",
-     "S. Yohou",
-     "H. Voyer",
-     "L. Bretelle",
-     "L. Buadés",
-     "D. Traoré",
-     "J. Vercruysse",
-     "L. Calodat",
-     "L. Mafouta",
-     "D. Guèye"
-    ]
-   },
-   "away": {
-    "formation": "4-3-3",
-    "xi": [
-     "B. Özer",
-     "M. Goffi",
-     "N. Ngoy",
-     "I. Cossier",
-     "R. Perraud",
-     "H. Haraldsson",
-     "N. Bentaleb",
-     "B. André",
-     "E. Mbappé",
-     "A. Ueda",
-     "S. Diaoune"
-    ]
-   }
-  },
-  "ou": [
-   0.4808184143222507,
-   0.5191815856777493
-  ],
-  "btts": [
-   0.521831376910718,
-   0.47816862308928193
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 4.19,
-    "edge": -0.025711229769717736
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.78,
-    "edge": 0.031599874361475155
-   },
-   {
-    "book": "SBO",
-    "odd": 2.04,
-    "edge": 0.008908168157246488
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 88,
+   "min": 90,
    "gh": 1,
-   "ga": 1,
-   "at": "2026-11-28T21:30:58.629107+00:00"
-  }
- },
- {
-  "league": "الدوري الفرنسي",
-  "type": "top",
-  "en": "Ligue 1",
-  "id": 1552834,
-  "kickoff": "2026-11-28T22:45:00+03:00",
-  "home": "Nice",
-  "away": "Estac Troyes",
-  "p": [
-   0.5490063728884875,
-   0.24980495630144547,
-   0.20118867081006686
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "L. Abergel",
-    "M. Bombito",
-    "A. Mendy"
-   ],
-   "away": [
-    "N. Donkor",
-    "P. Gozzi",
-    "Y. Kone",
-    "Y. Titi",
-    "M. Ifnaoui"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "Y. Diouf",
-     "A. Seidu",
-     "Y. Ndayishimiye",
-     "Mohamed Abdelmonem",
-     "J. Clauss",
-     "A. Witsel",
-     "H. Boudaoui",
-     "N. Nkounkou",
-     "S. Diop",
-     "M. Amoura",
-     "E. Wahi"
-    ]
-   },
-   "away": {
-    "formation": "4-1-4-1",
-    "xi": [
-     "H. Konaté",
-     "L. Maronnier",
-     "A. Monfray",
-     "I. Boura",
-     "A. Ouzenadji",
-     "D. Karim",
-     "M. Ifnaoui",
-     "A. Mille",
-     "M. Diop",
-     "K. Diawara",
-     "J. Le Douaron"
-    ]
-   }
-  },
-  "ou": [
-   0.5295629820051414,
-   0.47043701799485865
-  ],
-  "btts": [
-   0.5452890922484427,
-   0.4547109077515574
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 1.82,
-    "edge": -0.0008084013429526804
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.06,
-    "edge": 0.01420812258386861
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 4.83,
-    "edge": -0.028258719987377057
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 88,
-   "gh": 4,
-   "ga": 1,
-   "at": "2026-11-28T21:30:58.629107+00:00"
-  }
- },
- {
-  "league": "الدوري الفرنسي",
-  "type": "top",
-  "en": "Ligue 1",
-  "id": 1552835,
-  "kickoff": "2026-11-28T22:45:00+03:00",
-  "home": "Paris Saint Germain",
-  "away": "Lorient",
-  "p": [
-   0.8076944399477546,
-   0.12161020425813118,
-   0.07069535579411418
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "D. Doue",
-    "K. Kvaratskhelia",
-    "A. Longoni",
-    "N. Mendes"
-   ],
-   "away": [
-    "M. Bamba",
-    "B. Fadiga",
-    "P. Katseris"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "M. Safonov",
-     "A. Hakimi",
-     "Marquinhos",
-     "W. Pacho",
-     "L. Hernández",
-     "W. Zaïre-Emery",
-     "Vitinha",
-     "Pedro Fernández",
-     "Senny Mayulu",
-     "O. Dembélé",
-     "M. Godts"
-    ]
-   },
-   "away": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "Y. Mvogo",
-     "N. Adjei",
-     "M. Talbi",
-     "N. Obaretin",
-     "D. Sylla",
-     "N. Cadiou",
-     "A. Avom",
-     "K. Kouassi",
-     "J. Makengo",
-     "S. Faye",
-     "M. Kone"
-    ]
-   }
-  },
-  "ou": [
-   0.6409638554216868,
-   0.35903614457831323
-  ],
-  "btts": [
-   0.4508555513676348,
-   0.5491444486323652
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 1.23,
-    "edge": -0.0065358388642619
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 7.97,
-    "edge": -0.030766672062694456
-   },
-   {
-    "book": "Bet365",
-    "odd": 15.0,
-    "edge": 0.060430336911712734
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 88,
-   "gh": 2,
-   "ga": 0,
-   "at": "2026-11-28T21:30:58.629107+00:00"
+   "ga": 3,
+   "at": "2026-11-28T21:45:41.708453+00:00"
   }
  },
  {
@@ -620,10 +242,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 72,
+   "min": 87,
    "gh": 1,
    "ga": 2,
-   "at": "2026-11-28T21:30:58.629107+00:00"
+   "at": "2026-11-28T21:45:41.708453+00:00"
   }
  },
  {
@@ -2242,9 +1864,9 @@
   "home": "Como",
   "away": "Juventus",
   "p": [
-   0.47786804028323937,
-   0.2740316728177898,
-   0.24810028689897082
+   0.4797727319740462,
+   0.2729974418556545,
+   0.24722982617029932
   ],
   "source": "Pinnacle",
   "out": {
@@ -2266,36 +1888,36 @@
   },
   "lineups": null,
   "ou": [
-   0.5205128205128204,
-   0.47948717948717956
+   0.5218508997429305,
+   0.47814910025706947
   ],
   "btts": [
-   0.5617460030669096,
-   0.4382539969330905
+   0.5614120635099694,
+   0.43858793649003064
   ],
   "best": [
    {
     "book": "Pinnacle",
-    "odd": 2.03,
-    "edge": -0.029927878225024185
+    "odd": 2.02,
+    "edge": -0.03085908141242666
    },
    {
     "book": "1xBet",
     "odd": 3.88,
-    "edge": 0.06324289053302423
+    "edge": 0.059230074399939436
    },
    {
     "book": "Pinnacle",
-    "odd": 3.91,
-    "edge": -0.029927878225024074
+    "odd": 3.92,
+    "edge": -0.03085908141242666
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    0.02194686055498901,
-    0.0042783081452416605,
-    -0.026225168700230644
+    0.023851552245795826,
+    0.0032440771831063753,
+    -0.027095629428902146
    ],
    "since": "26/11 00:01"
   }
@@ -2316,20 +1938,21 @@
   "source": "Pinnacle",
   "out": {
    "home": [
+    "M. Bidstrup",
     "L. Diarra",
+    "C. Mata",
     "T. Morton",
     "M. Ouedraogo",
-    "P. Sulc",
-    "C. Mata"
+    "P. Sulc"
    ],
    "away": [
+    "P. Brunner",
     "M. Coulibaly",
+    "E. Diop",
     "A. Fati",
     "A. Golovin",
     "S. Idumbo",
     "P. Kohn",
-    "P. Brunner",
-    "E. Diop",
     "M. Salisu"
    ]
   },
@@ -2354,9 +1977,9 @@
     "edge": 0.04048140043763704
    },
    {
-    "book": "Betfair",
-    "odd": 3.2,
-    "edge": -0.01969365426695846
+    "book": "Pinnacle",
+    "odd": 3.17,
+    "edge": -0.02888402625820574
    }
   ],
   "nbooks": 9,
