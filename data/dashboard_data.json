@@ -136,10 +136,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 73,
+   "min": 87,
    "gh": 2,
    "ga": 2,
-   "at": "2026-11-28T19:01:11.584690+00:00"
+   "at": "2026-11-28T19:15:44.188928+00:00"
   }
  },
  {
@@ -232,10 +232,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 71,
+   "min": 85,
    "gh": 2,
    "ga": 3,
-   "at": "2026-11-28T19:01:11.584690+00:00"
+   "at": "2026-11-28T19:15:44.188928+00:00"
   }
  },
  {
@@ -321,10 +321,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 70,
+   "min": 84,
    "gh": 2,
    "ga": 2,
-   "at": "2026-11-28T19:01:11.584690+00:00"
+   "at": "2026-11-28T19:15:44.188928+00:00"
   }
  },
  {
@@ -407,10 +407,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 70,
-   "gh": 1,
+   "min": 84,
+   "gh": 2,
    "ga": 1,
-   "at": "2026-11-28T19:01:11.584690+00:00"
+   "at": "2026-11-28T19:15:44.188928+00:00"
   }
  },
  {
@@ -439,7 +439,40 @@
     "T. Baldanzi"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-5-2",
+    "xi": [
+     "I. Provedel",
+     "Y. Bisseck",
+     "M. Akanji",
+     "Carlos Augusto",
+     "A. Diouf",
+     "N. Barella",
+     "C. Jones",
+     "P. Sučić",
+     "F. Dimarco",
+     "M. Thuram",
+     "Lautaro Martínez"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "J. Bijlow",
+     "A. Marcandalli",
+     "S. Otoa",
+     "J. Vásquez",
+     "K. Ehizibue",
+     "S. Wiafe",
+     "H. Traorè",
+     "M. Mitaj",
+     "Junior Messias",
+     "M. Ellertsson",
+     "M. Osmajić"
+    ]
+   }
+  },
   "ou": [
    0.638755980861244,
    0.361244019138756
@@ -506,7 +539,40 @@
     "J. Panichelli"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "A. Bodart",
+     "A. Seko",
+     "J. Mwanga",
+     "A. Touba",
+     "D. Ouziad",
+     "K. Mizuta",
+     "A. Richardson",
+     "E. Jelert",
+     "Hakim Dongopandji",
+     "M. Samatta",
+     "J. Maja"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "F. Jörgensen",
+     "L. Høgsberg",
+     "I. Doukouré",
+     "Abdoul Karim Coulibaly",
+     "M. Del Blanco",
+     "S. El Mourabet",
+     "P. Diop",
+     "Gessime Yassine",
+     "S. Nanasi",
+     "M. Godo",
+     "C. Harder"
+    ]
+   }
+  },
   "ou": [
    0.5421994884910486,
    0.45780051150895135
@@ -567,7 +633,40 @@
     "T. Santos"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-1-4-2",
+    "xi": [
+     "N. Kocik",
+     "R. Bamba",
+     "S. Yohou",
+     "H. Voyer",
+     "L. Bretelle",
+     "L. Buadés",
+     "D. Traoré",
+     "J. Vercruysse",
+     "L. Calodat",
+     "L. Mafouta",
+     "D. Guèye"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "B. Özer",
+     "M. Goffi",
+     "N. Ngoy",
+     "I. Cossier",
+     "R. Perraud",
+     "H. Haraldsson",
+     "N. Bentaleb",
+     "B. André",
+     "E. Mbappé",
+     "A. Ueda",
+     "S. Diaoune"
+    ]
+   }
+  },
   "ou": [
    0.4808184143222507,
    0.5191815856777493
@@ -631,7 +730,40 @@
     "M. Ifnaoui"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Y. Diouf",
+     "A. Seidu",
+     "Y. Ndayishimiye",
+     "Mohamed Abdelmonem",
+     "J. Clauss",
+     "A. Witsel",
+     "H. Boudaoui",
+     "N. Nkounkou",
+     "S. Diop",
+     "M. Amoura",
+     "E. Wahi"
+    ]
+   },
+   "away": {
+    "formation": "4-1-4-1",
+    "xi": [
+     "H. Konaté",
+     "L. Maronnier",
+     "A. Monfray",
+     "I. Boura",
+     "A. Ouzenadji",
+     "D. Karim",
+     "M. Ifnaoui",
+     "A. Mille",
+     "M. Diop",
+     "K. Diawara",
+     "J. Le Douaron"
+    ]
+   }
+  },
   "ou": [
    0.5295629820051414,
    0.47043701799485865
@@ -694,7 +826,40 @@
     "P. Katseris"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "M. Safonov",
+     "A. Hakimi",
+     "Marquinhos",
+     "W. Pacho",
+     "L. Hernández",
+     "W. Zaïre-Emery",
+     "Vitinha",
+     "Pedro Fernández",
+     "Senny Mayulu",
+     "O. Dembélé",
+     "M. Godts"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Y. Mvogo",
+     "N. Adjei",
+     "M. Talbi",
+     "N. Obaretin",
+     "D. Sylla",
+     "N. Cadiou",
+     "A. Avom",
+     "K. Kouassi",
+     "J. Makengo",
+     "S. Faye",
+     "M. Kone"
+    ]
+   }
+  },
   "ou": [
    0.6409638554216868,
    0.35903614457831323
@@ -1428,8 +1593,8 @@
    0.3771289537712896
   ],
   "btts": [
-   0.5876088582546216,
-   0.4123911417453784
+   0.586960044565925,
+   0.413039955434075
   ],
   "best": [
    {
@@ -1846,9 +2011,9 @@
   "home": "Toulouse",
   "away": "Rennes",
   "p": [
-   0.40605872056194225,
-   0.26158499788222156,
-   0.3323562815558363
+   0.4057718453530035,
+   0.2621066784847779,
+   0.3321214761622186
   ],
   "source": "Pinnacle",
   "out": {
@@ -1864,36 +2029,36 @@
   },
   "lineups": null,
   "ou": [
-   0.5757575757575757,
-   0.4242424242424242
+   0.5721518987341772,
+   0.42784810126582273
   ],
   "btts": [
-   0.613865648125522,
-   0.38613435187447803
+   0.611052731472405,
+   0.3889472685275949
   ],
   "best": [
    {
     "book": "1xBet",
     "odd": 2.47,
-    "edge": 0.0029650397879974477
+    "edge": 0.0022564580219186503
    },
    {
     "book": "1xBet",
     "odd": 3.74,
-    "edge": -0.021672107920491346
+    "edge": -0.019721022466930527
    },
    {
     "book": "Pinnacle",
     "odd": 2.92,
-    "edge": -0.02951965785695798
+    "edge": -0.03020528960632174
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    0.03551080909782617,
-    -0.0015140612061210756,
-    -0.03399674789170498
+    0.03522393388888739,
+    -0.0009923806035647131,
+    -0.03423155328532268
    ],
    "since": "26/11 00:01"
   }
@@ -2141,17 +2306,43 @@
   "kickoff": "2026-11-29T19:40:00+03:00",
   "home": "Al Nasar",
   "away": "Al Jahra",
-  "p": null,
-  "source": null,
+  "p": [
+   0.5429878988606893,
+   0.24314101255553636,
+   0.2138710885837744
+  ],
+  "source": "متوسط 5 شركات",
   "out": {
    "home": [],
    "away": []
   },
   "lineups": null,
-  "ou": null,
-  "btts": null,
-  "best": null,
-  "nbooks": 0,
+  "ou": [
+   0.548620064374439,
+   0.45137993562556106
+  ],
+  "btts": [
+   0.5489619356717439,
+   0.4510380643282561
+  ],
+  "best": [
+   {
+    "book": "Betano",
+    "odd": 1.72,
+    "edge": -0.06606081395961438
+   },
+   {
+    "book": "Bet365",
+    "odd": 3.8,
+    "edge": -0.0760641522889619
+   },
+   {
+    "book": "1xBet",
+    "odd": 4.4,
+    "edge": -0.05896721023139251
+   }
+  ],
+  "nbooks": 5,
   "move": null
  },
  {
@@ -2184,9 +2375,9 @@
   "home": "AS Roma",
   "away": "Monza",
   "p": [
-   0.7970966226035076,
-   0.1249335379987363,
-   0.07796983939775619
+   0.7969172179698495,
+   0.12506742331303733,
+   0.0780153587171131
   ],
   "source": "Pinnacle",
   "out": {
@@ -2205,36 +2396,36 @@
   },
   "lineups": null,
   "ou": [
-   0.7242105263157894,
-   0.27578947368421053
+   0.7236286919831223,
+   0.2763713080168776
   ],
   "btts": [
-   0.5181895715151897,
-   0.4818104284848102
+   0.5200943334199516,
+   0.47990566658004835
   ],
   "best": [
    {
     "book": "Pinnacle",
     "odd": 1.21,
-    "edge": -0.03551308664975594
+    "edge": -0.035730166256482176
    },
    {
     "book": "1xBet",
     "odd": 8.2,
-    "edge": 0.024455011589637587
+    "edge": 0.025552871166905966
    },
    {
-    "book": "Bet365",
-    "odd": 15.0,
-    "edge": 0.16954759096634286
+    "book": "Betano",
+    "odd": 15.5,
+    "edge": 0.20923806011525303
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    0.010555025870771395,
-    -0.00544428102489658,
-    -0.005110744845874801
+    0.01037562123711333,
+    -0.00531039571059555,
+    -0.005065225526517891
    ],
    "since": "26/11 00:01"
   }
