@@ -54,103 +54,6 @@
   }
  },
  {
-  "league": "الدوري الإسباني",
-  "type": "top",
-  "en": "La Liga",
-  "id": 1570464,
-  "kickoff": "2026-11-29T20:30:00+03:00",
-  "home": "Celta Vigo",
-  "away": "Villarreal",
-  "p": [
-   0.37677666566563905,
-   0.2796136286745,
-   0.343609705659861
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "A. Faye",
-    "H. Gonzalez",
-    "Y. Lago",
-    "M. Roman"
-   ],
-   "away": [
-    "I. Akhomach",
-    "A. Diatta",
-    "P. Navarro",
-    "N. Saliba",
-    "J. Foyth"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-4-3",
-    "xi": [
-     "I. Radu",
-     "Álvaro Núñez",
-     "S. Cáceres",
-     "Marcos Alonso",
-     "Javi Rueda",
-     "I. Moriba",
-     "Andrés Antañón",
-     "Javi Galán",
-     "Hugo Álvarez",
-     "Ferran Jutglà",
-     "W. Swedberg"
-    ]
-   },
-   "away": {
-    "formation": "4-4-2",
-    "xi": [
-     "P. Gulácsi",
-     "A. Freeman",
-     "Logan Costa",
-     "Renato Veiga",
-     "Carlos Romero",
-     "T. Buchanan",
-     "C. Macia",
-     "P. Gueye",
-     "Santi Comesaña",
-     "G. Mikautadze",
-     "T. Oluwaseyi"
-    ]
-   }
-  },
-  "ou": [
-   0.5406091370558376,
-   0.4593908629441624
-  ],
-  "btts": [
-   0.593686940997509,
-   0.4063130590024911
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 2.61,
-    "edge": -0.016612902612682112
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.54,
-    "edge": -0.01016775449226992
-   },
-   {
-    "book": "1xBet",
-    "odd": 2.86,
-    "edge": -0.017276241812797632
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 86,
-   "gh": 1,
-   "ga": 2,
-   "at": "2026-11-29T19:15:53.424317+00:00"
-  }
- },
- {
   "league": "الدوري الألماني",
   "type": "top",
   "en": "Bundesliga",
@@ -238,11 +141,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "1H",
+   "st": "HT",
    "min": 45,
    "gh": 1,
    "ga": 0,
-   "at": "2026-11-29T19:15:53.424317+00:00"
+   "at": "2026-11-29T19:31:01.269953+00:00"
   }
  },
  {
@@ -473,7 +376,40 @@
     "M. Sierra"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "Álex Remiro",
+     "J. Aramburu",
+     "Jon Martín",
+     "M. Sarr",
+     "Sergio Gómez",
+     "T. Kubo",
+     "Jon Gorrotxategi",
+     "Carlos Soler",
+     "Gonçalo Guedes",
+     "L. Sučić",
+     "O. Óskarsson"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "O. Vlachodimos",
+     "Juan Iglesias",
+     "Andrés Castrín",
+     "Kike Salas",
+     "G. Suazo",
+     "L. Agoumé",
+     "Y. Fofana",
+     "R. Vargas",
+     "Jon Guridi",
+     "Félix Correia",
+     "L. Stassin"
+    ]
+   }
+  },
   "ou": [
    0.5707070707070707,
    0.42929292929292934
