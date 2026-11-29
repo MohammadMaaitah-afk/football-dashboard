@@ -143,10 +143,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 73,
+   "min": 88,
    "gh": 1,
    "ga": 1,
-   "at": "2026-11-29T13:30:59.274929+00:00"
+   "at": "2026-11-29T13:45:44.172477+00:00"
   }
  },
  {
@@ -240,10 +240,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 30,
+   "min": 45,
    "gh": 0,
    "ga": 0,
-   "at": "2026-11-29T13:30:59.274929+00:00"
+   "at": "2026-11-29T13:45:44.172477+00:00"
   }
  },
  {
@@ -326,10 +326,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 30,
-   "gh": 0,
+   "min": 45,
+   "gh": 1,
    "ga": 1,
-   "at": "2026-11-29T13:30:59.274929+00:00"
+   "at": "2026-11-29T13:45:44.172477+00:00"
   }
  },
  {
@@ -379,10 +379,10 @@
   "nbooks": 7,
   "live": {
    "st": "1H",
-   "min": 31,
+   "min": 45,
    "gh": 1,
-   "ga": 0,
-   "at": "2026-11-29T13:30:59.274929+00:00"
+   "ga": 1,
+   "at": "2026-11-29T13:45:44.172477+00:00"
   }
  },
  {
@@ -432,10 +432,10 @@
   "nbooks": 6,
   "live": {
    "st": "1H",
-   "min": 31,
+   "min": 45,
    "gh": 0,
-   "ga": 1,
-   "at": "2026-11-29T13:30:59.274929+00:00"
+   "ga": 2,
+   "at": "2026-11-29T13:45:44.172477+00:00"
   }
  },
  {
@@ -773,7 +773,40 @@
     "Joelinton"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "B. Verbruggen",
+     "O. Boscagli",
+     "M. Svoboda",
+     "L. Vušković",
+     "F. Kadıoğlu",
+     "José María Andrés Baixauli",
+     "P. Groß",
+     "D. Gómez",
+     "Y. Ayari",
+     "M. De Cuyper",
+     "G. Rutter"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "L. Horníček",
+     "T. Livramento",
+     "M. Thiaw",
+     "D. Burn",
+     "L. Hall",
+     "J. Ramsey",
+     "L. Miley",
+     "A. Elanga",
+     "J. Willock",
+     "H. Barnes",
+     "W. Osula"
+    ]
+   }
+  },
   "ou": [
    0.6014851485148515,
    0.3985148514851485
@@ -842,7 +875,40 @@
     "R. Vaz"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "D. Henderson",
+     "Óscar Mingueza",
+     "A. Disasi",
+     "C. Richards",
+     "T. Mitchell",
+     "J. Lerma",
+     "A. Wharton",
+     "D. McNeil",
+     "D. Kamada",
+     "E. Guessand",
+     "J. Strand Larsen"
+    ]
+   },
+   "away": {
+    "formation": "5-4-1",
+    "xi": [
+     "K. Tzolakis",
+     "B. Norton-Cuffy",
+     "J. Egan",
+     "S. Ajayi",
+     "N. Mendy",
+     "E. Stroud",
+     "M. Belloumi",
+     "L. Gourna-Douath",
+     "R. Slater",
+     "S. Thomas",
+     "O. McBurnie"
+    ]
+   }
+  },
   "ou": [
    0.5594936708860759,
    0.44050632911392407
@@ -907,7 +973,40 @@
     "E. J. Kroupi"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "B. Leno",
+     "K. Tete",
+     "D. Affengruber",
+     "C. Bassey",
+     "R. Sessegnon",
+     "S. Berge",
+     "S. Charles",
+     "Gonzalo García",
+     "Joshua King",
+     "A. Iwobi",
+     "Rodrigo Muniz"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Đ. Petrović",
+     "A. Smith",
+     "J. Hill",
+     "António Silva",
+     "A. Truffert",
+     "T. Adams",
+     "R. Christie",
+     "Rayan",
+     "E. Kroupi",
+     "M. Tavernier",
+     "Evanilson"
+    ]
+   }
+  },
   "ou": [
    0.5089974293059126,
    0.4910025706940874
@@ -977,7 +1076,40 @@
     "L. Bergvall"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "R. Roefs",
+     "T. Meunier",
+     "N. Mukiele",
+     "L. O&apos;Nien",
+     "Reinildo",
+     "Jules Ahoka",
+     "N. Sadiki",
+     "T. Hume",
+     "E. Le Fée",
+     "C. Talbi",
+     "W. Isidor"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "A. Kinský",
+     "A. Gray",
+     "J. van Hecke",
+     "M. van de Ven",
+     "A. Robertson",
+     "S. Tonali",
+     "R. Bentancur",
+     "M. Kudus",
+     "J. Maddison",
+     "Omar Marmoush",
+     "D. Solanke"
+    ]
+   }
+  },
   "ou": [
    0.47193877551020413,
    0.5280612244897959
