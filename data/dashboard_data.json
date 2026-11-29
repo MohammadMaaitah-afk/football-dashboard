@@ -54,202 +54,6 @@
   }
  },
  {
-  "league": "الدوري الإيطالي",
-  "type": "top",
-  "en": "Serie A",
-  "id": 1550213,
-  "kickoff": "2026-11-29T17:00:00+03:00",
-  "home": "Sassuolo",
-  "away": "Napoli",
-  "p": [
-   0.21652833236125446,
-   0.23664587913320476,
-   0.5468257885055409
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "V. Adzic",
-    "D. Boloca",
-    "I. Kone",
-    "F. Leysen"
-   ],
-   "away": [
-    "Alisson Santos",
-    "B. Badiashile",
-    "A. Buongiorno",
-    "K. De Bruyne",
-    "G. Di Lorenzo",
-    "S. Lobotka",
-    "A. Meret",
-    "A. Vergara"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "A. Murić",
-     "S. Walukiewicz",
-     "J. Idzes",
-     "D. Ćaleta-Car",
-     "J. Doig",
-     "K. Thorstvedt",
-     "N. Matić",
-     "I. Sulemana",
-     "D. Berardi",
-     "K. Bowie",
-     "A. Laurienté"
-    ]
-   },
-   "away": {
-    "formation": "4-3-3",
-    "xi": [
-     "V. Milinković-Savić",
-     "L. Spinazzola",
-     "S. Beukema",
-     "Amir Rrahmani",
-     "M. Olivera",
-     "A. Zambo Anguissa",
-     "B. Gilmour",
-     "S. McTominay",
-     "M. Politano",
-     "R. Højlund",
-     "N. Lang"
-    ]
-   }
-  },
-  "ou": [
-   0.5864661654135338,
-   0.41353383458646614
-  ],
-  "btts": [
-   0.5985157318558392,
-   0.4014842681441607
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 4.63,
-    "edge": 0.0025261788326080836
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.32,
-    "edge": 0.022310197855444525
-   },
-   {
-    "book": "Betano",
-    "odd": 1.82,
-    "edge": -0.004777064919915586
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 0,
-   "ga": 0,
-   "at": "2026-11-29T15:45:41.492548+00:00"
-  }
- },
- {
-  "league": "الدوري الفرنسي",
-  "type": "top",
-  "en": "Ligue 1",
-  "id": 1552829,
-  "kickoff": "2026-11-29T17:00:00+03:00",
-  "home": "Auxerre",
-  "away": "Marseille",
-  "p": [
-   0.24107454431011371,
-   0.254292730812757,
-   0.5046327248771293
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "A. Diousse",
-    "S. Fofana",
-    "D. Namaso",
-    "B. Okoh",
-    "L. Sy"
-   ],
-   "away": [
-    "D. Cornelius",
-    "Emerson",
-    "G. Kondogbia"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "P. Nardi",
-     "T. Siwe",
-     "S. Diomandé",
-     "A. Tuanzebe",
-     "M. Senaya",
-     "N. Ahamada",
-     "P. Ekwah",
-     "F. Oppegård",
-     "R. Faivre",
-     "K. Danois",
-     "C. Archer"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "J. de Lange",
-     "T. Weah",
-     "C. Egan-Riley",
-     "N. Aguerd",
-     "U. Garcia",
-     "P. Højbjerg",
-     "T. Nnadi",
-     "Igor Paixão",
-     "H. Abdelli",
-     "A. Harit",
-     "A. Gouiri"
-    ]
-   }
-  },
-  "ou": [
-   0.5521628498727736,
-   0.44783715012722647
-  ],
-  "btts": [
-   0.5875760492213787,
-   0.4124239507786211
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 4.04,
-    "edge": -0.02605884098714062
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.94,
-    "edge": 0.001913359402262449
-   },
-   {
-    "book": "1xBet",
-    "odd": 2.0,
-    "edge": 0.009265449754258581
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 83,
-   "gh": 0,
-   "ga": 2,
-   "at": "2026-11-29T15:45:41.492548+00:00"
-  }
- },
- {
   "league": "الدوري العراقي",
   "type": "arab",
   "en": "Iraq Iraqi League",
@@ -296,160 +100,10 @@
   "nbooks": 6,
   "live": {
    "st": "2H",
-   "min": 82,
+   "min": 90,
    "gh": 1,
    "ga": 1,
-   "at": "2026-11-29T15:45:41.492548+00:00"
-  }
- },
- {
-  "league": "الدوري العراقي",
-  "type": "arab",
-  "en": "Iraq Iraqi League",
-  "id": 1628051,
-  "kickoff": "2026-11-29T17:00:00+03:00",
-  "home": "Al Karkh",
-  "away": "Al Zawra'a",
-  "p": [
-   0.21125661260948747,
-   0.2691006851097043,
-   0.5196427022808082
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": [
-   0.4680851063829787,
-   0.5319148936170213
-  ],
-  "btts": [
-   0.5116027248545091,
-   0.48839727514549086
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 4.28,
-    "edge": -0.09582169803139362
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.36,
-    "edge": -0.09582169803139351
-   },
-   {
-    "book": "Bet365",
-    "odd": 1.83,
-    "edge": -0.0490538548261209
-   }
-  ],
-  "nbooks": 6,
-  "live": {
-   "st": "2H",
-   "min": 87,
-   "gh": 0,
-   "ga": 0,
-   "at": "2026-11-29T15:45:41.492548+00:00"
-  }
- },
- {
-  "league": "الدوري الإنجليزي",
-  "type": "top",
-  "en": "Premier League",
-  "id": 1557478,
-  "kickoff": "2026-11-29T17:05:00+03:00",
-  "home": "Brighton",
-  "away": "Newcastle",
-  "p": [
-   0.6213390140835264,
-   0.21684314585465359,
-   0.16181784006181993
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "Costinha",
-    "E. Ferguson",
-    "K. Mitoma",
-    "M. Yalcouye",
-    "Z. Yohanna",
-    "M. O'Riley",
-    "S. Tzimas"
-   ],
-   "away": [
-    "E. Jaouen",
-    "Joelinton"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "B. Verbruggen",
-     "O. Boscagli",
-     "M. Svoboda",
-     "L. Vušković",
-     "F. Kadıoğlu",
-     "José María Andrés Baixauli",
-     "P. Groß",
-     "D. Gómez",
-     "Y. Ayari",
-     "M. De Cuyper",
-     "G. Rutter"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "L. Horníček",
-     "T. Livramento",
-     "M. Thiaw",
-     "D. Burn",
-     "L. Hall",
-     "J. Ramsey",
-     "L. Miley",
-     "A. Elanga",
-     "J. Willock",
-     "H. Barnes",
-     "W. Osula"
-    ]
-   }
-  },
-  "ou": [
-   0.6014851485148515,
-   0.3985148514851485
-  ],
-  "btts": [
-   0.569784602604291,
-   0.4302153973957091
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 1.6,
-    "edge": -0.005857577466357622
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.68,
-    "edge": 0.014825922599778663
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 5.99,
-    "edge": -0.030711138029698604
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 82,
-   "gh": 0,
-   "ga": 1,
-   "at": "2026-11-29T15:45:41.492548+00:00"
+   "at": "2026-11-29T16:01:13.802778+00:00"
   }
  },
  {
@@ -547,10 +201,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 82,
-   "gh": 0,
+   "min": 90,
+   "gh": 2,
    "ga": 3,
-   "at": "2026-11-29T15:45:41.492548+00:00"
+   "at": "2026-11-29T16:01:13.802778+00:00"
   }
  },
  {
@@ -644,10 +298,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 80,
+   "min": 90,
    "gh": 1,
    "ga": 2,
-   "at": "2026-11-29T15:45:41.492548+00:00"
+   "at": "2026-11-29T16:01:13.802778+00:00"
   }
  },
  {
@@ -746,10 +400,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 81,
+   "min": 90,
    "gh": 0,
    "ga": 2,
-   "at": "2026-11-29T15:45:41.492548+00:00"
+   "at": "2026-11-29T16:01:13.802778+00:00"
   }
  },
  {
@@ -799,10 +453,10 @@
   "nbooks": 8,
   "live": {
    "st": "2H",
-   "min": 62,
+   "min": 77,
    "gh": 1,
    "ga": 1,
-   "at": "2026-11-29T15:45:41.492548+00:00"
+   "at": "2026-11-29T16:01:13.802778+00:00"
   }
  },
  {
@@ -890,10 +544,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 56,
+   "min": 71,
    "gh": 2,
    "ga": 1,
-   "at": "2026-11-29T15:45:41.492548+00:00"
+   "at": "2026-11-29T16:01:13.802778+00:00"
   }
  },
  {
@@ -984,10 +638,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 30,
+   "min": 45,
    "gh": 1,
    "ga": 2,
-   "at": "2026-11-29T15:45:41.492548+00:00"
+   "at": "2026-11-29T16:01:13.802778+00:00"
   }
  },
  {
@@ -1070,10 +724,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 16,
+   "min": 31,
    "gh": 0,
    "ga": 0,
-   "at": "2026-11-29T15:45:41.492548+00:00"
+   "at": "2026-11-29T16:01:13.802778+00:00"
   }
  },
  {
@@ -1195,7 +849,40 @@
     "A. Semenyo"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "David Raya",
+     "J. Timber",
+     "E. Konsa",
+     "Gabriel Magalhães",
+     "R. Calafiori",
+     "Bruno Guimarães",
+     "Mikel Merino",
+     "N. Madueke",
+     "M. Ødegaard",
+     "C. Tzolis",
+     "K. Havertz"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "G. Donnarumma",
+     "Matheus Nunes",
+     "A. Khusanov",
+     "M. Guéhi",
+     "J. Gvardiol",
+     "E. Anderson",
+     "A. Bouaddi",
+     "I. Ndiaye",
+     "E. Fernández",
+     "J. Doku",
+     "E. Haaland"
+    ]
+   }
+  },
   "ou": [
    0.5864661654135338,
    0.41353383458646614
@@ -1262,7 +949,40 @@
     "S. Mounie"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-5-2",
+    "xi": [
+     "O. Baumann",
+     "V. Coufal",
+     "K. Machida",
+     "M. Rots",
+     "B. Conté",
+     "P. Wimmer",
+     "L. Avdullahu",
+     "A. Prass",
+     "A. Daghim",
+     "T. Lemperle",
+     "A. Kramarić"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "F. Dahmen",
+     "Abdulay Bah",
+     "Y. Keitel",
+     "C. Brackelmann",
+     "M. Wolf",
+     "R. Fellhauer",
+     "F. Rieder",
+     "Hennes Behrens",
+     "A. Kade",
+     "A. Claude-Maurice",
+     "M. Gregoritsch"
+    ]
+   }
+  },
   "ou": [
    0.7426798121304161,
    0.2573201878695839
@@ -1795,9 +1515,9 @@
   "home": "Real Sociedad",
   "away": "Sevilla",
   "p": [
-   0.4501081699497821,
-   0.2675985558331581,
-   0.28229327421705985
+   0.45125167044228304,
+   0.2670420844261182,
+   0.2817062451315987
   ],
   "source": "Pinnacle",
   "out": {
@@ -1815,36 +1535,36 @@
   },
   "lineups": null,
   "ou": [
-   0.5620253164556962,
-   0.43797468354430374
+   0.5634517766497462,
+   0.4365482233502538
   ],
   "btts": [
-   0.5872299761869939,
-   0.41277002381300615
+   0.5898584069172144,
+   0.4101415930827855
   ],
   "best": [
    {
     "book": "1xBet",
     "odd": 2.19,
-    "edge": -0.014263107809977305
+    "edge": -0.011758841731400183
    },
    {
     "book": "1xBet",
     "odd": 3.72,
-    "edge": -0.004533372300651761
+    "edge": -0.006603445934840191
    },
    {
-    "book": "Pinnacle",
-    "odd": 3.46,
-    "edge": -0.023265271208972926
+    "book": "Betfair",
+    "odd": 3.5,
+    "edge": -0.014028142039404612
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.0014931770445576475,
-    0.013425022838961687,
-    -0.011931845794403928
+    -0.0003496765520566991,
+    0.012868551431921782,
+    -0.012518874879865083
    ],
    "since": "26/11 00:01"
   }
@@ -2425,7 +2145,14 @@
    }
   ],
   "nbooks": 5,
-  "move": null
+  "move": {
+   "diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "since": "29/11 18:45"
+  }
  },
  {
   "league": "الدوري الجزائري",
@@ -2493,7 +2220,14 @@
    }
   ],
   "nbooks": 3,
-  "move": null
+  "move": {
+   "diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "since": "29/11 18:45"
+  }
  },
  {
   "league": "الدوري الكويتي",
@@ -2540,7 +2274,14 @@
    }
   ],
   "nbooks": 5,
-  "move": null
+  "move": {
+   "diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "since": "29/11 18:45"
+  }
  },
  {
   "league": "الدوري الإنجليزي",
