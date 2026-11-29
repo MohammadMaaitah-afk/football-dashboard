@@ -54,344 +54,6 @@
   }
  },
  {
-  "league": "الدوري الفرنسي",
-  "type": "top",
-  "en": "Ligue 1",
-  "id": 1552836,
-  "kickoff": "2026-11-29T19:15:00+03:00",
-  "home": "Toulouse",
-  "away": "Rennes",
-  "p": [
-   0.42997732014877976,
-   0.25618071305452234,
-   0.3138419667966978
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "R. Messali"
-   ],
-   "away": [
-    "C. Cresswell",
-    "V. Rongier",
-    "A. Thomasson",
-    "M. Camara",
-    "B. Samba"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-4-2",
-    "xi": [
-     "G. Restes",
-     "I. Diallo",
-     "M. McKenzie",
-     "R. Nicolaisen",
-     "C. Tapé",
-     "T. Jørgensen",
-     "C. Cásseres",
-     "N. Sigur",
-     "S. Oppong",
-     "J. Russell-Rowe",
-     "C. Tengstedt"
-    ]
-   },
-   "away": {
-    "formation": "5-3-2",
-    "xi": [
-     "Kilian Belazzoug",
-     "Q. Merlin",
-     "A. Ait Boudlal",
-     "H. Do Marcolino",
-     "A. Rouault",
-     "M. Nagida",
-     "S. Szymański",
-     "V. Rongier",
-     "Mousa Tamari",
-     "B. Dia",
-     "E. Lepaul"
-    ]
-   }
-  },
-  "ou": [
-   0.6127450980392156,
-   0.3872549019607843
-  ],
-  "btts": [
-   0.6388144064383912,
-   0.3611855935616089
-  ],
-  "best": [
-   {
-    "book": "SBO",
-    "odd": 2.4,
-    "edge": 0.0319455683570713
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.82,
-    "edge": -0.02138967613172471
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.11,
-    "edge": -0.023951483262269924
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 3,
-   "ga": 1,
-   "at": "2026-11-29T18:15:43.424988+00:00"
-  }
- },
- {
-  "league": "الدوري الإنجليزي",
-  "type": "top",
-  "en": "Premier League",
-  "id": 1557477,
-  "kickoff": "2026-11-29T19:30:00+03:00",
-  "home": "Arsenal",
-  "away": "Manchester City",
-  "p": [
-   0.48750412488467165,
-   0.2572581133956051,
-   0.2552377617197234
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "B. Saka",
-    "M. Zubimendi",
-    "D. Raya"
-   ],
-   "away": [
-    "A. Semenyo"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "David Raya",
-     "J. Timber",
-     "E. Konsa",
-     "Gabriel Magalhães",
-     "R. Calafiori",
-     "Bruno Guimarães",
-     "Mikel Merino",
-     "N. Madueke",
-     "M. Ødegaard",
-     "C. Tzolis",
-     "K. Havertz"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "G. Donnarumma",
-     "Matheus Nunes",
-     "A. Khusanov",
-     "M. Guéhi",
-     "J. Gvardiol",
-     "E. Anderson",
-     "A. Bouaddi",
-     "I. Ndiaye",
-     "E. Fernández",
-     "J. Doku",
-     "E. Haaland"
-    ]
-   }
-  },
-  "ou": [
-   0.5864661654135338,
-   0.41353383458646614
-  ],
-  "btts": [
-   0.6020442581385163,
-   0.39795574186148375
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 2.04,
-    "edge": -0.005491585235269825
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.94,
-    "edge": 0.01359696677868416
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.82,
-    "edge": -0.024991750230656695
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 86,
-   "gh": 2,
-   "ga": 2,
-   "at": "2026-11-29T18:15:43.424988+00:00"
-  }
- },
- {
-  "league": "الدوري الألماني",
-  "type": "top",
-  "en": "Bundesliga",
-  "id": 1575232,
-  "kickoff": "2026-11-29T19:30:00+03:00",
-  "home": "1899 Hoffenheim",
-  "away": "FC Augsburg",
-  "p": [
-   0.5228636380576156,
-   0.2114187753885142,
-   0.26571758655387023
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "W. Burger",
-    "N. De Cat",
-    "V. Gendrey",
-    "A. Hajdari",
-    "R. Hranac",
-    "O. Kabak"
-   ],
-   "away": [
-    "N. Banks",
-    "J. Gouweleeuw",
-    "H. Massengo",
-    "C. Matsima",
-    "S. Mounie"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-5-2",
-    "xi": [
-     "O. Baumann",
-     "V. Coufal",
-     "K. Machida",
-     "M. Rots",
-     "B. Conté",
-     "P. Wimmer",
-     "L. Avdullahu",
-     "A. Prass",
-     "A. Daghim",
-     "T. Lemperle",
-     "A. Kramarić"
-    ]
-   },
-   "away": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "F. Dahmen",
-     "Abdulay Bah",
-     "Y. Keitel",
-     "C. Brackelmann",
-     "M. Wolf",
-     "R. Fellhauer",
-     "F. Rieder",
-     "Hennes Behrens",
-     "A. Kade",
-     "A. Claude-Maurice",
-     "M. Gregoritsch"
-    ]
-   }
-  },
-  "ou": [
-   0.7426798121304161,
-   0.2573201878695839
-  ],
-  "btts": [
-   0.7276120158658952,
-   0.27238798413410475
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 1.86,
-    "edge": -0.027473633212834914
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.67,
-    "edge": -0.012674318935638751
-   },
-   {
-    "book": "Betfair",
-    "odd": 3.8,
-    "edge": 0.009726828904706775
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 79,
-   "gh": 0,
-   "ga": 4,
-   "at": "2026-11-29T18:15:43.424988+00:00"
-  }
- },
- {
-  "league": "الدوري العراقي",
-  "type": "arab",
-  "en": "Iraq Iraqi League",
-  "id": 1628054,
-  "kickoff": "2026-11-29T19:30:00+03:00",
-  "home": "Duhok",
-  "away": "Diyala",
-  "p": [
-   0.5322436235909915,
-   0.25820151977777267,
-   0.2095548566312358
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": [
-   0.48387096774193555,
-   0.5161290322580646
-  ],
-  "btts": [
-   0.5134267409837023,
-   0.48657325901629767
-  ],
-  "best": [
-   {
-    "book": "Bet365",
-    "odd": 1.8,
-    "edge": -0.041961477536215264
-   },
-   {
-    "book": "Marathonbet",
-    "odd": 3.45,
-    "edge": -0.10920475676668429
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.42,
-    "edge": -0.07376753368993783
-   }
-  ],
-  "nbooks": 6,
-  "live": {
-   "st": "2H",
-   "min": 88,
-   "gh": 3,
-   "ga": 1,
-   "at": "2026-11-29T18:15:43.424988+00:00"
-  }
- },
- {
   "league": "الدوري العراقي",
   "type": "arab",
   "en": "Iraq Iraqi League",
@@ -438,63 +100,10 @@
   "nbooks": 6,
   "live": {
    "st": "2H",
-   "min": 79,
+   "min": 90,
    "gh": 0,
    "ga": 0,
-   "at": "2026-11-29T18:15:43.424988+00:00"
-  }
- },
- {
-  "league": "الدوري الكويتي",
-  "type": "arab",
-  "en": "Kuwait Premier League",
-  "id": 1622668,
-  "kickoff": "2026-11-29T19:35:00+03:00",
-  "home": "Al Nasar",
-  "away": "Al Jahra",
-  "p": [
-   0.5099378978661147,
-   0.27061121573876634,
-   0.219450886395119
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": [
-   0.5132978723404255,
-   0.48670212765957455
-  ],
-  "btts": [
-   0.5304096305968923,
-   0.4695903694031078
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 1.8,
-    "edge": -0.0821117838409936
-   },
-   {
-    "book": "Bet365",
-    "odd": 3.75,
-    "edge": 0.014792059020373838
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.26,
-    "edge": -0.06513922395679306
-   }
-  ],
-  "nbooks": 8,
-  "live": {
-   "st": "2H",
-   "min": 81,
-   "gh": 3,
-   "ga": 0,
-   "at": "2026-11-29T18:15:43.424988+00:00"
+   "at": "2026-11-29T18:31:01.442489+00:00"
   }
  },
  {
@@ -586,10 +195,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 55,
+   "min": 70,
    "gh": 3,
    "ga": 0,
-   "at": "2026-11-29T18:15:43.424988+00:00"
+   "at": "2026-11-29T18:31:01.442489+00:00"
   }
  },
  {
@@ -682,11 +291,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "1H",
-   "min": 44,
+   "st": "HT",
+   "min": 45,
    "gh": 1,
    "ga": 1,
-   "at": "2026-11-29T18:15:43.424988+00:00"
+   "at": "2026-11-29T18:31:01.442489+00:00"
   }
  },
  {
@@ -776,13 +385,12 @@
    }
   ],
   "nbooks": 9,
-  "move": {
-   "diff": [
-    0.003105239157245865,
-    0.001624746160514945,
-    -0.004729985317760865
-   ],
-   "since": "26/11 00:01"
+  "live": {
+   "st": "1H",
+   "min": 1,
+   "gh": 0,
+   "ga": 0,
+   "at": "2026-11-29T18:31:01.442489+00:00"
   }
  },
  {
@@ -1208,47 +816,47 @@
   "home": "Al Sulaibikhat",
   "away": "Al Qadsia",
   "p": [
-   0.10904148256883033,
-   0.18684575161585193,
-   0.7041127658153177
+   0.10400584038613374,
+   0.18650607891791982,
+   0.7094880806959465
   ],
-  "source": "متوسط 4 شركات",
+  "source": "متوسط 5 شركات",
   "out": {
    "home": [],
    "away": []
   },
   "lineups": null,
   "ou": [
-   0.590265960153161,
-   0.4097340398468389
+   0.5932943886641731,
+   0.40670561133582706
   ],
   "btts": [
-   0.48313746210671027,
-   0.5168625378932897
+   0.4802994656718179,
+   0.5197005343281821
   ],
   "best": [
    {
     "book": "1xBet",
-    "odd": 9.3,
-    "edge": 0.014085787890122159
+    "odd": 10.1,
+    "edge": 0.050458987899950625
    },
    {
     "book": "Bet365",
     "odd": 5.0,
-    "edge": -0.06577124192074035
+    "edge": -0.06746960541040092
    },
    {
     "book": "Betano",
     "odd": 1.31,
-    "edge": -0.07761227678193383
+    "edge": -0.07057061428831002
    }
   ],
-  "nbooks": 4,
+  "nbooks": 5,
   "move": {
    "diff": [
-    0.0,
-    0.0,
-    0.0
+    -0.005035642182696587,
+    -0.0003396726979321141,
+    0.005375314880628812
    ],
    "since": "29/11 18:31"
   }
