@@ -54,101 +54,6 @@
   }
  },
  {
-  "league": "الدوري الألماني",
-  "type": "top",
-  "en": "Bundesliga",
-  "id": 1575230,
-  "kickoff": "2026-11-29T21:30:00+03:00",
-  "home": "Borussia Dortmund",
-  "away": "Bayer Leverkusen",
-  "p": [
-   0.45577318759322716,
-   0.23847301257934136,
-   0.3057537998274314
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "E. Can",
-    "S. Inacio",
-    "G. Konstantelias",
-    "J. Lerma"
-   ],
-   "away": [
-    "K. Eichhorn",
-    "M. Terrier",
-    "L. Vazquez"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "G. Kobel",
-     "Kouakou Joane Gadou",
-     "W. Anton",
-     "N. Schlotterbeck",
-     "D. Svensson",
-     "J. Bellingham",
-     "J. Veerman",
-     "F. Nmecha",
-     "K. Karetsas",
-     "S. Guirassy",
-     "M. Beier"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "M. Flekken",
-     "J. Quansah",
-     "E. Tapsoba",
-     "F. Medina",
-     "Miguel Gutiérrez",
-     "E. Fernández",
-     "Aleix García",
-     "N. Tella",
-     "I. Maza",
-     "Afonso Moreira",
-     "P. Schick"
-    ]
-   }
-  },
-  "ou": [
-   0.6516587677725119,
-   0.34834123222748814
-  ],
-  "btts": [
-   0.6653298827210768,
-   0.33467011727892315
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 2.18,
-    "edge": -0.006414451046764746
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.12,
-    "edge": -0.01749118817311357
-   },
-   {
-    "book": "Betfair",
-    "odd": 3.2,
-    "edge": -0.021587840552219517
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 85,
-   "gh": 1,
-   "ga": 2,
-   "at": "2026-11-29T20:15:41.144304+00:00"
-  }
- },
- {
   "league": "الدوري الإيطالي",
   "type": "top",
   "en": "Serie A",
@@ -238,10 +143,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 29,
+   "min": 44,
    "gh": 0,
    "ga": 0,
-   "at": "2026-11-29T20:15:41.144304+00:00"
+   "at": "2026-11-29T20:31:01.036925+00:00"
   }
  },
  {
@@ -341,10 +246,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 31,
+   "min": 45,
    "gh": 1,
    "ga": 1,
-   "at": "2026-11-29T20:15:41.144304+00:00"
+   "at": "2026-11-29T20:31:01.036925+00:00"
   }
  },
  {
@@ -436,10 +341,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 12,
+   "min": 27,
    "gh": 0,
    "ga": 1,
-   "at": "2026-11-29T20:15:41.144304+00:00"
+   "at": "2026-11-29T20:31:01.036925+00:00"
   }
  },
  {
