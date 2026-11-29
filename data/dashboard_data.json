@@ -54,359 +54,6 @@
   }
  },
  {
-  "league": "الدوري العراقي",
-  "type": "arab",
-  "en": "Iraq Iraqi League",
-  "id": 1628050,
-  "kickoff": "2026-11-29T17:00:00+03:00",
-  "home": "Al-Jolan SC",
-  "away": "Erbil",
-  "p": [
-   0.22136435748281336,
-   0.2811739820200952,
-   0.49746166049709145
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": [
-   0.45945945945945943,
-   0.5405405405405405
-  ],
-  "btts": [
-   0.4995383816909702,
-   0.5004616183090298
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 4.09,
-    "edge": -0.09461977789529341
-   },
-   {
-    "book": "Marathonbet",
-    "odd": 3.36,
-    "edge": -0.055255420412480216
-   },
-   {
-    "book": "Bet365",
-    "odd": 1.95,
-    "edge": -0.02994976203067168
-   }
-  ],
-  "nbooks": 6,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 1,
-   "ga": 1,
-   "at": "2026-11-29T16:01:13.802778+00:00"
-  }
- },
- {
-  "league": "الدوري الإنجليزي",
-  "type": "top",
-  "en": "Premier League",
-  "id": 1557479,
-  "kickoff": "2026-11-29T17:05:00+03:00",
-  "home": "Crystal Palace",
-  "away": "Hull City",
-  "p": [
-   0.48481955123972825,
-   0.26337494540320366,
-   0.25180550335706814
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "J. Mateta",
-    "Y. Pino",
-    "C. Riad",
-    "I. Sarr",
-    "T. Tomiyasu"
-   ],
-   "away": [
-    "I. Ansah",
-    "J. Gelhardt",
-    "C. Hughes",
-    "T. Iroegbunam",
-    "E. Matazo",
-    "H. Morita",
-    "M. Targett",
-    "R. Vaz"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "D. Henderson",
-     "Óscar Mingueza",
-     "A. Disasi",
-     "C. Richards",
-     "T. Mitchell",
-     "J. Lerma",
-     "A. Wharton",
-     "D. McNeil",
-     "D. Kamada",
-     "E. Guessand",
-     "J. Strand Larsen"
-    ]
-   },
-   "away": {
-    "formation": "5-4-1",
-    "xi": [
-     "K. Tzolakis",
-     "B. Norton-Cuffy",
-     "J. Egan",
-     "S. Ajayi",
-     "N. Mendy",
-     "E. Stroud",
-     "M. Belloumi",
-     "L. Gourna-Douath",
-     "R. Slater",
-     "S. Thomas",
-     "O. McBurnie"
-    ]
-   }
-  },
-  "ou": [
-   0.5594936708860759,
-   0.44050632911392407
-  ],
-  "btts": [
-   0.5762454501178222,
-   0.4237545498821778
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 2.01,
-    "edge": -0.02551270200814637
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.94,
-    "edge": 0.03769728488862234
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.92,
-    "edge": -0.012922426840292878
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 2,
-   "ga": 3,
-   "at": "2026-11-29T16:01:13.802778+00:00"
-  }
- },
- {
-  "league": "الدوري الإنجليزي",
-  "type": "top",
-  "en": "Premier League",
-  "id": 1557481,
-  "kickoff": "2026-11-29T17:05:00+03:00",
-  "home": "Fulham",
-  "away": "Bournemouth",
-  "p": [
-   0.33302044182308077,
-   0.2828260563888773,
-   0.384153501788042
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "J. Andersen",
-    "O. Bobb",
-    "B. Lecomte",
-    "E. Smith Rowe"
-   ],
-   "away": [
-    "J. Araujo",
-    "J. Sanchez",
-    "A. Toth",
-    "B. Gannon-Doak",
-    "E. J. Kroupi"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "B. Leno",
-     "K. Tete",
-     "D. Affengruber",
-     "C. Bassey",
-     "R. Sessegnon",
-     "S. Berge",
-     "S. Charles",
-     "Gonzalo García",
-     "Joshua King",
-     "A. Iwobi",
-     "Rodrigo Muniz"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Đ. Petrović",
-     "A. Smith",
-     "J. Hill",
-     "António Silva",
-     "A. Truffert",
-     "T. Adams",
-     "R. Christie",
-     "Rayan",
-     "E. Kroupi",
-     "M. Tavernier",
-     "Evanilson"
-    ]
-   }
-  },
-  "ou": [
-   0.5089974293059126,
-   0.4910025706940874
-  ],
-  "btts": [
-   0.5779864158571062,
-   0.4220135841428938
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 2.93,
-    "edge": -0.02425010545837325
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.72,
-    "edge": 0.05211292976662363
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 2.54,
-    "edge": -0.02425010545837336
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 1,
-   "ga": 2,
-   "at": "2026-11-29T16:01:13.802778+00:00"
-  }
- },
- {
-  "league": "الدوري الإنجليزي",
-  "type": "top",
-  "en": "Premier League",
-  "id": 1557486,
-  "kickoff": "2026-11-29T17:05:00+03:00",
-  "home": "Sunderland",
-  "away": "Tottenham",
-  "p": [
-   0.22831922379289651,
-   0.28176967791782315,
-   0.48991109828928037
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "D. Ballard",
-    "B. Brobbey",
-    "K. Danso",
-    "H. Diarra",
-    "R. Mundle",
-    "G. Xhaka",
-    "D. Methalie"
-   ],
-   "away": [
-    "T. Adarabioyo",
-    "M. Mudryk",
-    "W. Odobert",
-    "Savio",
-    "X. Simons",
-    "M. Tel",
-    "L. Bergvall"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "R. Roefs",
-     "T. Meunier",
-     "N. Mukiele",
-     "L. O&apos;Nien",
-     "Reinildo",
-     "Jules Ahoka",
-     "N. Sadiki",
-     "T. Hume",
-     "E. Le Fée",
-     "C. Talbi",
-     "W. Isidor"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "A. Kinský",
-     "A. Gray",
-     "J. van Hecke",
-     "M. van de Ven",
-     "A. Robertson",
-     "S. Tonali",
-     "R. Bentancur",
-     "M. Kudus",
-     "J. Maddison",
-     "Omar Marmoush",
-     "D. Solanke"
-    ]
-   }
-  },
-  "ou": [
-   0.47193877551020413,
-   0.5280612244897959
-  ],
-  "btts": [
-   0.5136368963625338,
-   0.48636310363746615
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 4.27,
-    "edge": -0.025076914404332018
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.74,
-    "edge": 0.053818595412658654
-   },
-   {
-    "book": "SBO",
-    "odd": 2.01,
-    "edge": -0.015278692438546515
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 0,
-   "ga": 2,
-   "at": "2026-11-29T16:01:13.802778+00:00"
-  }
- },
- {
   "league": "الدوري الكويتي",
   "type": "arab",
   "en": "Kuwait Premier League",
@@ -453,10 +100,10 @@
   "nbooks": 8,
   "live": {
    "st": "2H",
-   "min": 77,
+   "min": 90,
    "gh": 1,
    "ga": 1,
-   "at": "2026-11-29T16:01:13.802778+00:00"
+   "at": "2026-11-29T16:15:44.217585+00:00"
   }
  },
  {
@@ -544,10 +191,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 71,
+   "min": 86,
    "gh": 2,
    "ga": 1,
-   "at": "2026-11-29T16:01:13.802778+00:00"
+   "at": "2026-11-29T16:15:44.217585+00:00"
   }
  },
  {
@@ -637,11 +284,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "1H",
+   "st": "HT",
    "min": 45,
    "gh": 1,
    "ga": 2,
-   "at": "2026-11-29T16:01:13.802778+00:00"
+   "at": "2026-11-29T16:15:44.217585+00:00"
   }
  },
  {
@@ -724,10 +371,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 31,
-   "gh": 0,
+   "min": 45,
+   "gh": 1,
    "ga": 0,
-   "at": "2026-11-29T16:01:13.802778+00:00"
+   "at": "2026-11-29T16:15:44.217585+00:00"
   }
  },
  {
@@ -816,13 +463,12 @@
    }
   ],
   "nbooks": 9,
-  "move": {
-   "diff": [
-    0.059429408684663676,
-    -0.0069183460338202996,
-    -0.05251106265084349
-   ],
-   "since": "26/11 00:01"
+  "live": {
+   "st": "1H",
+   "min": 1,
+   "gh": 0,
+   "ga": 0,
+   "at": "2026-11-29T16:15:44.217585+00:00"
   }
  },
  {
@@ -927,9 +573,9 @@
   "home": "1899 Hoffenheim",
   "away": "FC Augsburg",
   "p": [
-   0.5212850134514955,
-   0.2123753758506093,
-   0.26633961069789525
+   0.5228636380576156,
+   0.2114187753885142,
+   0.26571758655387023
   ],
   "source": "Pinnacle",
   "out": {
@@ -988,32 +634,32 @@
    0.2573201878695839
   ],
   "btts": [
-   0.728057136259069,
-   0.27194286374093096
+   0.7276120158658952,
+   0.27238798413410475
   ],
   "best": [
    {
     "book": "Pinnacle",
-    "odd": 1.87,
-    "edge": -0.02519702484570341
+    "odd": 1.86,
+    "edge": -0.027473633212834914
    },
    {
     "book": "1xBet",
     "odd": 4.67,
-    "edge": -0.00820699477765452
+    "edge": -0.012674318935638751
    },
    {
     "book": "Betfair",
     "odd": 3.8,
-    "edge": 0.01209052065200189
+    "edge": 0.009726828904706775
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.04091952179836078,
-    0.012170034105318889,
-    0.028749487693042003
+    -0.039340897192240654,
+    0.011213433643223775,
+    0.02812746354901699
    ],
    "since": "26/11 00:01"
   }
@@ -1092,8 +738,8 @@
   },
   "lineups": null,
   "ou": [
-   0.5388739946380697,
-   0.4611260053619303
+   0.5378378378378379,
+   0.46216216216216216
   ],
   "btts": [
    0.5394683322195594,
@@ -1150,8 +796,8 @@
    0.48670212765957455
   ],
   "btts": [
-   0.5321552367929007,
-   0.4678447632070994
+   0.5304096305968923,
+   0.4695903694031078
   ],
   "best": [
    {
@@ -1170,7 +816,7 @@
     "edge": -0.06513922395679306
    }
   ],
-  "nbooks": 7,
+  "nbooks": 8,
   "move": {
    "diff": [
     -0.03305000099457467,
