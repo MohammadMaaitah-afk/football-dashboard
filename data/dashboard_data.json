@@ -54,103 +54,6 @@
   }
  },
  {
-  "league": "الدوري الإيطالي",
-  "type": "top",
-  "en": "Serie A",
-  "id": 1550215,
-  "kickoff": "2026-11-29T14:30:00+03:00",
-  "home": "Udinese",
-  "away": "Fiorentina",
-  "p": [
-   0.2787379892195922,
-   0.2803491914694165,
-   0.4409128193109913
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "N. Bertola",
-    "K. Davis",
-    "I. Gueye",
-    "E. Ebosse",
-    "J. Piotrowski"
-   ],
-   "away": [
-    "F. Parisi",
-    "M. Pongracic",
-    "R. Sottil",
-    "Viery"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "M. Okoye",
-     "J. Abankwah",
-     "C. Kabasele",
-     "O. Solet",
-     "M. Vojvoda",
-     "J. Karlström",
-     "Oier Zarraga",
-     "H. Kamara",
-     "S. Lovrić",
-     "J. Ekkelenkamp",
-     "N. Zaniolo"
-    ]
-   },
-   "away": {
-    "formation": "4-3-3",
-    "xi": [
-     "David de Gea",
-     "Álex Jiménez",
-     "R. Drăgușin",
-     "L. Ranieri",
-     "João Mário",
-     "C. Ndour",
-     "N. Fagioli",
-     "M. Brescianini",
-     "Franco Mastantuono",
-     "Mateo Pellegrino",
-     "A. Njie"
-    ]
-   }
-  },
-  "ou": [
-   0.5038560411311055,
-   0.4961439588688946
-  ],
-  "btts": [
-   0.5563970959074136,
-   0.44360290409258646
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 3.48,
-    "edge": -0.029991797515819152
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.66,
-    "edge": 0.026078040778064526
-   },
-   {
-    "book": "SBO",
-    "odd": 2.23,
-    "edge": -0.016764412936489448
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 86,
-   "gh": 1,
-   "ga": 0,
-   "at": "2026-11-29T13:15:52.855184+00:00"
-  }
- },
- {
   "league": "الدوري الإنجليزي",
   "type": "top",
   "en": "Premier League",
@@ -240,10 +143,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 58,
+   "min": 73,
    "gh": 1,
    "ga": 1,
-   "at": "2026-11-29T13:15:52.855184+00:00"
+   "at": "2026-11-29T13:30:59.274929+00:00"
   }
  },
  {
@@ -337,10 +240,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 15,
+   "min": 30,
    "gh": 0,
    "ga": 0,
-   "at": "2026-11-29T13:15:52.855184+00:00"
+   "at": "2026-11-29T13:30:59.274929+00:00"
   }
  },
  {
@@ -423,10 +326,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 14,
+   "min": 30,
    "gh": 0,
    "ga": 1,
-   "at": "2026-11-29T13:15:52.855184+00:00"
+   "at": "2026-11-29T13:30:59.274929+00:00"
   }
  },
  {
@@ -476,10 +379,10 @@
   "nbooks": 7,
   "live": {
    "st": "1H",
-   "min": 15,
-   "gh": 0,
+   "min": 31,
+   "gh": 1,
    "ga": 0,
-   "at": "2026-11-29T13:15:52.855184+00:00"
+   "at": "2026-11-29T13:30:59.274929+00:00"
   }
  },
  {
@@ -529,10 +432,10 @@
   "nbooks": 6,
   "live": {
    "st": "1H",
-   "min": 15,
+   "min": 31,
    "gh": 0,
    "ga": 1,
-   "at": "2026-11-29T13:15:52.855184+00:00"
+   "at": "2026-11-29T13:30:59.274929+00:00"
   }
  },
  {
@@ -567,7 +470,40 @@
     "A. Vergara"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "A. Murić",
+     "S. Walukiewicz",
+     "J. Idzes",
+     "D. Ćaleta-Car",
+     "J. Doig",
+     "K. Thorstvedt",
+     "N. Matić",
+     "I. Sulemana",
+     "D. Berardi",
+     "K. Bowie",
+     "A. Laurienté"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "V. Milinković-Savić",
+     "L. Spinazzola",
+     "S. Beukema",
+     "Amir Rrahmani",
+     "M. Olivera",
+     "A. Zambo Anguissa",
+     "B. Gilmour",
+     "S. McTominay",
+     "M. Politano",
+     "R. Højlund",
+     "N. Lang"
+    ]
+   }
+  },
   "ou": [
    0.5864661654135338,
    0.41353383458646614
@@ -631,7 +567,40 @@
     "G. Kondogbia"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "P. Nardi",
+     "T. Siwe",
+     "S. Diomandé",
+     "A. Tuanzebe",
+     "M. Senaya",
+     "N. Ahamada",
+     "P. Ekwah",
+     "F. Oppegård",
+     "R. Faivre",
+     "K. Danois",
+     "C. Archer"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "J. de Lange",
+     "T. Weah",
+     "C. Egan-Riley",
+     "N. Aguerd",
+     "U. Garcia",
+     "P. Højbjerg",
+     "T. Nnadi",
+     "Igor Paixão",
+     "H. Abdelli",
+     "A. Harit",
+     "A. Gouiri"
+    ]
+   }
+  },
   "ou": [
    0.569620253164557,
    0.43037974683544306
@@ -1761,9 +1730,9 @@
   "home": "Borussia Dortmund",
   "away": "Bayer Leverkusen",
   "p": [
-   0.4411322106771766,
-   0.23962737370118237,
-   0.319240415621641
+   0.45577318759322716,
+   0.23847301257934136,
+   0.3057537998274314
   ],
   "source": "Pinnacle",
   "out": {
@@ -1781,8 +1750,8 @@
   },
   "lineups": null,
   "ou": [
-   0.649164677804296,
-   0.35083532219570407
+   0.6516587677725119,
+   0.34834123222748814
   ],
   "btts": [
    0.6583065321694577,
@@ -1790,27 +1759,27 @@
   ],
   "best": [
    {
-    "book": "Pinnacle",
-    "odd": 2.2,
-    "edge": -0.029509136510211365
+    "book": "1xBet",
+    "odd": 2.18,
+    "edge": -0.006414451046764746
    },
    {
     "book": "1xBet",
     "odd": 4.12,
-    "edge": -0.012735220351128618
+    "edge": -0.01749118817311357
    },
    {
-    "book": "1xBet",
-    "odd": 3.18,
-    "edge": 0.015184521676818497
+    "book": "Pinnacle",
+    "odd": 3.19,
+    "edge": -0.02464537855049387
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.011535737758804676,
-    0.002779107282355947,
-    0.008756630476448757
+    0.003105239157245865,
+    0.001624746160514945,
+    -0.004729985317760865
    ],
    "since": "26/11 00:01"
   }
