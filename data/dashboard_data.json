@@ -179,7 +179,40 @@
     "A. Nallo"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "J. Pickford",
+     "J. O&apos;Brien",
+     "M. Keane",
+     "J. Branthwaite",
+     "V. Mykolenko",
+     "H. Hackney",
+     "J. Garner",
+     "T. Dibling",
+     "K. Dewsbury-Hall",
+     "J. Grealish",
+     "T. Barry"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Alisson Becker",
+     "J. Frimpong",
+     "J. Jacquet",
+     "V. van Dijk",
+     "M. Kerkez",
+     "D. Szoboszlai",
+     "A. Mac Allister",
+     "B. Barcola",
+     "F. Wirtz",
+     "R. Ngumoha",
+     "A. Isak"
+    ]
+   }
+  },
   "ou": [
    0.595,
    0.405
