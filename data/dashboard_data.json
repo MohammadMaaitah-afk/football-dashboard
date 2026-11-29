@@ -144,10 +144,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 71,
+   "min": 86,
    "gh": 1,
    "ga": 2,
-   "at": "2026-11-29T19:01:20.002132+00:00"
+   "at": "2026-11-29T19:15:53.424317+00:00"
   }
  },
  {
@@ -239,10 +239,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 32,
+   "min": 45,
    "gh": 1,
    "ga": 0,
-   "at": "2026-11-29T19:01:20.002132+00:00"
+   "at": "2026-11-29T19:15:53.424317+00:00"
   }
  },
  {
@@ -273,7 +273,40 @@
     "N. Gonzalez"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "J. Butez",
+     "Yan Couto",
+     "Jacobo Ramón Naveros",
+     "T. Chalobah",
+     "Álex Valle",
+     "Luis Milla",
+     "M. Perrone",
+     "L. da Cunha",
+     "N. Paz",
+     "M. Baturina",
+     "T. Douvikas"
+    ]
+   },
+   "away": {
+    "formation": "3-4-1-2",
+    "xi": [
+     "G. Vicario",
+     "P. Kalulu",
+     "Bremer",
+     "J. Lucumí",
+     "Z. Çelik",
+     "P. Sarr",
+     "T. Koopmeiners",
+     "A. Cambiaso",
+     "W. McKennie",
+     "R. Kolo Muani",
+     "N. Woltemade"
+    ]
+   }
+  },
   "ou": [
    0.526854219948849,
    0.4731457800511509
@@ -344,7 +377,40 @@
     "M. Salisu"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-4-3",
+    "xi": [
+     "D. Greif",
+     "R. Kluivert",
+     "F. Bacher",
+     "M. Niakhaté",
+     "Z. Athekame",
+     "T. Tessmann",
+     "C. Tolisso",
+     "Abner",
+     "E. Nuamah",
+     "K. Merah",
+     "Keito Nakamura"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "L. Hrádecký",
+     "J. Teze",
+     "E. Dier",
+     "Sadibou Sané",
+     "Vanderson",
+     "L. Camara",
+     "D. Zakaria",
+     "C. Mawissa Elebi",
+     "T. Minamino",
+     "M. Abline",
+     "F. Balogun"
+    ]
+   }
+  },
   "ou": [
    0.5244215938303342,
    0.47557840616966585
