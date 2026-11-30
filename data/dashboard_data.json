@@ -1,103 +1,5 @@
 [
  {
-  "league": "الدوري الإيطالي",
-  "type": "top",
-  "en": "Serie A",
-  "id": 1550208,
-  "kickoff": "2026-11-30T22:45:00+03:00",
-  "home": "Cagliari",
-  "away": "AC Milan",
-  "p": [
-   0.20246841376981772,
-   0.26536050960022434,
-   0.532171076629958
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "M. Felici",
-    "J. Liteta"
-   ],
-   "away": [
-    "D. Bartesaghi",
-    "S. Chukwueze",
-    "M. Gabbia",
-    "R. Loftus-Cheek",
-    "L. Modric",
-    "S. Pavlovic",
-    "A. Saelemaekers",
-    "P. Terracciano"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-5-2",
-    "xi": [
-     "E. Caprile",
-     "Zé Pedro",
-     "R. Kofler",
-     "J. Rodríguez",
-     "A. Fadera",
-     "A. Romano",
-     "H. Winks",
-     "M. Adopo",
-     "A. Obert",
-     "D. Maldini",
-     "P. Mendy"
-    ]
-   },
-   "away": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "M. Maignan",
-     "Mario Gila",
-     "K. De Winter",
-     "S. Bocoum",
-     "O. Hutchinson",
-     "A. Jashari",
-     "Y. Musah",
-     "Diego Moreira",
-     "A. Rabiot",
-     "C. Pulišić",
-     "Gonçalo Ramos"
-    ]
-   }
-  },
-  "ou": [
-   0.5063938618925831,
-   0.4936061381074168
-  ],
-  "btts": [
-   0.5252305827777829,
-   0.474769417222217
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 4.81,
-    "edge": -0.026126929767176788
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.94,
-    "edge": 0.04552040782488387
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 1.83,
-    "edge": -0.026126929767176788
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 88,
-   "gh": 0,
-   "ga": 1,
-   "at": "2026-11-30T21:31:10.388449+00:00"
-  }
- },
- {
   "league": "الدوري الإسباني",
   "type": "top",
   "en": "La Liga",
@@ -187,10 +89,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 73,
+   "min": 87,
    "gh": 0,
    "ga": 0,
-   "at": "2026-11-30T21:31:10.388449+00:00"
+   "at": "2026-11-30T21:45:42.941023+00:00"
   }
  },
  {
@@ -273,10 +175,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 63,
+   "min": 77,
    "gh": 0,
    "ga": 0,
-   "at": "2026-11-30T21:31:10.388449+00:00"
+   "at": "2026-11-30T21:45:42.941023+00:00"
   }
  },
  {
