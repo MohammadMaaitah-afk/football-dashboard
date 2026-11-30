@@ -88,10 +88,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 70,
+   "min": 85,
    "gh": 1,
    "ga": 2,
-   "at": "2026-11-30T19:01:18.033322+00:00"
+   "at": "2026-11-30T19:15:45.284680+00:00"
   }
  },
  {
@@ -127,7 +127,40 @@
     "P. Terracciano"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-5-2",
+    "xi": [
+     "E. Caprile",
+     "Zé Pedro",
+     "R. Kofler",
+     "J. Rodríguez",
+     "A. Fadera",
+     "A. Romano",
+     "H. Winks",
+     "M. Adopo",
+     "A. Obert",
+     "D. Maldini",
+     "P. Mendy"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "M. Maignan",
+     "Mario Gila",
+     "K. De Winter",
+     "S. Bocoum",
+     "O. Hutchinson",
+     "A. Jashari",
+     "Y. Musah",
+     "Diego Moreira",
+     "A. Rabiot",
+     "C. Pulišić",
+     "Gonçalo Ramos"
+    ]
+   }
+  },
   "ou": [
    0.5063938618925831,
    0.4936061381074168
