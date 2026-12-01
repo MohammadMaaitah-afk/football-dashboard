@@ -1,90 +1,5 @@
 [
  {
-  "league": "الدوري الجزائري",
-  "type": "arab",
-  "en": "Algeria Ligue 1",
-  "id": 1611464,
-  "kickoff": "2026-12-01T16:00:00+03:00",
-  "home": "Olympique Akbou",
-  "away": "Témouchent",
-  "p": [
-   0.573297297584031,
-   0.28490079117743006,
-   0.14180191123853877
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": {
-   "home": {
-    "formation": "",
-    "xi": [
-     "T. Addadi",
-     "Rayane Yesli",
-     "N. Zaâlani",
-     "mohand sediri",
-     "H. Messiad",
-     "R. Hitala",
-     "Khadim Diaw",
-     "A. Boutiche",
-     "M. Bencherifa",
-     "A. Belharrane",
-     "W. Zamoum"
-    ]
-   },
-   "away": {
-    "formation": "",
-    "xi": [
-     "Faris Boukerrit",
-     "S. Aissaoui",
-     "Boubaker Baouche",
-     "abdelilah barkat",
-     "Hamad Boutamina",
-     "lahcene bouziane",
-     "Mohamed Itim",
-     "Mohamed Larbi",
-     "mohamed senhadji",
-     "A. Meddah"
-    ]
-   }
-  },
-  "ou": [
-   0.34708737864077666,
-   0.6529126213592232
-  ],
-  "btts": [
-   0.35853661082741756,
-   0.6414633891725824
-  ],
-  "best": [
-   {
-    "book": "Dafabet",
-    "odd": 1.65,
-    "edge": -0.054059458986348896
-   },
-   {
-    "book": "Betfair",
-    "odd": 3.3,
-    "edge": -0.05982738911448082
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 6.59,
-    "edge": -0.0655254049380295
-   }
-  ],
-  "nbooks": 10,
-  "live": {
-   "st": "2H",
-   "min": 85,
-   "gh": 1,
-   "ga": 0,
-   "at": "2026-12-01T14:45:57.527243+00:00"
-  }
- },
- {
   "league": "الدوري الكويتي",
   "type": "arab",
   "en": "Kuwait Premier League",
@@ -131,10 +46,10 @@
   "nbooks": 10,
   "live": {
    "st": "1H",
-   "min": 26,
+   "min": 41,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-01T14:45:57.527243+00:00"
+   "at": "2026-12-01T15:01:18.575858+00:00"
   }
  },
  {
