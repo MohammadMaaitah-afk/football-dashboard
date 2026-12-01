@@ -17,7 +17,39 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "",
+    "xi": [
+     "T. Addadi",
+     "Rayane Yesli",
+     "N. Zaâlani",
+     "mohand sediri",
+     "H. Messiad",
+     "R. Hitala",
+     "Khadim Diaw",
+     "A. Boutiche",
+     "M. Bencherifa",
+     "A. Belharrane",
+     "W. Zamoum"
+    ]
+   },
+   "away": {
+    "formation": "",
+    "xi": [
+     "Faris Boukerrit",
+     "S. Aissaoui",
+     "Boubaker Baouche",
+     "abdelilah barkat",
+     "Hamad Boutamina",
+     "lahcene bouziane",
+     "Mohamed Itim",
+     "Mohamed Larbi",
+     "mohamed senhadji",
+     "A. Meddah"
+    ]
+   }
+  },
   "ou": [
    0.34708737864077666,
    0.6529126213592232
