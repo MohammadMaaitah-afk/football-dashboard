@@ -1,91 +1,5 @@
 [
  {
-  "league": "الدوري الجزائري",
-  "type": "arab",
-  "en": "Algeria Ligue 1",
-  "id": 1611465,
-  "kickoff": "2026-12-01T19:00:00+03:00",
-  "home": "JS Saoura",
-  "away": "JS Kabylie",
-  "p": [
-   0.31468522683015693,
-   0.37686093696998635,
-   0.30845383619985683
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": {
-   "home": {
-    "formation": "",
-    "xi": [
-     "Ojo Ashiraf",
-     "abdenour barkat",
-     "Amine Benmiloud",
-     "O. Bentaleb",
-     "K. Allaoui",
-     "Salhi abdelkadir",
-     "oussama daibeche",
-     "N. Fettouhi",
-     "faycal mebarki",
-     "Urbain Anthony",
-     "C. Wayou"
-    ]
-   },
-   "away": {
-    "formation": "",
-    "xi": [
-     "Ayoub Sadahine",
-     "B. Messaoudi",
-     "Taoufik cherifi",
-     "chouaib boulkaboul",
-     "badis bouamama",
-     "mostapha bott",
-     "S. Benchamma",
-     "R. Benchaa",
-     "A. Belhocini",
-     "akhrib lahlou",
-     "S. Benrabah"
-    ]
-   }
-  },
-  "ou": [
-   0.2819956616052061,
-   0.7180043383947939
-  ],
-  "btts": [
-   0.3924061959263098,
-   0.6075938040736901
-  ],
-  "best": [
-   {
-    "book": "Betfair",
-    "odd": 3.0,
-    "edge": -0.05594431950952927
-   },
-   {
-    "book": "Dafabet",
-    "odd": 2.7,
-    "edge": 0.01752452981896324
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.03,
-    "edge": -0.0653848763144339
-   }
-  ],
-  "nbooks": 10,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 1,
-   "ga": 0,
-   "at": "2026-12-01T18:01:17.844401+00:00"
-  }
- },
- {
   "league": "الدوري الكويتي",
   "type": "arab",
   "en": "Kuwait Premier League",
@@ -132,10 +46,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 65,
+   "min": 79,
    "gh": 2,
    "ga": 0,
-   "at": "2026-12-01T18:01:17.844401+00:00"
+   "at": "2026-12-01T18:15:44.953655+00:00"
   }
  },
  {
@@ -243,7 +157,14 @@
    }
   ],
   "nbooks": 8,
-  "move": null
+  "move": {
+   "diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "since": "01/12 21:01"
+  }
  },
  {
   "league": "الدوري الإسباني",
