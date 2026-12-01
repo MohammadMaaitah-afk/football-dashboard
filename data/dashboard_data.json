@@ -46,10 +46,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 51,
-   "gh": 1,
+   "min": 66,
+   "gh": 0,
    "ga": 0,
-   "at": "2026-12-01T15:31:03.151618+00:00"
+   "at": "2026-12-01T15:45:44.458894+00:00"
   }
  },
  {
@@ -124,7 +124,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "",
+    "xi": [
+     "Ojo Ashiraf",
+     "abdenour barkat",
+     "Amine Benmiloud",
+     "O. Bentaleb",
+     "K. Allaoui",
+     "Salhi abdelkadir",
+     "oussama daibeche",
+     "N. Fettouhi",
+     "faycal mebarki",
+     "Urbain Anthony",
+     "C. Wayou"
+    ]
+   },
+   "away": {
+    "formation": "",
+    "xi": [
+     "Ayoub Sadahine",
+     "B. Messaoudi",
+     "Taoufik cherifi",
+     "chouaib boulkaboul",
+     "badis bouamama",
+     "mostapha bott",
+     "S. Benchamma",
+     "R. Benchaa",
+     "A. Belhocini",
+     "akhrib lahlou",
+     "S. Benrabah"
+    ]
+   }
+  },
   "ou": [
    0.2819956616052061,
    0.7180043383947939
