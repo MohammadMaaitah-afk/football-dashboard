@@ -1839,47 +1839,61 @@
   "home": "Bayern München",
   "away": "SC Paderborn 07",
   "p": [
-   0.8106286818900953,
-   0.10519608848955435,
-   0.0841752296203502
+   0.8210907669579945,
+   0.10080547716063522,
+   0.07810375588137021
   ],
   "source": "Pinnacle",
   "out": {
-   "home": [],
-   "away": []
+   "home": [
+    "A. Davies",
+    "S. Gnabry",
+    "H. Kane",
+    "J. Kimmich",
+    "K. Laimer",
+    "J. Musiala",
+    "M. Neuer",
+    "I. Saibari",
+    "D. Upamecano",
+    "J. Urbig"
+   ],
+   "away": [
+    "T. Gayret",
+    "M. Hoffmeier"
+   ]
   },
   "lineups": null,
   "ou": [
-   0.7587297195635377,
-   0.24127028043646223
+   0.7691108142116679,
+   0.23088918578833192
   ],
   "btts": [
-   0.5627150450185321,
-   0.437284954981468
+   0.5685794112305972,
+   0.43142058876940276
   ],
   "best": [
    {
     "book": "1xBet",
-    "odd": 1.21,
-    "edge": -0.019139294912984717
+    "odd": 1.19,
+    "edge": -0.022901987319986494
    },
    {
-    "book": "Betfair",
-    "odd": 9.5,
-    "edge": -0.0006371593492336958
+    "book": "1xBet",
+    "odd": 9.75,
+    "edge": -0.017146597683806664
    },
    {
-    "book": "Betfair",
-    "odd": 13.0,
-    "edge": 0.09427798506455276
+    "book": "1xBet",
+    "odd": 13.5,
+    "edge": 0.05440070439849776
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    0.0029541827581626157,
-    -0.0010064147112191224,
-    -0.0019477680469436875
+    0.013416267826061867,
+    -0.005397026040138253,
+    -0.008019241785923684
    ],
    "since": "01/12 00:01"
   }
@@ -1899,8 +1913,18 @@
   ],
   "source": "Pinnacle",
   "out": {
-   "home": [],
-   "away": []
+   "home": [
+    "L. De Silvestri",
+    "O. El Azzouzi",
+    "J. Enem",
+    "E. Holm"
+   ],
+   "away": [
+    "L. Pellegrini",
+    "D. Rensch",
+    "D. S. Vasquez Llach",
+    "D. Malen"
+   ]
   },
   "lineups": null,
   "ou": [
@@ -1953,8 +1977,16 @@
   ],
   "source": "Pinnacle",
   "out": {
-   "home": [],
-   "away": []
+   "home": [
+    "R. Messali",
+    "R. Nicolaisen"
+   ],
+   "away": [
+    "D. Doue",
+    "K. Kvaratskhelia",
+    "A. Longoni",
+    "N. Mendes"
+   ]
   },
   "lineups": null,
   "ou": [
@@ -1962,8 +1994,8 @@
    0.33644859813084116
   ],
   "btts": [
-   0.5998044886606922,
-   0.4001955113393077
+   0.6016444698955754,
+   0.39835553010442454
   ],
   "best": [
    {
@@ -2007,8 +2039,17 @@
   ],
   "source": "Pinnacle",
   "out": {
-   "home": [],
-   "away": []
+   "home": [
+    "F. Garces",
+    "H. Novoa Ramos",
+    "C. Protesoni",
+    "M. Rodriguez"
+   ],
+   "away": [
+    "A. Calatrava",
+    "K. Garcia",
+    "U. Gonzalez"
+   ]
   },
   "lineups": null,
   "ou": [
@@ -2016,8 +2057,8 @@
    0.5561224489795918
   ],
   "btts": [
-   0.5102760223750592,
-   0.48972397762494074
+   0.5074026235070223,
+   0.4925973764929777
   ],
   "best": [
    {
