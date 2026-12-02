@@ -90,10 +90,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 73,
+   "min": 87,
    "gh": 0,
-   "ga": 3,
-   "at": "2026-12-02T19:31:05.694674+00:00"
+   "ga": 4,
+   "at": "2026-12-02T19:45:54.798787+00:00"
   }
  },
  {
@@ -187,10 +187,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 1,
+   "min": 16,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-02T19:31:05.694674+00:00"
+   "at": "2026-12-02T19:45:54.798787+00:00"
   }
  },
  {
@@ -284,10 +284,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 1,
+   "min": 16,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-02T19:31:05.694674+00:00"
+   "at": "2026-12-02T19:45:54.798787+00:00"
   }
  },
  {
@@ -386,10 +386,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 1,
-   "gh": 0,
+   "min": 16,
+   "gh": 1,
    "ga": 0,
-   "at": "2026-12-02T19:31:05.694674+00:00"
+   "at": "2026-12-02T19:45:54.798787+00:00"
   }
  },
  {
@@ -477,10 +477,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 1,
+   "min": 15,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-02T19:31:05.694674+00:00"
+   "at": "2026-12-02T19:45:54.798787+00:00"
   }
  },
  {
@@ -507,7 +507,40 @@
     "J. Tarkowski"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Z. Suzuki",
+     "M. Cash",
+     "V. Lindelöf",
+     "Pau Torres",
+     "I. Maatsen",
+     "B. Kamara",
+     "João Gomes",
+     "Alysson Edward",
+     "J.  McGinn",
+     "J. Manzambi",
+     "N. Jackson"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "J. Pickford",
+     "A. Maitland-Niles",
+     "J. O&apos;Brien",
+     "J. Branthwaite",
+     "V. Mykolenko",
+     "H. Hackney",
+     "J. Garner",
+     "M. Röhl",
+     "K. Dewsbury-Hall",
+     "J. Grealish",
+     "T. Barry"
+    ]
+   }
+  },
   "ou": [
    0.523076923076923,
    0.4769230769230769
@@ -579,7 +612,40 @@
     "M. Wieffer"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Đ. Petrović",
+     "A. Smith",
+     "J. Hill",
+     "António Silva",
+     "A. Truffert",
+     "T. Adams",
+     "A. Scott",
+     "Rayan",
+     "E. Kroupi",
+     "A. Adli",
+     "Evanilson"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "B. Verbruggen",
+     "Costinha",
+     "L. Vušković",
+     "P. Struijk",
+     "F. Kadıoğlu",
+     "P. Groß",
+     "José María Andrés Baixauli",
+     "D. Gómez",
+     "J. Hinshelwood",
+     "M. De Cuyper",
+     "C. Kostoulas"
+    ]
+   }
+  },
   "ou": [
    0.5521628498727736,
    0.44783715012722647
@@ -645,7 +711,40 @@
     "D. Rice"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "C. Kelleher",
+     "M. Kayode",
+     "K. Ajer",
+     "S. van den Berg",
+     "K. Lewis-Potter",
+     "M. Sangaré",
+     "V. Janelt",
+     "D. Ouattara",
+     "M. Damsgaard",
+     "K. Schade",
+     "J. Anthony"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "David Raya",
+     "B. White",
+     "W. Saliba",
+     "Gabriel Magalhães",
+     "P. Hincapié",
+     "Bruno Guimarães",
+     "Mikel Merino",
+     "N. Madueke",
+     "M. Ødegaard",
+     "E. Eze",
+     "V. Gyökeres"
+    ]
+   }
+  },
   "ou": [
    0.5321336760925449,
    0.4678663239074551
@@ -710,7 +809,40 @@
     "N. Mazraoui"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "L. Horníček",
+     "A. Dedić",
+     "M. Thiaw",
+     "D. Burn",
+     "L. Hall",
+     "L. Miley",
+     "J. Ramsey",
+     "A. Elanga",
+     "J. Willock",
+     "H. Barnes",
+     "W. Osula"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "S. Lammens",
+     "L. Yoro",
+     "M. de Ligt",
+     "Lisandro Martínez",
+     "L. Shaw",
+     "Y. Tielemans",
+     "K. Mainoo",
+     "A. Diallo",
+     "Bruno Fernandes",
+     "P. Dorgu",
+     "J. Zirkzee"
+    ]
+   }
+  },
   "ou": [
    0.6133004926108374,
    0.38669950738916253
