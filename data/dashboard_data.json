@@ -857,27 +857,6 @@
   }
  },
  {
-  "league": "الدوري العراقي",
-  "type": "arab",
-  "en": "Iraq Iraqi League",
-  "id": 1628061,
-  "kickoff": "2026-12-03T17:30:00+03:00",
-  "home": "Mosul",
-  "away": "Al Minaa Basra",
-  "p": null,
-  "source": null,
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": null,
-  "btts": null,
-  "best": null,
-  "nbooks": 0,
-  "move": null
- },
- {
   "league": "الدوري السعودي",
   "type": "arab",
   "en": "Saudi-Arabia Pro League",
@@ -1038,6 +1017,27 @@
    ],
    "since": "30/11 00:01"
   }
+ },
+ {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628061,
+  "kickoff": "2026-12-03T18:30:00+03:00",
+  "home": "Mosul",
+  "away": "Al Minaa Basra",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
  },
  {
   "league": "الدوري القطري",
@@ -1236,6 +1236,27 @@
   }
  },
  {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628064,
+  "kickoff": "2026-12-04T14:00:00+03:00",
+  "home": "Al Shorta",
+  "away": "Duhok",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
   "league": "الدوري السعودي",
   "type": "arab",
   "en": "Saudi-Arabia Pro League",
@@ -1398,27 +1419,6 @@
   }
  },
  {
-  "league": "الدوري العراقي",
-  "type": "arab",
-  "en": "Iraq Iraqi League",
-  "id": 1628067,
-  "kickoff": "2026-12-04T16:00:00+03:00",
-  "home": "Erbil",
-  "away": "Al Zawra'a",
-  "p": null,
-  "source": null,
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": null,
-  "btts": null,
-  "best": null,
-  "nbooks": 0,
-  "move": null
- },
- {
   "league": "الدوري الأردني",
   "type": "arab",
   "en": "Jordan League",
@@ -1464,10 +1464,10 @@
   "league": "الدوري العراقي",
   "type": "arab",
   "en": "Iraq Iraqi League",
-  "id": 1628065,
-  "kickoff": "2026-12-04T16:45:00+03:00",
-  "home": "Al Talaba",
-  "away": "Gharraf",
+  "id": 1628067,
+  "kickoff": "2026-12-04T16:15:00+03:00",
+  "home": "Erbil",
+  "away": "Al Zawra'a",
   "p": null,
   "source": null,
   "out": {
@@ -1510,6 +1510,27 @@
   "kickoff": "2026-12-04T17:30:00+03:00",
   "home": "US Biskra",
   "away": "Khenchela",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628065,
+  "kickoff": "2026-12-04T18:00:00+03:00",
+  "home": "Al Talaba",
+  "away": "Gharraf",
   "p": null,
   "source": null,
   "out": {
@@ -1635,10 +1656,10 @@
   "league": "الدوري العراقي",
   "type": "arab",
   "en": "Iraq Iraqi League",
-  "id": 1628064,
+  "id": 1628060,
   "kickoff": "2026-12-04T18:30:00+03:00",
-  "home": "Al Shorta",
-  "away": "Duhok",
+  "home": "Al-Karma",
+  "away": "Al-Jolan SC",
   "p": null,
   "source": null,
   "out": {
@@ -1660,27 +1681,6 @@
   "kickoff": "2026-12-04T18:30:00+03:00",
   "home": "Al-Sailiya",
   "away": "Al-Duhail SC",
-  "p": null,
-  "source": null,
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": null,
-  "btts": null,
-  "best": null,
-  "nbooks": 0,
-  "move": null
- },
- {
-  "league": "الدوري العراقي",
-  "type": "arab",
-  "en": "Iraq Iraqi League",
-  "id": 1628060,
-  "kickoff": "2026-12-04T19:00:00+03:00",
-  "home": "Al-Karma",
-  "away": "Al-Jolan SC",
   "p": null,
   "source": null,
   "out": {
@@ -2049,6 +2049,27 @@
   }
  },
  {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628066,
+  "kickoff": "2026-12-05T15:00:00+03:00",
+  "home": "Diyala",
+  "away": "Al Karkh",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
   "league": "الدوري السعودي",
   "type": "arab",
   "en": "Saudi-Arabia Pro League",
@@ -2289,27 +2310,6 @@
   "move": null
  },
  {
-  "league": "الدوري العراقي",
-  "type": "arab",
-  "en": "Iraq Iraqi League",
-  "id": 1628066,
-  "kickoff": "2026-12-05T16:00:00+03:00",
-  "home": "Diyala",
-  "away": "Al Karkh",
-  "p": null,
-  "source": null,
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": null,
-  "btts": null,
-  "best": null,
-  "nbooks": 0,
-  "move": null
- },
- {
   "league": "الدوري القطري",
   "type": "arab",
   "en": "Qatar Stars League",
@@ -2364,27 +2364,6 @@
   }
  },
  {
-  "league": "الدوري العراقي",
-  "type": "arab",
-  "en": "Iraq Iraqi League",
-  "id": 1628059,
-  "kickoff": "2026-12-05T16:45:00+03:00",
-  "home": "Al Kahrabaa",
-  "away": "Naft Maysan",
-  "p": null,
-  "source": null,
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": null,
-  "btts": null,
-  "best": null,
-  "nbooks": 0,
-  "move": null
- },
- {
   "league": "الدوري الإيطالي",
   "type": "top",
   "en": "Serie A",
@@ -2437,6 +2416,27 @@
    ],
    "since": "02/12 00:01"
   }
+ },
+ {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628059,
+  "kickoff": "2026-12-05T17:15:00+03:00",
+  "home": "Al Kahrabaa",
+  "away": "Naft Maysan",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
  },
  {
   "league": "الدوري الكويتي",
@@ -3251,27 +3251,6 @@
   }
  },
  {
-  "league": "الدوري العراقي",
-  "type": "arab",
-  "en": "Iraq Iraqi League",
-  "id": 1628062,
-  "kickoff": "2026-12-05T19:00:00+03:00",
-  "home": "Naft",
-  "away": "Newroz",
-  "p": null,
-  "source": null,
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": null,
-  "btts": null,
-  "best": null,
-  "nbooks": 0,
-  "move": null
- },
- {
   "league": "الدوري المغربي",
   "type": "arab",
   "en": "Morocco Botola Pro",
@@ -3402,6 +3381,27 @@
   "kickoff": "2026-12-05T19:30:00+03:00",
   "home": "Stade Tunisien",
   "away": "ES Tunis",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628062,
+  "kickoff": "2026-12-05T19:30:00+03:00",
+  "home": "Naft",
+  "away": "Newroz",
   "p": null,
   "source": null,
   "out": {
