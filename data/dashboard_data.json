@@ -89,11 +89,11 @@
   ],
   "nbooks": 10,
   "live": {
-   "st": "1H",
+   "st": "HT",
    "min": 45,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-02T18:45:45.398370+00:00"
+   "at": "2026-12-02T19:01:19.515245+00:00"
   }
  },
  {
@@ -125,7 +125,40 @@
     "T. Tomiyasu"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "E. Martínez",
+     "M. Gusto",
+     "M. Caicedo",
+     "L. Colwill",
+     "Pep Chavarría",
+     "R. Lavia",
+     "J. Henderson",
+     "Pedro Neto",
+     "C. Palmer",
+     "M. Rogers",
+     "E. Emegha"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "D. Henderson",
+     "J. Canvot",
+     "C. Richards",
+     "J. Lerma",
+     "A. Khalaili",
+     "D. Kamada",
+     "A. Wharton",
+     "T. Mitchell",
+     "D. McNeil",
+     "Yeremy Pino",
+     "J. Mateta"
+    ]
+   }
+  },
   "ou": [
    0.633734939759036,
    0.36626506024096384
@@ -190,7 +223,40 @@
     "N. Savona"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "5-4-1",
+    "xi": [
+     "K. Tzolakis",
+     "L. Coyle",
+     "S. Ajayi",
+     "L. Herrington",
+     "N. Mendy",
+     "S. Thomas",
+     "M. Belloumi",
+     "M. Crooks",
+     "R. Slater",
+     "E. Stroud",
+     "O. McBurnie"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "M. Sels",
+     "Jair",
+     "O. Diomande",
+     "Murillo",
+     "D. Muñoz",
+     "J. McAtee",
+     "X. Schlager",
+     "N. Williams",
+     "Igor Jesus",
+     "M. Gibbs-White",
+     "L. Delap"
+    ]
+   }
+  },
   "ou": [
    0.45780051150895135,
    0.5421994884910486
@@ -260,7 +326,40 @@
     "O. Alderete"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Alisson Becker",
+     "R. Araújo",
+     "J. Jacquet",
+     "V. van Dijk",
+     "K. Tsimikas",
+     "D. Szoboszlai",
+     "T. Nyoni",
+     "Víctor Muñoz",
+     "F. Wirtz",
+     "R. Ngumoha",
+     "A. Isak"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "R. Roefs",
+     "N. Mukiele",
+     "K. Danso",
+     "L. O&apos;Nien",
+     "Reinildo",
+     "Jules Ahoka",
+     "N. Sadiki",
+     "T. Hume",
+     "C. Rigg",
+     "C. Talbi",
+     "W. Isidor"
+    ]
+   }
+  },
   "ou": [
    0.5945273631840796,
    0.4054726368159204
@@ -319,7 +418,40 @@
     "M. Joseph"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "G. Donnarumma",
+     "Matheus Nunes",
+     "A. Khusanov",
+     "M. Guéhi",
+     "J. Gvardiol",
+     "A. Bouaddi",
+     "E. Anderson",
+     "I. Ndiaye",
+     "E. Fernández",
+     "J. Doku",
+     "E. Haaland"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "J. Trafford",
+     "J. Rodon",
+     "N. Elvedi",
+     "T. Muharemović",
+     "J. Justin",
+     "E. Ampadu",
+     "A. Tanaka",
+     "M. Bard",
+     "S. Longstaff",
+     "N. Okafor",
+     "D. Calvert-Lewin"
+    ]
+   }
+  },
   "ou": [
    0.5732323232323232,
    0.42676767676767674
