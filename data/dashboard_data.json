@@ -104,7 +104,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-1-2",
+    "xi": [
+     "Mohammed Salih",
+     "Al-Hareth Hatam",
+     "Ruslan Hanoon",
+     "A. Boudrama",
+     "Muslim Mousa",
+     "Abbas Fawzi",
+     "M. Orkuma",
+     "Abdulameer",
+     "Mujtaba Mohsen Aeel",
+     "Murad Mohammed",
+     "Mohammed Jawad"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "Imad Issa",
+     "Muqtada Hassan",
+     "Lucas Dias",
+     "Akam Hashim",
+     "Orinho",
+     "S. Mbule",
+     "Mohammed Ali Abbood",
+     "Haron Ahmed Zubair",
+     "Sherko Kareem",
+     "Sherzod Temirov",
+     "Ali Jasim"
+    ]
+   }
+  },
   "ou": [
    0.40731070496083555,
    0.5926892950391646
@@ -212,7 +245,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "B. Seck",
+     "Musaab Khidir",
+     "Ahmed Suhail",
+     "Pablo Marí",
+     "F. Bais",
+     "N. Benaïssa",
+     "Abdullah Abdulsalam",
+     "R. Mahrez",
+     "Álex Collado",
+     "Ali Asad",
+     "B. Bounedjah"
+    ]
+   },
+   "away": {
+    "formation": "4-4-2",
+    "xi": [
+     "Jasem Al Hail",
+     "K. Bauobida",
+     "Simo",
+     "A. Pérez",
+     "Mohammed Al Naimi",
+     "O. Tannane",
+     "A. Mahajna",
+     "J. Veretout",
+     "I. Lihadji",
+     "Pablo Sarabia",
+     "Mohamed Gouda"
+    ]
+   }
+  },
   "ou": [
    0.6870748299319728,
    0.31292517006802717
@@ -365,9 +431,9 @@
   "home": "Al-Jazira",
   "away": "Al Ain",
   "p": [
-   0.3470449302212631,
-   0.2713439114477864,
-   0.3816111583309506
+   0.35603732292547274,
+   0.2784129065899772,
+   0.3655497704845502
   ],
   "source": "Pinnacle",
   "out": {
@@ -376,36 +442,36 @@
   },
   "lineups": null,
   "ou": [
-   0.5518134715025906,
-   0.4481865284974093
+   0.548051948051948,
+   0.451948051948052
   ],
   "btts": [
-   0.5938297517012995,
-   0.4061702482987006
+   0.5926301285869419,
+   0.40736987141305814
   ],
   "best": [
    {
-    "book": "Pinnacle",
-    "odd": 2.76,
-    "edge": -0.042155992589313906
+    "book": "SBO",
+    "odd": 2.71,
+    "edge": -0.03513885487196888
    },
    {
     "book": "Pinnacle",
-    "odd": 3.53,
-    "edge": -0.04215599258931402
+    "odd": 3.44,
+    "edge": -0.04225960133047846
    },
    {
     "book": "Pinnacle",
-    "odd": 2.51,
-    "edge": -0.04215599258931402
+    "odd": 2.62,
+    "edge": -0.04225960133047846
    }
   ],
   "nbooks": 10,
   "move": {
    "diff": [
-    0.03995148072218835,
-    0.0012072667594886233,
-    -0.041158747481676916
+    0.048943873426398,
+    0.008276261901679405,
+    -0.05722013532807735
    ],
    "since": "30/11 00:01"
   }
@@ -473,9 +539,9 @@
   "home": "Al Ahli Doha",
   "away": "Al Sadd",
   "p": [
-   0.1782673662994753,
-   0.18591236056572957,
-   0.635820273134795
+   0.15588365628650847,
+   0.1744752850179269,
+   0.6696410586955646
   ],
   "source": "Pinnacle",
   "out": {
@@ -484,36 +550,36 @@
   },
   "lineups": null,
   "ou": [
-   0.7624521072796935,
-   0.23754789272030646
+   0.7705223880597014,
+   0.2294776119402985
   ],
   "btts": [
-   0.6915938015346923,
-   0.30840619846530776
+   0.6759720084014182,
+   0.3240279915985817
   ],
   "best": [
    {
-    "book": "Pinnacle",
-    "odd": 5.35,
-    "edge": -0.046269590297807306
+    "book": "BetVictor",
+    "odd": 6.5,
+    "edge": 0.013243765862305024
    },
    {
     "book": "Pinnacle",
-    "odd": 5.13,
-    "edge": -0.046269590297807306
+    "odd": 5.45,
+    "edge": -0.049109696652298473
    },
    {
     "book": "Pinnacle",
-    "odd": 1.5,
-    "edge": -0.04626959029780742
+    "odd": 1.42,
+    "edge": -0.04910969665229836
    }
   ],
   "nbooks": 10,
   "move": {
    "diff": [
-    -0.009416898616484676,
-    -0.0032916149973232223,
-    0.01270851361380787
+    -0.0318006086294515,
+    -0.014728690545125905,
+    0.046529299174577377
    ],
    "since": "30/11 06:01"
   }
