@@ -17,7 +17,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "F. Lirussi",
+     "M. Dehghan",
+     "A. Zouhir",
+     "M. Ghorbani",
+     "M. Diarra",
+     "Abdulla Hamad",
+     "Jadsom Silva",
+     "F. Kruspzky",
+     "A. Čerin",
+     "Sam Mark Koffie",
+     "C. Benteke"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "D. Horkaš",
+     "Pedro Malheiro",
+     "S. Bouftini",
+     "Gabriel Vareta",
+     "Hugo",
+     "Cameron Puertas",
+     "Yahia Nader",
+     "B. Palacios",
+     "N. Giménez",
+     "Serginho",
+     "M. Taremi"
+    ]
+   }
+  },
   "ou": [
    0.61,
    0.39
