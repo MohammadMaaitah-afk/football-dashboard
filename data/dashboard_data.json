@@ -79,10 +79,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 54,
-   "gh": 0,
+   "min": 68,
+   "gh": 1,
    "ga": 1,
-   "at": "2026-12-03T14:01:15.456428+00:00"
+   "at": "2026-12-03T14:15:45.377579+00:00"
   }
  },
  {
@@ -164,11 +164,11 @@
   ],
   "nbooks": 7,
   "live": {
-   "st": "HT",
-   "min": 45,
+   "st": "2H",
+   "min": 57,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-03T14:01:15.456428+00:00"
+   "at": "2026-12-03T14:15:45.377579+00:00"
   }
  },
  {
@@ -217,11 +217,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "HT",
-   "min": 45,
+   "st": "2H",
+   "min": 58,
    "gh": 0,
    "ga": 1,
-   "at": "2026-12-03T14:01:15.456428+00:00"
+   "at": "2026-12-03T14:15:45.377579+00:00"
   }
  },
  {
@@ -303,11 +303,11 @@
   ],
   "nbooks": 10,
   "live": {
-   "st": "HT",
-   "min": 45,
+   "st": "2H",
+   "min": 57,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-03T14:01:15.456428+00:00"
+   "at": "2026-12-03T14:15:45.377579+00:00"
   }
  },
  {
@@ -328,7 +328,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "M. Diaw",
+     "Abdullah Al Hawsawi",
+     "Mohammed Al Shwirekh",
+     "Ali Al Bulayhi",
+     "Dhari Al Anazi",
+     "Y. Carrasco",
+     "J. Brownhill",
+     "Y. Adli",
+     "Daniel Podence",
+     "Roger Martínez",
+     "Ricardo Mathias"
+    ]
+   },
+   "away": {
+    "formation": "4-4-1-1",
+    "xi": [
+     "M. Rodák",
+     "Abdullah Khateeb",
+     "Pedro Henrique",
+     "J. Hendry",
+     "Radhi Al Otaibi",
+     "A. Kanté",
+     "O. Duda",
+     "Álvaro Medrán",
+     "Khalid Al Ghannam",
+     "B. Celina",
+     "S. Haroun"
+    ]
+   }
+  },
   "ou": [
    0.6178660049627792,
    0.38213399503722084
@@ -382,7 +415,33 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "5-4-1",
+    "xi": [
+     "Mailson",
+     "Mohammed Bassam Al Hurayji",
+     "Ibrahim Mahnashi",
+     "Z. Belaïd",
+     "Muteb Al Mufarrij",
+     "Y. El Bahraoui",
+     "Mohammed Al Kuwaykibi",
+     "Faris Al Ghamdi"
+    ]
+   },
+   "away": {
+    "formation": "4-5-1",
+    "xi": [
+     "D. Léon",
+     "Mohammed Al Dossary",
+     "Abdulbasit Al-Hindi",
+     "A. Diallo",
+     "K. Al Shamrani",
+     "A. Gory",
+     "Abdullah Al Fahad"
+    ]
+   }
+  },
   "ou": [
    0.4908616187989557,
    0.5091383812010444
