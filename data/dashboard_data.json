@@ -1,230 +1,5 @@
 [
  {
-  "league": "الدوري الإماراتي",
-  "type": "arab",
-  "en": "United-Arab-Emirates Pro League",
-  "id": 1643070,
-  "kickoff": "2026-12-03T18:25:00+03:00",
-  "home": "Al-Jazira",
-  "away": "Al Ain",
-  "p": [
-   0.35603732292547274,
-   0.2784129065899772,
-   0.3655497704845502
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-4-2",
-    "xi": [
-     "E. Destanoğlu",
-     "Igor",
-     "Willyan Rocha",
-     "R. Tagir",
-     "Rúben Alexandre Ramos Amaral",
-     "Malcom",
-     "Marcus Meloni",
-     "M. Coulibaly",
-     "Bruno",
-     "Talisca",
-     "Vinicius Mello"
-    ]
-   },
-   "away": {
-    "formation": "5-3-2",
-    "xi": [
-     "Khalid Eisa",
-     "V. Lazaro",
-     "M. Ratnik",
-     "Rami Rabia",
-     "Marcos Maia",
-     "Rafael Rodrigues",
-     "A. Romero",
-     "Abdoul Karim Traoré",
-     "M. Palacios",
-     "H. Rahimi",
-     "Jonatas Santos"
-    ]
-   }
-  },
-  "ou": [
-   0.548051948051948,
-   0.451948051948052
-  ],
-  "btts": [
-   0.5926301285869419,
-   0.40736987141305814
-  ],
-  "best": [
-   {
-    "book": "SBO",
-    "odd": 2.71,
-    "edge": -0.03513885487196888
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.44,
-    "edge": -0.04225960133047846
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 2.62,
-    "edge": -0.04225960133047846
-   }
-  ],
-  "nbooks": 10,
-  "live": {
-   "st": "2H",
-   "min": 83,
-   "gh": 2,
-   "ga": 1,
-   "at": "2026-12-03T17:15:42.998345+00:00"
-  }
- },
- {
-  "league": "الدوري العراقي",
-  "type": "arab",
-  "en": "Iraq Iraqi League",
-  "id": 1628061,
-  "kickoff": "2026-12-03T18:30:00+03:00",
-  "home": "Mosul",
-  "away": "Al Minaa Basra",
-  "p": [
-   0.33042134932967154,
-   0.3292198171502909,
-   0.34035883352003754
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": [
-   0.40469973890339433,
-   0.5953002610966058
-  ],
-  "btts": [
-   0.4830044597204407,
-   0.5169955402795593
-  ],
-  "best": [
-   {
-    "book": "Dafabet",
-    "odd": 2.85,
-    "edge": -0.058299154410436094
-   },
-   {
-    "book": "Bet365",
-    "odd": 3.0,
-    "edge": -0.01234054854912725
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 2.66,
-    "edge": -0.09464550283670015
-   }
-  ],
-  "nbooks": 8,
-  "live": {
-   "st": "2H",
-   "min": 88,
-   "gh": 2,
-   "ga": 0,
-   "at": "2026-12-03T17:15:42.998345+00:00"
-  }
- },
- {
-  "league": "الدوري القطري",
-  "type": "arab",
-  "en": "Qatar Stars League",
-  "id": 1650308,
-  "kickoff": "2026-12-03T18:30:00+03:00",
-  "home": "Al Ahli Doha",
-  "away": "Al Sadd",
-  "p": [
-   0.15588365628650847,
-   0.1744752850179269,
-   0.6696410586955646
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-4-2",
-    "xi": [
-     "Mohamed Lingliz",
-     "R. Tihi",
-     "Z. Sassi",
-     "A. Amraoui",
-     "Islam Yassine",
-     "Younis Abdelrahman",
-     "B. Bourigeaud",
-     "Luiz Ceará",
-     "D. Fettouhi",
-     "Erik Expósito",
-     "Suhaib Gannan"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Meshaal Barsham",
-     "Tarek Salman",
-     "Boualem Khoukhi",
-     "A. Romagnoli",
-     "Paulo Otávio",
-     "M. Camara",
-     "Guilherme",
-     "Hashim Ali",
-     "Roberto Firmino",
-     "Akram Afif",
-     "Yusuf Abdurisag"
-    ]
-   }
-  },
-  "ou": [
-   0.7705223880597014,
-   0.2294776119402985
-  ],
-  "btts": [
-   0.6759720084014182,
-   0.3240279915985817
-  ],
-  "best": [
-   {
-    "book": "BetVictor",
-    "odd": 6.5,
-    "edge": 0.013243765862305024
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 5.45,
-    "edge": -0.049109696652298473
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 1.42,
-    "edge": -0.04910969665229836
-   }
-  ],
-  "nbooks": 10,
-  "live": {
-   "st": "2H",
-   "min": 84,
-   "gh": 2,
-   "ga": 2,
-   "at": "2026-12-03T17:15:42.998345+00:00"
-  }
- },
- {
   "league": "الدوري الأردني",
   "type": "arab",
   "en": "Jordan League",
@@ -271,10 +46,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 55,
+   "min": 71,
    "gh": 1,
    "ga": 0,
-   "at": "2026-12-03T17:15:42.998345+00:00"
+   "at": "2026-12-03T17:31:04.805097+00:00"
   }
  },
  {
@@ -816,17 +591,43 @@
   "kickoff": "2026-12-04T17:20:00+03:00",
   "home": "Al Nasar",
   "away": "Al Sulaibikhat",
-  "p": null,
-  "source": null,
+  "p": [
+   0.4973776385774384,
+   0.25919679756852426,
+   0.24342556385403738
+  ],
+  "source": "Pinnacle",
   "out": {
    "home": [],
    "away": []
   },
   "lineups": null,
-  "ou": null,
-  "btts": null,
-  "best": null,
-  "nbooks": 0,
+  "ou": [
+   0.5526315789473685,
+   0.4473684210526316
+  ],
+  "btts": [
+   0.5641622452797944,
+   0.43583775472020553
+  ],
+  "best": [
+   {
+    "book": "Bet365",
+    "odd": 1.85,
+    "edge": -0.07985136863173892
+   },
+   {
+    "book": "Betano",
+    "odd": 3.6,
+    "edge": -0.06689152875331261
+   },
+   {
+    "book": "1xBet",
+    "odd": 3.92,
+    "edge": -0.04577178969217344
+   }
+  ],
+  "nbooks": 8,
   "move": null
  },
  {
