@@ -1,103 +1,5 @@
 [
  {
-  "league": "الدوري الإنجليزي",
-  "type": "top",
-  "en": "Premier League",
-  "id": 1557496,
-  "kickoff": "2026-12-03T23:00:00+03:00",
-  "home": "Tottenham",
-  "away": "Fulham",
-  "p": [
-   0.5491432495950249,
-   0.25646004004833617,
-   0.19439671035663886
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "M. Mudryk",
-    "W. Odobert",
-    "Savio",
-    "X. Simons",
-    "M. Tel",
-    "J. Maddison"
-   ],
-   "away": [
-    "J. Andersen",
-    "O. Bobb",
-    "B. Lecomte",
-    "E. Smith Rowe"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-3-1-2",
-    "xi": [
-     "A. Kinský",
-     "Pedro Porro",
-     "J. van Hecke",
-     "M. van de Ven",
-     "D. Udogie",
-     "A. Gray",
-     "S. Tonali",
-     "Mateus Fernandes",
-     "C. Gallagher",
-     "Omar Marmoush",
-     "L. Williams-Barnett"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "B. Leno",
-     "K. Tete",
-     "D. Affengruber",
-     "C. Bassey",
-     "A. Robinson",
-     "S. Berge",
-     "S. Charles",
-     "R. Sessegnon",
-     "Joshua King",
-     "A. Iwobi",
-     "Rodrigo Muniz"
-    ]
-   }
-  },
-  "ou": [
-   0.4923076923076923,
-   0.5076923076923077
-  ],
-  "btts": [
-   0.5182100784857041,
-   0.4817899215142959
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 1.81,
-    "edge": -0.006050718233004848
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.88,
-    "edge": -0.004935044612455641
-   },
-   {
-    "book": "Betfair",
-    "odd": 5.0,
-    "edge": -0.02801644821680571
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 88,
-   "gh": 1,
-   "ga": 1,
-   "at": "2026-12-03T21:45:41.165260+00:00"
-  }
- },
- {
   "league": "الدوري العراقي",
   "type": "arab",
   "en": "Iraq Iraqi League",
@@ -1324,9 +1226,9 @@
   "home": "Alaves",
   "away": "Espanyol",
   "p": [
-   0.4872433042121579,
-   0.2802353108041024,
-   0.23252138498373964
+   0.4986415744483467,
+   0.276389901265655,
+   0.22496852428599828
   ],
   "source": "Pinnacle",
   "out": {
@@ -1344,36 +1246,36 @@
   },
   "lineups": null,
   "ou": [
-   0.45012787723785164,
-   0.5498721227621484
+   0.45268542199488493,
+   0.5473145780051151
   ],
   "btts": [
-   0.5060621409332957,
-   0.49393785906670423
+   0.5047035586069433,
+   0.49529644139305673
   ],
   "best": [
    {
     "book": "1xBet",
     "odd": 2.03,
-    "edge": -0.01089609244931955
+    "edge": 0.012242396130143662
    },
    {
     "book": "1xBet",
     "odd": 3.58,
-    "edge": 0.0032424126786867458
+    "edge": -0.010524153468955078
    },
    {
-    "book": "Betfair",
-    "odd": 4.2,
-    "edge": -0.023410183068293455
+    "book": "Pinnacle",
+    "odd": 4.3,
+    "edge": -0.03263534557020742
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.0140766980346545,
-    0.009213572894761268,
-    0.004863125139893093
+    -0.0026784277984656657,
+    0.005368163356313849,
+    -0.0026897355578482662
    ],
    "since": "01/12 00:01"
   }
