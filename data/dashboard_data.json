@@ -100,10 +100,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 73,
+   "min": 88,
    "gh": 1,
    "ga": 0,
-   "at": "2026-12-04T19:01:16.748320+00:00"
+   "at": "2026-12-04T19:15:43.307979+00:00"
   }
  },
  {
@@ -232,7 +232,40 @@
     "D. S. Vasquez Llach"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-4-3",
+    "xi": [
+     "Ł. Skorupski",
+     "N. Casale",
+     "A. Theate",
+     "R. Alhassane",
+     "N. Zortea",
+     "L. Ferguson",
+     "T. Pobega",
+     "M. Darmian",
+     "R. Orsolini",
+     "J. Odgaard",
+     "N. Cambiaghi"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "M. Svilar",
+     "G. Mancini",
+     "L. Balerdi",
+     "K. Koulierakis",
+     "N. Molina",
+     "B. Cristante",
+     "M. de Roon",
+     "Wesley",
+     "P. Dybala",
+     "Rodrigo Mora",
+     "S. Castro"
+    ]
+   }
+  },
   "ou": [
    0.5217391304347826,
    0.4782608695652174
@@ -296,7 +329,40 @@
     "F. Ruiz"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "G. Restes",
+     "I. Diallo",
+     "M. McKenzie",
+     "S. Koumbassa",
+     "C. Tapé",
+     "T. Jørgensen",
+     "N. Sigur",
+     "C. Cásseres",
+     "S. Oppong",
+     "J. Russell-Rowe",
+     "C. Tengstedt"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "M. Safonov",
+     "W. Zaïre-Emery",
+     "Marquinhos",
+     "I. Zabarnyi",
+     "Nuno Mendes",
+     "João Neves",
+     "Vitinha",
+     "O. Dembélé",
+     "Senny Mayulu",
+     "M. Godts",
+     "Ferran Torres"
+    ]
+   }
+  },
   "ou": [
    0.6832579185520362,
    0.3167420814479638
