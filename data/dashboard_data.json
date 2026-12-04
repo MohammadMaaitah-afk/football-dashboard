@@ -46,10 +46,10 @@
   "nbooks": 8,
   "live": {
    "st": "2H",
-   "min": 53,
+   "min": 69,
    "gh": 0,
    "ga": 1,
-   "at": "2026-12-04T12:15:43.300669+00:00"
+   "at": "2026-12-04T12:31:09.854537+00:00"
   }
  },
  {
@@ -244,7 +244,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "A. Moris",
+     "Ahmad Asiri",
+     "Abdullah Al Hafith",
+     "Mohammed Al Khabrani",
+     "Pedro Rebocho",
+     "Miguel Crespo",
+     "Omar Mascarell",
+     "Mansour Hamzi",
+     "A. Fulgini",
+     "M. Barrow",
+     "J. King"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "P. Rajković",
+     "Muhannad Al Shanqiti",
+     "J. Šimić",
+     "Danilo Pereira",
+     "F. Abdi",
+     "D. Lopy",
+     "G. Wijnaldum",
+     "Marwan Al Sahafi",
+     "H. Aouar",
+     "Ahmed Al Ghamdi",
+     "Y. En-Nesyri"
+    ]
+   }
+  },
   "ou": [
    0.6153846153846154,
    0.38461538461538464
@@ -352,7 +385,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Shehab Ellethy",
+     "A. Mohamed",
+     "S. van Beek",
+     "Bahaa Ellithi",
+     "Abdulla Al Sulaiti",
+     "I. Diallo",
+     "Álvaro Sanz",
+     "Mohamed Surag",
+     "F. Antonucci",
+     "A. Traoré",
+     "Lucas Gabriel Ribeiro Firmo"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Khalifa Ababacar",
+     "Ayoub Al Oui",
+     "Jang Hyun-Soo",
+     "Abdulrahman Faiz Al Rashidi",
+     "Saifeldeen Hassan Fadlalla",
+     "F. Díaz",
+     "F. Sassi",
+     "Amro Abdelfatah Ali Surag",
+     "A. Ounas",
+     "Y. Brahimi",
+     "F. Magri"
+    ]
+   }
+  },
   "ou": [
    0.682648401826484,
    0.31735159817351594
@@ -613,9 +679,9 @@
   "home": "Al-Ahli Jeddah",
   "away": "Al-Faisaly FC",
   "p": [
-   0.7679355476882337,
-   0.13740838082733187,
-   0.09465607148443436
+   0.7685848442266168,
+   0.13366692943071595,
+   0.09774822634266715
   ],
   "source": "Pinnacle",
   "out": {
@@ -624,36 +690,36 @@
   },
   "lineups": null,
   "ou": [
-   0.6587677725118484,
-   0.3412322274881517
+   0.7045951859956237,
+   0.2954048140043764
   ],
   "btts": [
-   0.5092425452249174,
-   0.49075745477508254
+   0.5281491599977187,
+   0.4718508400022813
   ],
   "best": [
    {
     "book": "Betano",
     "odd": 1.26,
-    "edge": -0.03240120991282558
+    "edge": -0.031583096274462874
    },
    {
     "book": "Pinnacle",
-    "odd": 6.93,
-    "edge": -0.0477599208665902
+    "odd": 7.13,
+    "edge": -0.04695479315899531
    },
    {
-    "book": "Betano",
-    "odd": 11.25,
-    "edge": 0.06488080419988651
+    "book": "1xBet",
+    "odd": 11.3,
+    "edge": 0.10455495767213896
    }
   ],
-  "nbooks": 9,
+  "nbooks": 10,
   "move": {
    "diff": [
-    0.028353334527761898,
-    -0.012425941125762091,
-    -0.01592739340199982
+    0.02900263106614498,
+    -0.016167392522378005,
+    -0.01283523854376703
    ],
    "since": "01/12 00:01"
   }
@@ -1508,8 +1574,8 @@
    0.3636363636363636
   ],
   "btts": [
-   0.6529470898469433,
-   0.3470529101530567
+   0.652574687035516,
+   0.3474253129644839
   ],
   "best": [
    {
@@ -1519,13 +1585,13 @@
    },
    {
     "book": "1xBet",
-    "odd": 3.94,
-    "edge": -0.022857142857142798
+    "odd": 3.96,
+    "edge": -0.01789702683103689
    },
    {
     "book": "1xBet",
-    "odd": 2.17,
-    "edge": 0.016548223350253854
+    "odd": 2.16,
+    "edge": 0.011863669325598458
    }
   ],
   "nbooks": 9,
