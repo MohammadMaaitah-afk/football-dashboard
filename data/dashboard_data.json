@@ -705,7 +705,8 @@
     "R. Andrich",
     "K. Eichhorn",
     "F. Medina",
-    "M. Terrier"
+    "M. Terrier",
+    "L. Vazquez"
    ],
    "away": [
     "F. Fleck",
@@ -761,23 +762,21 @@
   "home": "SC Freiburg",
   "away": "1899 Hoffenheim",
   "p": [
-   0.5200299297801312,
-   0.23195579601703695,
-   0.24801427420283184
+   0.5262344464624653,
+   0.2310910218355456,
+   0.242674531701989
   ],
   "source": "Pinnacle",
   "out": {
-   "home": [
-    "D. Scherhant"
-   ],
+   "home": [],
    "away": [
-    "W. Burger",
     "N. De Cat",
     "V. Gendrey",
     "A. Hajdari",
     "R. Hranac",
     "O. Kabak",
-    "M. Rots"
+    "M. Rots",
+    "W. Burger"
    ]
   },
   "lineups": null,
@@ -786,32 +785,32 @@
    0.37254901960784315
   ],
   "btts": [
-   0.6339237098393208,
-   0.3660762901606792
+   0.6330740041410102,
+   0.3669259958589898
   ],
   "best": [
    {
+    "book": "Betano",
+    "odd": 1.9,
+    "edge": -0.00015455172131595418
+   },
+   {
     "book": "1xBet",
-    "odd": 1.95,
-    "edge": 0.014058363071255853
+    "odd": 4.26,
+    "edge": -0.015552246980575779
    },
    {
-    "book": "Pinnacle",
-    "odd": 4.17,
-    "edge": -0.032744330608955985
-   },
-   {
-    "book": "Betfair",
-    "odd": 4.0,
-    "edge": -0.007942903188672634
+    "book": "1xBet",
+    "odd": 4.02,
+    "edge": -0.0244483825580043
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.00418506982638478,
-    0.004836885180490164,
-    -0.0006518153541053007
+    0.0020194468559493473,
+    0.003972110998998829,
+    -0.0059915578549481485
    ],
    "since": "02/12 00:01"
   }
@@ -833,8 +832,6 @@
   "out": {
    "home": [
     "N. Banks",
-    "J. Gouweleeuw",
-    "H. Massengo",
     "C. Matsima",
     "S. Mounie"
    ],
@@ -843,10 +840,9 @@
     "T. Dallinga",
     "T. Hubers",
     "I. Rondic",
+    "J. Schmied",
     "E. Skhiri",
-    "R. van den Berg",
-    "T. Krauss",
-    "M. Schwabe"
+    "R. van den Berg"
    ]
   },
   "lineups": null,
@@ -901,7 +897,6 @@
   "source": "Pinnacle",
   "out": {
    "home": [
-    "L. Burcu",
     "J. Juranovic",
     "R. Khedira",
     "A. Markgraf",
@@ -1968,58 +1963,57 @@
   "home": "Villarreal",
   "away": "Real Sociedad",
   "p": [
-   0.5120971263865841,
-   0.22560922351297055,
-   0.2622936501004455
+   0.5052014522963703,
+   0.22610414648229155,
+   0.2686944012213382
   ],
   "source": "Pinnacle",
   "out": {
    "home": [
     "I. Akhomach",
     "A. Diatta",
-    "N. Saliba",
     "J. Foyth",
+    "N. Saliba",
     "R. Veiga"
    ],
    "away": [
     "A. Barrenetxea",
     "Y. Herrera",
-    "A. Odriozola",
-    "O. Oskarsson"
+    "A. Odriozola"
    ]
   },
   "lineups": null,
   "ou": [
-   0.6758620689655173,
-   0.32413793103448274
+   0.6810933940774488,
+   0.31890660592255127
   ],
   "btts": [
-   0.6741167430139248,
-   0.32588325698607523
+   0.6764762430012157,
+   0.32352375699878433
   ],
   "best": [
    {
-    "book": "Pinnacle",
-    "odd": 1.89,
-    "edge": -0.03213643112935605
+    "book": "Betano",
+    "odd": 1.98,
+    "edge": 0.00029887554681318207
    },
    {
     "book": "1xBet",
-    "odd": 4.41,
-    "edge": -0.005063324307799877
+    "odd": 4.32,
+    "edge": -0.023230087196500437
    },
    {
     "book": "1xBet",
-    "odd": 4.0,
-    "edge": 0.0491746004017819
+    "odd": 3.84,
+    "edge": 0.03178650068993871
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.026009531980770273,
-    0.006470765354319452,
-    0.019538766626451043
+    -0.03290520607098413,
+    0.0069656883236404454,
+    0.025939517747343765
    ],
    "since": "02/12 00:01"
   }
@@ -2040,9 +2034,10 @@
   "source": "Pinnacle",
   "out": {
    "home": [
+    "O. Hojlund",
     "J. Ngankam",
     "R. Doan",
-    "O. Hojlund"
+    "R. Koch"
    ],
    "away": [
     "F. Agu",
