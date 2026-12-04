@@ -1,91 +1,5 @@
 [
  {
-  "league": "الدوري الجزائري",
-  "type": "arab",
-  "en": "Algeria Ligue 1",
-  "id": 1611468,
-  "kickoff": "2026-12-04T17:30:00+03:00",
-  "home": "US Biskra",
-  "away": "Khenchela",
-  "p": [
-   0.4304639371967508,
-   0.33124352614076213,
-   0.23829253666248706
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": {
-   "home": {
-    "formation": "",
-    "xi": [
-     "Baluli Seddik Fares",
-     "redouane maachou",
-     "Yassine Saindou",
-     "ahmed oukkal",
-     "Diha",
-     "dahmani riad",
-     "mohammed belkhadem",
-     "Mohamed Belhadj",
-     "I. Bekakchi",
-     "mohamed barka",
-     "Ezechiel Zaddy"
-    ]
-   },
-   "away": {
-    "formation": "",
-    "xi": [
-     "O. Litim",
-     "F. Amrane",
-     "I. Boubekeur",
-     "A. Boukhalfa",
-     "Adam Chaibi",
-     "abdelhamid driss",
-     "Cheick Kamara Issouf",
-     "Almamy Fall Mathew",
-     "A. Sameur",
-     "A. Zenasni",
-     "zakaria zaitri"
-    ]
-   }
-  },
-  "ou": [
-   0.3119266055045871,
-   0.6880733944954128
-  ],
-  "btts": [
-   0.3961855745586957,
-   0.6038144254413043
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 2.18,
-    "edge": -0.061588616911083194
-   },
-   {
-    "book": "Bet365",
-    "odd": 2.9,
-    "edge": -0.0393937741917898
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.92,
-    "edge": -0.06589325628305076
-   }
-  ],
-  "nbooks": 10,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 0,
-   "ga": 0,
-   "at": "2026-12-04T16:15:44.059884+00:00"
-  }
- },
- {
   "league": "الدوري العراقي",
   "type": "arab",
   "en": "Iraq Iraqi League",
@@ -165,10 +79,10 @@
   "nbooks": 8,
   "live": {
    "st": "2H",
-   "min": 58,
+   "min": 65,
    "gh": 0,
    "ga": 1,
-   "at": "2026-12-04T16:15:44.059884+00:00"
+   "at": "2026-12-04T16:22:20.489932+00:00"
   }
  },
  {
@@ -254,7 +168,7 @@
    "min": 45,
    "gh": 2,
    "ga": 0,
-   "at": "2026-12-04T16:15:44.059884+00:00"
+   "at": "2026-12-04T16:22:20.489932+00:00"
   }
  },
  {
@@ -340,7 +254,7 @@
    "min": 45,
    "gh": 0,
    "ga": 1,
-   "at": "2026-12-04T16:15:44.059884+00:00"
+   "at": "2026-12-04T16:22:20.489932+00:00"
   }
  },
  {
@@ -389,11 +303,11 @@
   ],
   "nbooks": 8,
   "live": {
-   "st": "1H",
+   "st": "HT",
    "min": 45,
    "gh": 2,
    "ga": 2,
-   "at": "2026-12-04T16:15:44.059884+00:00"
+   "at": "2026-12-04T16:22:20.489932+00:00"
   }
  },
  {
@@ -475,11 +389,11 @@
   ],
   "nbooks": 10,
   "live": {
-   "st": "1H",
+   "st": "HT",
    "min": 45,
    "gh": 1,
    "ga": 2,
-   "at": "2026-12-04T16:15:44.059884+00:00"
+   "at": "2026-12-04T16:22:20.489932+00:00"
   }
  },
  {
@@ -529,10 +443,10 @@
   "nbooks": 7,
   "live": {
    "st": "1H",
-   "min": 16,
+   "min": 22,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-04T16:15:44.059884+00:00"
+   "at": "2026-12-04T16:22:20.489932+00:00"
   }
  },
  {
