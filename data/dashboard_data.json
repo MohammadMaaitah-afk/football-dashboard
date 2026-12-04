@@ -1,99 +1,5 @@
 [
  {
-  "league": "الدوري الإسباني",
-  "type": "top",
-  "en": "La Liga",
-  "id": 1570473,
-  "kickoff": "2026-12-04T23:00:00+03:00",
-  "home": "Alaves",
-  "away": "Espanyol",
-  "p": [
-   0.47986822840409954,
-   0.28483406539775497,
-   0.23529770619814544
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "F. Garces",
-    "H. Novoa Ramos",
-    "M. Rodriguez"
-   ],
-   "away": [
-    "A. Calatrava",
-    "K. Garcia",
-    "U. Gonzalez"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-4-2",
-    "xi": [
-     "Sivera",
-     "N. Tenaglia",
-     "V. Koski",
-     "Jonny",
-     "A. Rebbach",
-     "Angel Pérez",
-     "Antonio Blanco",
-     "Pablo Ibáñez",
-     "Denis Suárez",
-     "Toni Martínez",
-     "L. Boyé"
-    ]
-   },
-   "away": {
-    "formation": "3-5-2",
-    "xi": [
-     "Ángel Fortuño",
-     "O. El Hilali",
-     "C. Riedel",
-     "V. Drkušić",
-     "Alejandro Santiago Vargas",
-     "Javier Hernandez",
-     "Gabriel Moscardo",
-     "Edu Expósito",
-     "T. Dolan",
-     "Pere Milla",
-     "Roberto Fernández"
-    ]
-   }
-  },
-  "ou": [
-   0.4416243654822335,
-   0.5583756345177665
-  ],
-  "btts": [
-   0.4906102877070619,
-   0.5093897122929381
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 2.05,
-    "edge": -0.016270131771595975
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.56,
-    "edge": 0.014009272816007723
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.32,
-    "edge": 0.016486090775988282
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 3,
-   "ga": 2,
-   "at": "2026-12-04T22:01:08.766204+00:00"
-  }
- },
- {
   "league": "الدوري العراقي",
   "type": "arab",
   "en": "Iraq Iraqi League",
@@ -1383,7 +1289,6 @@
     "Luiz Felipe"
    ],
    "away": [
-    "P. Ratkov",
     "O. Rey",
     "M. Sanchez",
     "J. Toljan"
