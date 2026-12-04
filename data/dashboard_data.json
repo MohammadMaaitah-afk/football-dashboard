@@ -1164,9 +1164,9 @@
   "home": "Toulouse",
   "away": "Paris Saint Germain",
   "p": [
-   0.15292768214874586,
-   0.18403654524744512,
-   0.6630357726038091
+   0.15012588926450862,
+   0.183108092208984,
+   0.6667660185265073
   ],
   "source": "Pinnacle",
   "out": {
@@ -1183,36 +1183,36 @@
   },
   "lineups": null,
   "ou": [
-   0.6810933940774488,
-   0.31890660592255127
+   0.6825396825396824,
+   0.31746031746031744
   ],
   "btts": [
-   0.6063920313030948,
-   0.3936079686969051
+   0.605284611591024,
+   0.39471538840897596
   ],
   "best": [
    {
     "book": "Bet365",
     "odd": 6.5,
-    "edge": -0.005970066033151866
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 5.26,
-    "edge": -0.0319677719984387
+    "edge": -0.024181719780693944
    },
    {
     "book": "Betano",
-    "odd": 1.5,
-    "edge": -0.005446341094286433
+    "odd": 5.3,
+    "edge": -0.029527111292384833
+   },
+   {
+    "book": "1xBet",
+    "odd": 1.49,
+    "edge": -0.006518632395504098
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.016520328120830485,
-    -0.011085405972067058,
-    0.027605734092897682
+    -0.01932212100506772,
+    -0.012013859010528177,
+    0.0313359800155959
    ],
    "since": "01/12 00:01"
   }
@@ -2744,69 +2744,6 @@
    ],
    "since": "02/12 00:01"
   }
- },
- {
-  "league": "الدوري التونسي",
-  "type": "arab",
-  "en": "Tunisia Ligue 1",
-  "id": 1607484,
-  "kickoff": "2026-12-05T19:30:00+03:00",
-  "home": "Club Africain",
-  "away": "Jeunesse Sportive Omrane",
-  "p": null,
-  "source": null,
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": null,
-  "btts": null,
-  "best": null,
-  "nbooks": 0,
-  "move": null
- },
- {
-  "league": "الدوري التونسي",
-  "type": "arab",
-  "en": "Tunisia Ligue 1",
-  "id": 1607485,
-  "kickoff": "2026-12-05T19:30:00+03:00",
-  "home": "CS Sfaxien",
-  "away": "CS Hammam-Lif",
-  "p": null,
-  "source": null,
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": null,
-  "btts": null,
-  "best": null,
-  "nbooks": 0,
-  "move": null
- },
- {
-  "league": "الدوري التونسي",
-  "type": "arab",
-  "en": "Tunisia Ligue 1",
-  "id": 1607489,
-  "kickoff": "2026-12-05T19:30:00+03:00",
-  "home": "Stade Tunisien",
-  "away": "ES Tunis",
-  "p": null,
-  "source": null,
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": null,
-  "btts": null,
-  "best": null,
-  "nbooks": 0,
-  "move": null
  },
  {
   "league": "الدوري العراقي",
