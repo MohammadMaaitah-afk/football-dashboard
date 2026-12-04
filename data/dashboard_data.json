@@ -45,11 +45,11 @@
   ],
   "nbooks": 8,
   "live": {
-   "st": "HT",
-   "min": 45,
+   "st": "2H",
+   "min": 53,
    "gh": 0,
    "ga": 1,
-   "at": "2026-12-04T12:01:14.528585+00:00"
+   "at": "2026-12-04T12:15:43.300669+00:00"
   }
  },
  {
@@ -70,7 +70,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "Luís Maximiano",
+     "Abdulmalik Al Oyayari",
+     "M. Sarr",
+     "N. Zézé",
+     "Islam Hawsawi",
+     "Khalil Al Absi",
+     "Ala Al Hajji",
+     "Faisal Al Ghamdi",
+     "Mohannad Abu Taha",
+     "G. Masouras",
+     "A. Lacazette"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "Hamed Abdullah Yousef",
+     "Ramzi Solan",
+     "E. Utkus",
+     "Mansour Camara",
+     "S. Pinas",
+     "Iker Kortajarena",
+     "S. Cissé",
+     "J. Buckley",
+     "A. Essomba",
+     "J. Domingues",
+     "Muhammad Sawan"
+    ]
+   }
+  },
   "ou": [
    0.5555555555555556,
    0.4444444444444444
@@ -124,7 +157,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "A. Al Hosani",
+     "S. Suliman",
+     "G. Zajkov",
+     "Yuri Matias",
+     "Vitor Vargas",
+     "Victor Henrique",
+     "S. Gassama",
+     "Victor Hugo",
+     "Lourency",
+     "Saad El Hadani",
+     "A. Mittache"
+    ]
+   },
+   "away": {
+    "formation": "4-1-4-1",
+    "xi": [
+     "S. Leković",
+     "O. Jamal",
+     "M. Moraes",
+     "K. Kouadio",
+     "B. Nagoro",
+     "S. Babicka",
+     "M. Dahoud",
+     "A. Karimi",
+     "Baidi Diakite",
+     "Willy Semedo",
+     "E. Maouhoub"
+    ]
+   }
+  },
   "ou": [
    0.5754475703324808,
    0.4245524296675191
