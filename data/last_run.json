@@ -2,7 +2,7 @@
  "time": "2026-12-05 02:30",
  "ok": true,
  "error": "",
- "calls": 33,
+ "calls": 5,
  "api_status": {
   "http": 200,
   "errors": [],
@@ -12,7 +12,7 @@
    "active": true
   },
   "requests": {
-   "current": 2539,
+   "current": 2565,
    "limit_day": 7500
   }
  }
