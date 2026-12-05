@@ -1,542 +1,5 @@
 [
  {
-  "league": "الدوري العراقي",
-  "type": "arab",
-  "en": "Iraq Iraqi League",
-  "id": 1628059,
-  "kickoff": "2026-12-05T17:15:00+03:00",
-  "home": "Al Kahrabaa",
-  "away": "Naft Maysan",
-  "p": [
-   0.41315422600357,
-   0.2996052168701385,
-   0.2872405571262915
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": [
-   0.432,
-   0.568
-  ],
-  "btts": [
-   0.49589034943258375,
-   0.5041096505674162
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 2.27,
-    "edge": -0.062139906971896086
-   },
-   {
-    "book": "Marathonbet",
-    "odd": 3.1,
-    "edge": -0.07122382770257052
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.15,
-    "edge": -0.09519224505218182
-   }
-  ],
-  "nbooks": 6,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 1,
-   "ga": 1,
-   "at": "2026-12-05T16:15:43.037092+00:00"
-  }
- },
- {
-  "league": "الدوري الألماني",
-  "type": "top",
-  "en": "Bundesliga",
-  "id": 1575240,
-  "kickoff": "2026-12-05T17:30:00+03:00",
-  "home": "RB Leipzig",
-  "away": "FSV Mainz 05",
-  "p": [
-   0.617803901687798,
-   0.20123488084021635,
-   0.1809612174719856
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "M. Guiu",
-    "A. Ouedraogo"
-   ],
-   "away": [
-    "D. Kohr",
-    "P. Mwene",
-    "K. Potulski",
-    "K. Sano",
-    "Silas"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Ø. Nyland",
-     "B. Henrichs",
-     "W. Orbán",
-     "M. Estève",
-     "Max Finkgräfe",
-     "R. Reitz",
-     "N. Seiwald",
-     "A. MaksimoviÄ",
-     "C. Nkunku",
-     "T. Gomis",
-     "Rômulo"
-    ]
-   },
-   "away": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "R. Zentner",
-     "D. da Costa",
-     "F. Gruber",
-     "S. Posch",
-     "A. Caci",
-     "K. Sano",
-     "E. Martel",
-     "S. Widmer",
-     "R. Königsdörffer",
-     "N. Amiri",
-     "P. Tietz"
-    ]
-   }
-  },
-  "ou": [
-   0.698901098901099,
-   0.3010989010989011
-  ],
-  "btts": [
-   0.6556750274204184,
-   0.3443249725795816
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 1.6,
-    "edge": -0.011513757299523197
-   },
-   {
-    "book": "1xBet",
-    "odd": 5.03,
-    "edge": 0.012211450626288256
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 5.36,
-    "edge": -0.0300478743501571
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 87,
-   "gh": 1,
-   "ga": 3,
-   "at": "2026-12-05T16:15:43.037092+00:00"
-  }
- },
- {
-  "league": "الدوري الألماني",
-  "type": "top",
-  "en": "Bundesliga",
-  "id": 1575241,
-  "kickoff": "2026-12-05T17:30:00+03:00",
-  "home": "Bayer Leverkusen",
-  "away": "Borussia Mönchengladbach",
-  "p": [
-   0.713685932809039,
-   0.16357826982889692,
-   0.12273579736206404
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "R. Andrich",
-    "K. Eichhorn",
-    "F. Medina",
-    "M. Terrier",
-    "L. Vazquez"
-   ],
-   "away": [
-    "F. Fleck",
-    "R. Hack",
-    "D. Hashioka",
-    "E. Leopold",
-    "J. Leszczynski",
-    "L. Ullrich"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "M. Flekken",
-     "J. Quansah",
-     "E. Tapsoba",
-     "L. Badé",
-     "Miguel Gutiérrez",
-     "Aleix García",
-     "M. Tillman",
-     "M. Diaby",
-     "I. Maza",
-     "Afonso Moreira",
-     "Christian Kofane"
-    ]
-   },
-   "away": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "D. Batz",
-     "K. Diks",
-     "P. Sander",
-     "F. Chiarodia",
-     "J. Scally",
-     "Z. Uno",
-     "F. Neuhaus",
-     "J. Castrop",
-     "F. Honorat",
-     "W. Mohya",
-     "S. Machino"
-    ]
-   }
-  },
-  "ou": [
-   0.732999148639668,
-   0.2670008513603321
-  ],
-  "btts": [
-   0.628690773307785,
-   0.371309226692215
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 1.37,
-    "edge": -0.02225027205161645
-   },
-   {
-    "book": "1xBet",
-    "odd": 6.25,
-    "edge": 0.02236418643060567
-   },
-   {
-    "book": "1xBet",
-    "odd": 8.6,
-    "edge": 0.05552785731375076
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 88,
-   "gh": 1,
-   "ga": 1,
-   "at": "2026-12-05T16:15:43.037092+00:00"
-  }
- },
- {
-  "league": "الدوري الألماني",
-  "type": "top",
-  "en": "Bundesliga",
-  "id": 1575242,
-  "kickoff": "2026-12-05T17:30:00+03:00",
-  "home": "SC Freiburg",
-  "away": "1899 Hoffenheim",
-  "p": [
-   0.5310085787155112,
-   0.2381729654532808,
-   0.23081845583120802
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": [
-    "W. Burger",
-    "N. De Cat",
-    "V. Gendrey",
-    "A. Hajdari",
-    "R. Hranac",
-    "O. Kabak",
-    "M. Rots"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "M. Backhaus",
-     "P. Treu",
-     "M. Ginter",
-     "P. Lienhart",
-     "J. Makengo",
-     "M. Eggestein",
-     "Y. Engelhardt",
-     "Cyriaque Kalou Irié",
-     "Y. Suzuki",
-     "V. Grifo",
-     "I. Matanović"
-    ]
-   },
-   "away": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "O. Baumann",
-     "V. Coufal",
-     "K. Machida",
-     "Bernardo",
-     "A. Daghim",
-     "L. Avdullahu",
-     "A. Prass",
-     "P. Wimmer",
-     "A. Kramarić",
-     "A. Hložek",
-     "F. Asllani"
-    ]
-   }
-  },
-  "ou": [
-   0.6234718826405868,
-   0.3765281173594133
-  ],
-  "btts": [
-   0.6302945888177334,
-   0.36970541118226663
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 1.84,
-    "edge": -0.022944215163459347
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.21,
-    "edge": 0.002708184558312121
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.26,
-    "edge": -0.016713378159053827
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 87,
-   "gh": 1,
-   "ga": 1,
-   "at": "2026-12-05T16:15:43.037092+00:00"
-  }
- },
- {
-  "league": "الدوري الألماني",
-  "type": "top",
-  "en": "Bundesliga",
-  "id": 1575244,
-  "kickoff": "2026-12-05T17:30:00+03:00",
-  "home": "FC Augsburg",
-  "away": "1. FC Köln",
-  "p": [
-   0.4853869833633321,
-   0.2420912745807189,
-   0.2725217420559489
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "N. Banks",
-    "C. Matsima",
-    "S. Mounie"
-   ],
-   "away": [
-    "A. Castro-Montes",
-    "T. Dallinga",
-    "T. Hubers",
-    "I. Rondic",
-    "J. Schmied",
-    "E. Skhiri",
-    "R. van den Berg"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "F. Dahmen",
-     "Abdulay Bah",
-     "Y. Keitel",
-     "C. Brackelmann",
-     "M. Wolf",
-     "R. Fellhauer",
-     "F. Rieder",
-     "Hennes Behrens",
-     "A. Kade",
-     "A. Claude-Maurice",
-     "Rodrigo Ribeiro"
-    ]
-   },
-   "away": {
-    "formation": "4-4-2",
-    "xi": [
-     "M. Schwäbe",
-     "S. Sebulonsen",
-     "Jahmai Simpson-Pusey",
-     "L. Lochoshvili",
-     "B. Sosa",
-     "J. Thielmann",
-     "Í. Bergmann Jóhannesson",
-     "Paul Michael Junior Okon-Engstler",
-     "M. Moore",
-     "M. Bülter",
-     "S. El Mala"
-    ]
-   }
-  },
-  "ou": [
-   0.6604215456674473,
-   0.3395784543325527
-  ],
-  "btts": [
-   0.6741167430139248,
-   0.32588325698607523
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 2.02,
-    "edge": -0.01951829360606916
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.16,
-    "edge": 0.0070997022557908185
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.58,
-    "edge": -0.024372163439702832
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 88,
-   "gh": 1,
-   "ga": 0,
-   "at": "2026-12-05T16:15:43.037092+00:00"
-  }
- },
- {
-  "league": "الدوري الألماني",
-  "type": "top",
-  "en": "Bundesliga",
-  "id": 1575245,
-  "kickoff": "2026-12-05T17:30:00+03:00",
-  "home": "Union Berlin",
-  "away": "Hamburger SV",
-  "p": [
-   0.3886605631081937,
-   0.27952378607494727,
-   0.33181565081685915
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "J. Juranovic",
-    "R. Khedira",
-    "A. Markgraf",
-    "S. Nsoki",
-    "R. Skov",
-    "F. Uduokhai"
-   ],
-   "away": [
-    "M. Muheim",
-    "B. Nadir",
-    "Y. Poulsen",
-    "N. Remberg"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "F. Rønnow",
-     "Z. Van Den Bosch",
-     "L. Querfeld",
-     "T. Rothe",
-     "J. Haberer",
-     "M. Aebischer",
-     "A. Schäfer",
-     "D. Köhn",
-     "Jeong Woo-Yeong",
-     "A. Ilić",
-     "E. Latte Lath"
-    ]
-   },
-   "away": {
-    "formation": "3-1-4-2",
-    "xi": [
-     "Daniel Heuer Fernandes",
-     "S. Bornauw",
-     "Mario Vušković",
-     "W. Omari",
-     "M. Adeline",
-     "Z. El Ouahdi",
-     "A. Grønbæk",
-     "Fábio Vieira",
-     "D. Møller Wolfe",
-     "P. Daka",
-     "Alexander Røssing-Lelesiit"
-    ]
-   }
-  },
-  "ou": [
-   0.5167095115681234,
-   0.4832904884318767
-  ],
-  "btts": [
-   0.5692220503581754,
-   0.43077794964182464
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 2.59,
-    "edge": 0.0066308584502217105
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.51,
-    "edge": -0.01887151087693517
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 2.94,
-    "edge": -0.024461986598434127
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 85,
-   "gh": 1,
-   "ga": 1,
-   "at": "2026-12-05T16:15:43.037092+00:00"
-  }
- },
- {
   "league": "الدوري السعودي",
   "type": "arab",
   "en": "Saudi-Arabia Pro League",
@@ -616,10 +79,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 72,
+   "min": 88,
    "gh": 2,
-   "ga": 4,
-   "at": "2026-12-05T16:15:43.037092+00:00"
+   "ga": 5,
+   "at": "2026-12-05T16:31:24.471879+00:00"
   }
  },
  {
@@ -710,10 +173,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 57,
+   "min": 73,
    "gh": 0,
    "ga": 3,
-   "at": "2026-12-05T16:15:43.037092+00:00"
+   "at": "2026-12-05T16:31:24.471879+00:00"
   }
  },
  {
@@ -814,10 +277,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 57,
+   "min": 73,
    "gh": 0,
-   "ga": 1,
-   "at": "2026-12-05T16:15:43.037092+00:00"
+   "ga": 2,
+   "at": "2026-12-05T16:31:24.471879+00:00"
   }
  },
  {
@@ -907,10 +370,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 57,
+   "min": 73,
    "gh": 1,
-   "ga": 0,
-   "at": "2026-12-05T16:15:43.037092+00:00"
+   "ga": 1,
+   "at": "2026-12-05T16:31:24.471879+00:00"
   }
  },
  {
@@ -1100,11 +563,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "HT",
-   "min": 45,
-   "gh": 1,
+   "st": "2H",
+   "min": 58,
+   "gh": 2,
    "ga": 0,
-   "at": "2026-12-05T16:15:43.037092+00:00"
+   "at": "2026-12-05T16:31:24.471879+00:00"
   }
  },
  {
@@ -1186,11 +649,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "HT",
-   "min": 45,
+   "st": "2H",
+   "min": 48,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-05T16:15:43.037092+00:00"
+   "at": "2026-12-05T16:31:24.471879+00:00"
   }
  },
  {
@@ -1272,11 +735,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "1H",
+   "st": "HT",
    "min": 45,
    "gh": 2,
    "ga": 0,
-   "at": "2026-12-05T16:15:43.037092+00:00"
+   "at": "2026-12-05T16:31:24.471879+00:00"
   }
  },
  {
@@ -1329,7 +792,7 @@
    "min": 45,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-05T16:15:43.037092+00:00"
+   "at": "2026-12-05T16:31:24.471879+00:00"
   }
  },
  {
@@ -1411,11 +874,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "1H",
+   "st": "HT",
    "min": 45,
    "gh": 1,
    "ga": 2,
-   "at": "2026-12-05T16:15:43.037092+00:00"
+   "at": "2026-12-05T16:31:24.471879+00:00"
   }
  },
  {
@@ -1465,10 +928,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 14,
-   "gh": 0,
+   "min": 29,
+   "gh": 1,
    "ga": 0,
-   "at": "2026-12-05T16:15:43.037092+00:00"
+   "at": "2026-12-05T16:31:24.471879+00:00"
   }
  },
  {
@@ -1564,10 +1027,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 1,
+   "min": 17,
    "gh": 0,
-   "ga": 0,
-   "at": "2026-12-05T16:15:43.037092+00:00"
+   "ga": 1,
+   "at": "2026-12-05T16:31:24.471879+00:00"
   }
  },
  {
@@ -1696,7 +1159,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "",
+    "xi": [
+     "illyas mohamed abboub",
+     "A. Medjadel",
+     "Edward Ledlum",
+     "Said Lamrani",
+     "A. Laidouni",
+     "A. Debbari",
+     "Belkacem Brahimi",
+     "anis benchouya",
+     "C. Bekkouche",
+     "Kokou Avotor",
+     "I. Moussa"
+    ]
+   },
+   "away": {
+    "formation": "",
+    "xi": [
+     "Rayane Yesli",
+     "T. Addadi",
+     "A. Belharrane",
+     "M. Bencherifa",
+     "A. Boutiche",
+     "Khadim Diaw",
+     "R. Hitala",
+     "H. Messiad",
+     "mohand sediri",
+     "W. Zamoum",
+     "N. Zaâlani"
+    ]
+   }
+  },
   "ou": [
    0.33096926713947994,
    0.6690307328605202
@@ -1758,7 +1254,40 @@
     "J. Martinez"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "L. Palmisani",
+     "A. Oyono",
+     "G. Cittadini",
+     "I. Monterisi",
+     "G. Bracaglia",
+     "P. Masini",
+     "G. Calò",
+     "F. Ghedjemis",
+     "R. Schmid",
+     "A. Zerbin",
+     "T. Bobček"
+    ]
+   },
+   "away": {
+    "formation": "3-5-2",
+    "xi": [
+     "I. Provedel",
+     "M. Akanji",
+     "J. Stones",
+     "Carlos Augusto",
+     "D. Spence",
+     "N. Barella",
+     "P. Sučić",
+     "P. Zieliński",
+     "F. Dimarco",
+     "M. Thuram",
+     "Lautaro Martínez"
+    ]
+   }
+  },
   "ou": [
    0.7558683825654161,
    0.24413161743458392
@@ -2958,9 +2487,9 @@
   "home": "FC Schalke 04",
   "away": "Borussia Dortmund",
   "p": [
-   0.19000247898857267,
-   0.22386866158607283,
-   0.5861288594253544
+   0.1885136987745977,
+   0.2218062556682766,
+   0.5896800455571256
   ],
   "source": "Pinnacle",
   "out": {
@@ -2982,8 +2511,8 @@
   },
   "lineups": null,
   "ou": [
-   0.595,
-   0.405
+   0.5960099750623441,
+   0.40399002493765584
   ],
   "btts": [
    0.5826509671855616,
@@ -2993,25 +2522,25 @@
    {
     "book": "1xBet",
     "odd": 5.28,
-    "edge": 0.0032130890596637762
+    "edge": -0.0046476704701241545
    },
    {
     "book": "1xBet",
-    "odd": 4.51,
-    "edge": 0.009647663753188374
+    "odd": 4.57,
+    "edge": 0.013654588404024226
    },
    {
-    "book": "Pinnacle",
+    "book": "1xBet",
     "odd": 1.65,
-    "edge": -0.032887381948165206
+    "edge": -0.02702792483074279
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.001312012766027243,
-    0.004291801731361566,
-    -0.0029797889653343512
+    -0.0028007929800022147,
+    0.002229395813565349,
+    0.0005713971664368378
    ],
    "since": "03/12 00:01"
   }
