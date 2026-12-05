@@ -1,316 +1,5 @@
 [
  {
-  "league": "الدوري الإماراتي",
-  "type": "arab",
-  "en": "United-Arab-Emirates Pro League",
-  "id": 1643074,
-  "kickoff": "2026-12-05T18:25:00+03:00",
-  "home": "Al-Dhafra",
-  "away": "Baniyas SC",
-  "p": [
-   0.2726850074492553,
-   0.24284924327541818,
-   0.4844657492753266
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-4-2",
-    "xi": [
-     "Mazin Saleh Zayid",
-     "Abdullah Al Karbi",
-     "Serafim",
-     "D. Koumare",
-     "Y. Almarzooqi",
-     "M. Alhammadi",
-     "Z. Mohammed",
-     "D. Mendy",
-     "M. El Khaloui",
-     "Karim El Berkaoui",
-     "S. Kaba"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Fahad Al Dhanhani",
-     "Khamis Al Mansoori",
-     "N. Đeković",
-     "Mahamadou Camara",
-     "Joao Victor Wesner",
-     "Fawaz Awana",
-     "A. Diallo",
-     "Alhassan Koroma",
-     "A. Gʻaniyev",
-     "S. Godwin",
-     "Y. Niakaté"
-    ]
-   }
-  },
-  "ou": [
-   0.637469586374696,
-   0.36253041362530414
-  ],
-  "btts": [
-   0.6387066831102993,
-   0.3612933168897006
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 3.5,
-    "edge": -0.045602473927606524
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.93,
-    "edge": -0.045602473927606524
-   },
-   {
-    "book": "Betano",
-    "odd": 2.0,
-    "edge": -0.031068501449346808
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 0,
-   "ga": 1,
-   "at": "2026-12-05T17:15:46.979524+00:00"
-  }
- },
- {
-  "league": "الدوري الإماراتي",
-  "type": "arab",
-  "en": "United-Arab-Emirates Pro League",
-  "id": 1643075,
-  "kickoff": "2026-12-05T18:25:00+03:00",
-  "home": "Sharjah FC",
-  "away": "Khorfakkan",
-  "p": [
-   0.6315626808201129,
-   0.20597400605580352,
-   0.16246331312408352
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Adel Al Hosani",
-     "JoÃ£o Pedro Chermont",
-     "Diney Borges",
-     "C. Nsiala-Makengo",
-     "Leandrinho",
-     "Majed Hassan",
-     "C. Pickel",
-     "Harib Abdalla Suhail",
-     "Yahya Al Ghassani",
-     "O. Camara",
-     "K. Laba"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Ahmed Al Hosani",
-     "A. Jashak",
-     "Kayque Soares",
-     "L. Haquín",
-     "Rafael Pereira",
-     "J. N&apos;Guessan",
-     "A. Camara",
-     "Aylton Boa Morte",
-     "R. Vaca",
-     "P. Pavlov",
-     "T. Tissoudali"
-    ]
-   }
-  },
-  "ou": [
-   0.5949367088607596,
-   0.40506329113924056
-  ],
-  "btts": [
-   0.5484459089917275,
-   0.45155409100827243
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 1.51,
-    "edge": -0.046340351961629556
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 4.63,
-    "edge": -0.04634035196162978
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 5.87,
-    "edge": -0.04634035196162978
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 88,
-   "gh": 2,
-   "ga": 1,
-   "at": "2026-12-05T17:15:46.979524+00:00"
-  }
- },
- {
-  "league": "الدوري العراقي",
-  "type": "arab",
-  "en": "Iraq Iraqi League",
-  "id": 1628068,
-  "kickoff": "2026-12-05T18:30:00+03:00",
-  "home": "Ghaz Al Shamal",
-  "away": "Karbala",
-  "p": [
-   0.6209064595504167,
-   0.23183317822588312,
-   0.14726036222370023
-  ],
-  "source": "متوسط 5 شركات",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": [
-   0.5086471470635063,
-   0.4913528529364937
-  ],
-  "btts": [
-   0.47733927962725425,
-   0.5226607203727457
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 1.5,
-    "edge": -0.06864031067437493
-   },
-   {
-    "book": "BetVictor",
-    "odd": 4.0,
-    "edge": -0.07266728709646753
-   },
-   {
-    "book": "Bet365",
-    "odd": 6.5,
-    "edge": -0.042807645545948514
-   }
-  ],
-  "nbooks": 5,
-  "live": {
-   "st": "2H",
-   "min": 87,
-   "gh": 0,
-   "ga": 1,
-   "at": "2026-12-05T17:15:46.979524+00:00"
-  }
- },
- {
-  "league": "الدوري القطري",
-  "type": "arab",
-  "en": "Qatar Stars League",
-  "id": 1650312,
-  "kickoff": "2026-12-05T18:30:00+03:00",
-  "home": "Lusail City",
-  "away": "Al-Rayyan SC",
-  "p": [
-   0.16224536750467744,
-   0.20703919722879494,
-   0.6307154352665276
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-1-4-1",
-    "xi": [
-     "A. Shakouri",
-     "A. Pilali",
-     "F. Russo",
-     "M. Aiash",
-     "A. Nemati",
-     "O. Ebrahimi",
-     "K. Mansour",
-     "Khaled Mohammed",
-     "S. Jjbril",
-     "Ali Malolah",
-     "Rodrigo"
-    ]
-   },
-   "away": {
-    "formation": "4-1-4-1",
-    "xi": [
-     "Mahmud Abunada",
-     "Jassem Gaber",
-     "André Amaro",
-     "David García",
-     "Hazem Shehata",
-     "Diogo Amaro",
-     "Ahmed Al Ganehi",
-     "Gregore",
-     "Gabriel Pereira",
-     "Róger Guedes",
-     "A. Mitrović"
-    ]
-   }
-  },
-  "ou": [
-   0.6299019607843138,
-   0.3700980392156863
-  ],
-  "btts": [
-   0.5874543724339077,
-   0.41254562756609225
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 5.87,
-    "edge": -0.04761969274754341
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 4.6,
-    "edge": -0.04761969274754341
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 1.51,
-    "edge": -0.047619692747543296
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 87,
-   "gh": 1,
-   "ga": 2,
-   "at": "2026-12-05T17:15:46.979524+00:00"
-  }
- },
- {
   "league": "الدوري المغربي",
   "type": "arab",
   "en": "Morocco Botola Pro",
@@ -357,10 +46,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 54,
+   "min": 70,
    "gh": 2,
    "ga": 1,
-   "at": "2026-12-05T17:15:46.979524+00:00"
+   "at": "2026-12-05T17:30:57.691095+00:00"
   }
  },
  {
@@ -455,11 +144,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "HT",
-   "min": 45,
+   "st": "2H",
+   "min": 54,
    "gh": 0,
    "ga": 1,
-   "at": "2026-12-05T17:15:46.979524+00:00"
+   "at": "2026-12-05T17:30:57.691095+00:00"
   }
  },
  {
@@ -508,11 +197,11 @@
   ],
   "nbooks": 7,
   "live": {
-   "st": "1H",
+   "st": "HT",
    "min": 45,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-05T17:15:46.979524+00:00"
+   "at": "2026-12-05T17:30:57.691095+00:00"
   }
  },
  {
@@ -607,11 +296,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "1H",
-   "min": 39,
+   "st": "HT",
+   "min": 45,
    "gh": 3,
    "ga": 0,
-   "at": "2026-12-05T17:15:46.979524+00:00"
+   "at": "2026-12-05T17:30:57.691095+00:00"
   }
  },
  {
@@ -660,11 +349,11 @@
   ],
   "nbooks": 8,
   "live": {
-   "st": "1H",
-   "min": 41,
+   "st": "HT",
+   "min": 45,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-05T17:15:46.979524+00:00"
+   "at": "2026-12-05T17:30:57.691095+00:00"
   }
  },
  {
@@ -747,10 +436,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 30,
+   "min": 45,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-05T17:15:46.979524+00:00"
+   "at": "2026-12-05T17:30:57.691095+00:00"
   }
  },
  {
@@ -841,10 +530,10 @@
   "nbooks": 10,
   "live": {
    "st": "1H",
-   "min": 14,
-   "gh": 1,
+   "min": 29,
+   "gh": 2,
    "ga": 1,
-   "at": "2026-12-05T17:15:46.979524+00:00"
+   "at": "2026-12-05T17:30:57.691095+00:00"
   }
  },
  {
@@ -938,13 +627,12 @@
    }
   ],
   "nbooks": 9,
-  "move": {
-   "diff": [
-    -0.04902902562263722,
-    0.015519626106806517,
-    0.03350939951583076
-   ],
-   "since": "02/12 00:01"
+  "live": {
+   "st": "1H",
+   "min": 1,
+   "gh": 0,
+   "ga": 0,
+   "at": "2026-12-05T17:30:57.691095+00:00"
   }
  },
  {
@@ -2056,47 +1744,47 @@
   "home": "Al Jahra",
   "away": "Al Tadhamon",
   "p": [
-   0.28715039288509747,
-   0.26720359189051013,
-   0.4456460152243924
+   0.3012442232492001,
+   0.28538926413082116,
+   0.41336651261997864
   ],
-  "source": "متوسط 5 شركات",
+  "source": "Pinnacle",
   "out": {
    "home": [],
    "away": []
   },
   "lineups": null,
   "ou": [
-   0.5303731158666436,
-   0.46962688413335635
+   0.5197889182058046,
+   0.4802110817941952
   ],
   "btts": [
-   0.5675893741264852,
-   0.43241062587351475
+   0.5606597488260748,
+   0.4393402511739252
   ],
   "best": [
    {
     "book": "Bet365",
     "odd": 3.25,
-    "edge": -0.06676122312343324
+    "edge": -0.02095627444009973
    },
    {
     "book": "Bet365",
     "odd": 3.5,
-    "edge": -0.06478742838321461
+    "edge": -0.0011375755421259015
    },
    {
     "book": "Betano",
     "odd": 2.27,
-    "edge": 0.01161645455937066
+    "edge": -0.06165801635264845
    }
   ],
-  "nbooks": 5,
+  "nbooks": 8,
   "move": {
    "diff": [
-    0.0021092950909609165,
-    0.0006434866115043736,
-    -0.0027527817024652346
+    0.016203125455063527,
+    0.01882915885181541,
+    -0.03503228430687899
    ],
    "since": "05/12 13:01"
   }
@@ -2612,9 +2300,9 @@
   "source": "Pinnacle",
   "out": {
    "home": [
+    "D. Carvajal",
     "Juanmi",
-    "C. Uche",
-    "D. Carvajal"
+    "C. Uche"
    ],
    "away": [
     "S. Canos",
