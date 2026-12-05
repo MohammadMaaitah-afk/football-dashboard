@@ -193,13 +193,12 @@
    }
   ],
   "nbooks": 9,
-  "move": {
-   "diff": [
-    0.018408052306307154,
-    -0.01076998103650717,
-    -0.0076380712697999426
-   ],
-   "since": "02/12 00:01"
+  "live": {
+   "st": "1H",
+   "min": 1,
+   "gh": 0,
+   "ga": 0,
+   "at": "2026-12-05T19:45:52.181175+00:00"
   }
  },
  {
@@ -288,13 +287,12 @@
    }
   ],
   "nbooks": 10,
-  "move": {
-   "diff": [
-    0.0020217798576060986,
-    0.0030335234881868067,
-    -0.005055303345792753
-   ],
-   "since": "02/12 00:01"
+  "live": {
+   "st": "1H",
+   "min": 1,
+   "gh": 0,
+   "ga": 0,
+   "at": "2026-12-05T19:45:52.181175+00:00"
   }
  },
  {
@@ -384,13 +382,12 @@
    }
   ],
   "nbooks": 10,
-  "move": {
-   "diff": [
-    -1.6965483087383326e-05,
-    0.000522413535637839,
-    -0.0005054480525503446
-   ],
-   "since": "02/12 00:01"
+  "live": {
+   "st": "1H",
+   "min": 1,
+   "gh": 0,
+   "ga": 0,
+   "at": "2026-12-05T19:45:52.181175+00:00"
   }
  },
  {
@@ -516,7 +513,40 @@
    ],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "C. Kelleher",
+     "M. Kayode",
+     "K. Ajer",
+     "S. van den Berg",
+     "K. Lewis-Potter",
+     "M. Sangaré",
+     "V. Janelt",
+     "D. Ouattara",
+     "M. Damsgaard",
+     "J. Anthony",
+     "Thiago"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "G. Donnarumma",
+     "Matheus Nunes",
+     "Rúben Dias",
+     "M. Guéhi",
+     "N. O&apos;Reilly",
+     "E. Anderson",
+     "M. Kovačić",
+     "I. Ndiaye",
+     "E. Fernández",
+     "A. Semenyo",
+     "E. Haaland"
+    ]
+   }
+  },
   "ou": [
    0.6310679611650486,
    0.3689320388349514
@@ -580,7 +610,40 @@
     "M. Roman"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "Joan García",
+     "J. Koundé",
+     "Pau Cubarsí Paredes",
+     "Eric García",
+     "João Cancelo",
+     "Gavi",
+     "Rodri",
+     "Fermín",
+     "K. Adeyemi",
+     "Gabriel Jesus",
+     "A. Gordon"
+    ]
+   },
+   "away": {
+    "formation": "3-4-3",
+    "xi": [
+     "I. Radu",
+     "Javi Rodríguez",
+     "S. Cáceres",
+     "Marcos Alonso",
+     "Álvaro Núñez",
+     "Andrés Antañón",
+     "I. Moriba",
+     "Sergio Carreira",
+     "Javi Rueda",
+     "Pablo Durán",
+     "C. Driouech"
+    ]
+   }
+  },
   "ou": [
    0.7006651884700665,
    0.29933481152993346
@@ -1920,8 +1983,8 @@
    0.3851851851851852
   ],
   "btts": [
-   0.44577237825207006,
-   0.5542276217479299
+   0.44485484695681343,
+   0.5551451530431866
   ],
   "best": [
    {
@@ -1983,24 +2046,24 @@
    0.3719806763285024
   ],
   "btts": [
-   0.6390730143887383,
-   0.3609269856112616
+   0.6428888254872882,
+   0.35711117451271185
   ],
   "best": [
    {
-    "book": "Pinnacle",
-    "odd": 2.02,
-    "edge": -0.030693729172977968
+    "book": "Betano",
+    "odd": 2.05,
+    "edge": -0.016298091487428223
    },
    {
     "book": "1xBet",
-    "odd": 4.08,
-    "edge": -0.0013208118751893982
+    "odd": 4.04,
+    "edge": -0.011111784307785588
    },
    {
     "book": "1xBet",
-    "odd": 3.76,
-    "edge": 0.03539533474704637
+    "odd": 3.6,
+    "edge": -0.008664041199636485
    }
   ],
   "nbooks": 9,
