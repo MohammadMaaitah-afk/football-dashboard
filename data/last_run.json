@@ -1,8 +1,8 @@
 {
- "time": "2026-12-05 13:01",
+ "time": "2026-12-05 13:15",
  "ok": true,
  "error": "",
- "calls": 90,
+ "calls": 13,
  "api_status": {
   "http": 200,
   "errors": [],
@@ -12,7 +12,7 @@
    "active": true
   },
   "requests": {
-   "current": 1160,
+   "current": 1250,
    "limit_day": 7500
   }
  }
