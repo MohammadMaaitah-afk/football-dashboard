@@ -1,194 +1,5 @@
 [
  {
-  "league": "الدوري الإنجليزي",
-  "type": "top",
-  "en": "Premier League",
-  "id": 1557499,
-  "kickoff": "2026-12-05T23:00:00+03:00",
-  "home": "Brentford",
-  "away": "Manchester City",
-  "p": [
-   0.2882375179753168,
-   0.25437149105915685,
-   0.45739099096552627
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "N. Collins",
-    "K. Furo",
-    "R. Henry",
-    "A. Hickey",
-    "A. Milambo",
-    "C. Wilson"
-   ],
-   "away": []
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "C. Kelleher",
-     "M. Kayode",
-     "K. Ajer",
-     "S. van den Berg",
-     "K. Lewis-Potter",
-     "M. Sangaré",
-     "V. Janelt",
-     "D. Ouattara",
-     "M. Damsgaard",
-     "J. Anthony",
-     "Thiago"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "G. Donnarumma",
-     "Matheus Nunes",
-     "Rúben Dias",
-     "M. Guéhi",
-     "N. O&apos;Reilly",
-     "E. Anderson",
-     "M. Kovačić",
-     "I. Ndiaye",
-     "E. Fernández",
-     "A. Semenyo",
-     "E. Haaland"
-    ]
-   }
-  },
-  "ou": [
-   0.6176470588235294,
-   0.3823529411764706
-  ],
-  "btts": [
-   0.639607157244983,
-   0.36039284275501704
-  ],
-  "best": [
-   {
-    "book": "Betfair",
-    "odd": 3.4,
-    "edge": -0.01999243888392277
-   },
-   {
-    "book": "Betano",
-    "odd": 3.95,
-    "edge": 0.004767389683669521
-   },
-   {
-    "book": "1xBet",
-    "odd": 2.17,
-    "edge": -0.007461549604808049
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 1,
-   "ga": 1,
-   "at": "2026-12-05T21:51:15.309154+00:00"
-  }
- },
- {
-  "league": "الدوري الإسباني",
-  "type": "top",
-  "en": "La Liga",
-  "id": 1570476,
-  "kickoff": "2026-12-05T23:00:00+03:00",
-  "home": "Barcelona",
-  "away": "Celta Vigo",
-  "p": [
-   0.817244685951734,
-   0.11674924085024771,
-   0.06600607319801821
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "R. Bardghji",
-    "M. Bernal",
-    "A. Christensen",
-    "F. de Jong",
-    "X. Espart",
-    "Lamine Yamal"
-   ],
-   "away": [
-    "H. Gonzalez",
-    "M. Roman"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "Joan García",
-     "J. Koundé",
-     "Pau Cubarsí Paredes",
-     "Eric García",
-     "João Cancelo",
-     "Gavi",
-     "Rodri",
-     "Fermín",
-     "K. Adeyemi",
-     "Gabriel Jesus",
-     "A. Gordon"
-    ]
-   },
-   "away": {
-    "formation": "3-4-3",
-    "xi": [
-     "I. Radu",
-     "Javi Rodríguez",
-     "S. Cáceres",
-     "Marcos Alonso",
-     "Álvaro Núñez",
-     "Andrés Antañón",
-     "I. Moriba",
-     "Sergio Carreira",
-     "Javi Rueda",
-     "Pablo Durán",
-     "C. Driouech"
-    ]
-   }
-  },
-  "ou": [
-   0.7067833698030634,
-   0.29321663019693656
-  ],
-  "btts": [
-   0.5130220597631355,
-   0.48697794023686447
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 1.22,
-    "edge": -0.0029614831388844465
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 8.26,
-    "edge": -0.03565127057695394
-   },
-   {
-    "book": "Betano",
-    "odd": 19.5,
-    "edge": 0.2871184273613552
-   }
-  ],
-  "nbooks": 10,
-  "live": {
-   "st": "2H",
-   "min": 85,
-   "gh": 4,
-   "ga": 0,
-   "at": "2026-12-05T21:51:15.309154+00:00"
-  }
- },
- {
   "league": "الدوري الإيطالي",
   "type": "top",
   "en": "Serie A",
@@ -946,8 +757,8 @@
    0.6265664160401002
   ],
   "btts": [
-   0.4607676732029229,
-   0.5392323267970771
+   0.46101497085477966,
+   0.5389850291452204
   ],
   "best": [
    {
@@ -966,7 +777,7 @@
     "edge": -0.07859373252703195
    }
   ],
-  "nbooks": 7,
+  "nbooks": 8,
   "move": {
    "diff": [
     0.0,
@@ -1109,9 +920,9 @@
   "home": "SV Elversberg",
   "away": "VfB Stuttgart",
   "p": [
-   0.2709652265340624,
-   0.2144891039305106,
-   0.514545669535427
+   0.27144488479881773,
+   0.21582588835897087,
+   0.5127292268422113
   ],
   "source": "Pinnacle",
   "out": {
@@ -1138,25 +949,25 @@
    {
     "book": "1xBet",
     "odd": 3.8,
-    "edge": 0.029667860829437176
+    "edge": 0.03149056223550728
    },
    {
     "book": "Pinnacle",
-    "odd": 4.51,
-    "edge": -0.032654141273397275
+    "odd": 4.49,
+    "edge": -0.03094176126822068
    },
    {
     "book": "Betano",
-    "odd": 1.9,
-    "edge": -0.02236322788268874
+    "odd": 1.93,
+    "edge": -0.010432592194532186
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.0017987060411452926,
-    -0.003109089472183163,
-    0.004907795513328539
+    -0.00131904777638997,
+    -0.0017723050437228882,
+    0.003091352820112858
    ],
    "since": "03/12 00:01"
   }
