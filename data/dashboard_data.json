@@ -1,198 +1,5 @@
 [
  {
-  "league": "الدوري الإنجليزي",
-  "type": "top",
-  "en": "Premier League",
-  "id": 1557503,
-  "kickoff": "2026-12-05T18:00:00+03:00",
-  "home": "Manchester United",
-  "away": "Coventry",
-  "p": [
-   0.603042295263341,
-   0.21480046357831398,
-   0.18215724115834503
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "C. Baleba",
-    "M. Rashford",
-    "B. Sesko",
-    "M. Ugarte",
-    "N. Mazraoui"
-   ],
-   "away": [
-    "A. Amenda",
-    "T. Awoniyi",
-    "J. Eccles",
-    "L. Woolfenden",
-    "H. Wright",
-    "C. Yirenkyi"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "S. Lammens",
-     "Diogo Dalot",
-     "L. Yoro",
-     "H. Maguire",
-     "L. Shaw",
-     "Y. Tielemans",
-     "Andrey Santos",
-     "B. Mbeumo",
-     "Bruno Fernandes",
-     "M. Mount",
-     "Matheus Cunha"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "C. Rushworth",
-     "M. van Ewijk",
-     "B. Thomas",
-     "E. Pinnock",
-     "S. Mfuni",
-     "M. Grimes",
-     "V. Torp",
-     "T. Sakamoto",
-     "J. Rudoni",
-     "Y. Gboho",
-     "B. Thomas-Asante"
-    ]
-   }
-  },
-  "ou": [
-   0.6361445783132531,
-   0.363855421686747
-  ],
-  "btts": [
-   0.616194840672106,
-   0.38380515932789416
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 1.62,
-    "edge": -0.023071481673387573
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.72,
-    "edge": 0.01385818808964201
-   },
-   {
-    "book": "1xBet",
-    "odd": 5.43,
-    "edge": -0.010886180510186527
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "1H",
-   "min": 24,
-   "gh": 2,
-   "ga": 0,
-   "at": "2026-12-05T17:01:13.700733+00:00"
-  }
- },
- {
-  "league": "الدوري الإسباني",
-  "type": "top",
-  "en": "La Liga",
-  "id": 1570480,
-  "kickoff": "2026-12-05T18:15:00+03:00",
-  "home": "Rayo Vallecano",
-  "away": "Levante",
-  "p": [
-   0.5357969498565195,
-   0.2505923718967184,
-   0.21361067824676216
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "A. Batalla",
-    "S. Camello",
-    "Luiz Felipe"
-   ],
-   "away": [
-    "O. Rey",
-    "M. Sanchez",
-    "J. Toljan"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "E. Audero",
-     "A. Rațiu",
-     "F. Lejeune",
-     "P. Ciss",
-     "Adrià Pedrosa",
-     "Pedro Díaz",
-     "G. Bouare",
-     "Unai López",
-     "Isi Palazón",
-     "Jorge de Frutos",
-     "Álvaro García"
-    ]
-   },
-   "away": {
-    "formation": "4-4-2",
-    "xi": [
-     "M. Ryan",
-     "Nacho Pérez",
-     "A. Mandi",
-     "Dela",
-     "M. Santos",
-     "Víctor García",
-     "Reque",
-     "Jon Ander Olasagasti",
-     "T. Fernández",
-     "Iván Romero",
-     "Brugui"
-    ]
-   }
-  },
-  "ou": [
-   0.5558375634517766,
-   0.4441624365482234
-  ],
-  "btts": [
-   0.5734495025087065,
-   0.4265504974912936
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 1.86,
-    "edge": -0.0034176732668736998
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.04,
-    "edge": 0.012393182462742347
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 4.54,
-    "edge": -0.03020752075969979
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 88,
-   "gh": 2,
-   "ga": 1,
-   "at": "2026-12-05T17:01:13.700733+00:00"
-  }
- },
- {
   "league": "الدوري الإماراتي",
   "type": "arab",
   "en": "United-Arab-Emirates Pro League",
@@ -272,10 +79,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 78,
+   "min": 90,
    "gh": 0,
-   "ga": 0,
-   "at": "2026-12-05T17:01:13.700733+00:00"
+   "ga": 1,
+   "at": "2026-12-05T17:15:46.979524+00:00"
   }
  },
  {
@@ -358,10 +165,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 73,
+   "min": 88,
    "gh": 2,
-   "ga": 0,
-   "at": "2026-12-05T17:01:13.700733+00:00"
+   "ga": 1,
+   "at": "2026-12-05T17:15:46.979524+00:00"
   }
  },
  {
@@ -411,10 +218,10 @@
   "nbooks": 5,
   "live": {
    "st": "2H",
-   "min": 72,
+   "min": 87,
    "gh": 0,
    "ga": 1,
-   "at": "2026-12-05T17:01:13.700733+00:00"
+   "at": "2026-12-05T17:15:46.979524+00:00"
   }
  },
  {
@@ -497,10 +304,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 72,
+   "min": 87,
    "gh": 1,
    "ga": 2,
-   "at": "2026-12-05T17:01:13.700733+00:00"
+   "at": "2026-12-05T17:15:46.979524+00:00"
   }
  },
  {
@@ -549,11 +356,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "HT",
-   "min": 45,
+   "st": "2H",
+   "min": 54,
    "gh": 2,
-   "ga": 0,
-   "at": "2026-12-05T17:01:13.700733+00:00"
+   "ga": 1,
+   "at": "2026-12-05T17:15:46.979524+00:00"
   }
  },
  {
@@ -648,11 +455,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "1H",
+   "st": "HT",
    "min": 45,
    "gh": 0,
    "ga": 1,
-   "at": "2026-12-05T17:01:13.700733+00:00"
+   "at": "2026-12-05T17:15:46.979524+00:00"
   }
  },
  {
@@ -702,10 +509,109 @@
   "nbooks": 7,
   "live": {
    "st": "1H",
-   "min": 30,
+   "min": 45,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-05T17:01:13.700733+00:00"
+   "at": "2026-12-05T17:15:46.979524+00:00"
+  }
+ },
+ {
+  "league": "الدوري الإنجليزي",
+  "type": "top",
+  "en": "Premier League",
+  "id": 1557503,
+  "kickoff": "2026-12-05T19:35:00+03:00",
+  "home": "Manchester United",
+  "away": "Coventry",
+  "p": [
+   0.603042295263341,
+   0.21480046357831398,
+   0.18215724115834503
+  ],
+  "source": "Pinnacle",
+  "out": {
+   "home": [
+    "C. Baleba",
+    "M. Rashford",
+    "B. Sesko",
+    "M. Ugarte",
+    "N. Mazraoui"
+   ],
+   "away": [
+    "A. Amenda",
+    "T. Awoniyi",
+    "J. Eccles",
+    "L. Woolfenden",
+    "H. Wright",
+    "C. Yirenkyi"
+   ]
+  },
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "S. Lammens",
+     "Diogo Dalot",
+     "L. Yoro",
+     "H. Maguire",
+     "L. Shaw",
+     "Y. Tielemans",
+     "Andrey Santos",
+     "B. Mbeumo",
+     "Bruno Fernandes",
+     "M. Mount",
+     "Matheus Cunha"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "C. Rushworth",
+     "M. van Ewijk",
+     "B. Thomas",
+     "E. Pinnock",
+     "S. Mfuni",
+     "M. Grimes",
+     "V. Torp",
+     "T. Sakamoto",
+     "J. Rudoni",
+     "Y. Gboho",
+     "B. Thomas-Asante"
+    ]
+   }
+  },
+  "ou": [
+   0.6361445783132531,
+   0.363855421686747
+  ],
+  "btts": [
+   0.616194840672106,
+   0.38380515932789416
+  ],
+  "best": [
+   {
+    "book": "Betano",
+    "odd": 1.62,
+    "edge": -0.023071481673387573
+   },
+   {
+    "book": "1xBet",
+    "odd": 4.72,
+    "edge": 0.01385818808964201
+   },
+   {
+    "book": "1xBet",
+    "odd": 5.43,
+    "edge": -0.010886180510186527
+   }
+  ],
+  "nbooks": 9,
+  "live": {
+   "st": "1H",
+   "min": 39,
+   "gh": 3,
+   "ga": 0,
+   "at": "2026-12-05T17:15:46.979524+00:00"
   }
  },
  {
@@ -755,10 +661,10 @@
   "nbooks": 8,
   "live": {
    "st": "1H",
-   "min": 26,
+   "min": 41,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-05T17:01:13.700733+00:00"
+   "at": "2026-12-05T17:15:46.979524+00:00"
   }
  },
  {
@@ -841,10 +747,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 16,
+   "min": 30,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-05T17:01:13.700733+00:00"
+   "at": "2026-12-05T17:15:46.979524+00:00"
   }
  },
  {
@@ -933,13 +839,12 @@
    }
   ],
   "nbooks": 10,
-  "move": {
-   "diff": [
-    -0.014545495312220408,
-    0.012504430998775323,
-    0.0020410643134449735
-   ],
-   "since": "02/12 00:01"
+  "live": {
+   "st": "1H",
+   "min": 14,
+   "gh": 1,
+   "ga": 1,
+   "at": "2026-12-05T17:15:46.979524+00:00"
   }
  },
  {
