@@ -92,10 +92,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 74,
+   "min": 88,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-05T19:01:18.893615+00:00"
+   "at": "2026-12-05T19:15:41.608101+00:00"
   }
  },
  {
@@ -188,10 +188,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 75,
-   "gh": 2,
-   "ga": 0,
-   "at": "2026-12-05T19:01:18.893615+00:00"
+   "min": 89,
+   "gh": 3,
+   "ga": 1,
+   "at": "2026-12-05T19:15:41.608101+00:00"
   }
  },
  {
@@ -288,10 +288,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 70,
+   "min": 85,
    "gh": 2,
    "ga": 1,
-   "at": "2026-12-05T19:01:18.893615+00:00"
+   "at": "2026-12-05T19:15:41.608101+00:00"
   }
  },
  {
@@ -326,7 +326,40 @@
     "D. Veiga"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "V. Milinković-Savić",
+     "G. Di Lorenzo",
+     "S. Beukema",
+     "Amir Rrahmani",
+     "M. Olivera",
+     "A. Zambo Anguissa",
+     "B. Gilmour",
+     "S. McTominay",
+     "C. Favasuli",
+     "R. Højlund",
+     "N. Lang"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "W. Falcone",
+     "A. Dembélé",
+     "Kialonda Gaspar",
+     "J. Siebert",
+     "A. Gallo",
+     "L. Coulibaly",
+     "O. Ngom",
+     "Y. Maleh",
+     "K. N’Dri",
+     "W. Geubbels",
+     "M. Berisha"
+    ]
+   }
+  },
   "ou": [
    0.661214953271028,
    0.3387850467289719
@@ -395,7 +428,40 @@
     "D. Mosengo"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "R. Risser",
+     "J. Chávez",
+     "I. Ganiou",
+     "J. Todibo",
+     "Saud Abdulhamid",
+     "Y. Titraoui",
+     "A. Haidara",
+     "M. Udol",
+     "F. Thauvin",
+     "M. Soares",
+     "A. Sima"
+    ]
+   },
+   "away": {
+    "formation": "3-5-2",
+    "xi": [
+     "A. Bodart",
+     "A. Touba",
+     "A. Seko",
+     "V. Sasso",
+     "E. Jelert",
+     "H. Dongopandji",
+     "S. Nakamura",
+     "R. Ndiaye",
+     "D. Ouziad",
+     "J. Maja",
+     "K. Mizuta"
+    ]
+   }
+  },
   "ou": [
    0.6363636363636364,
    0.3636363636363636
@@ -457,7 +523,40 @@
     "J. Lefort"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "L. Hrádecký",
+     "J. Teze",
+     "Sadibou Sané",
+     "E. Dier",
+     "Vanderson",
+     "L. Camara",
+     "D. Zakaria",
+     "C. Mawissa Elebi",
+     "T. Minamino",
+     "M. Abline",
+     "F. Balogun"
+    ]
+   },
+   "away": {
+    "formation": "5-3-2",
+    "xi": [
+     "Anthony Lopes",
+     "L. Rao-Lisoa",
+     "E. Biumla",
+     "O. Camara",
+     "M. Gernigon",
+     "J. Kalulu",
+     "B. van den Boomen",
+     "H. Belkebla",
+     "Y. Belkhdim",
+     "A. Sbaï",
+     "A. El Ouazzani"
+    ]
+   }
+  },
   "ou": [
    0.6142506142506142,
    0.3857493857493858
@@ -520,7 +619,40 @@
     "D. Sidibe"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "K. Trapp",
+     "A. Camara",
+     "S. Chergui",
+     "D. Coppola",
+     "H. Traoré",
+     "M. Lopez",
+     "P. Lees-Melou",
+     "I. Kebbal",
+     "P. Pagis",
+     "L. Koleosho",
+     "L. Sinayoko"
+    ]
+   },
+   "away": {
+    "formation": "3-1-4-2",
+    "xi": [
+     "N. Kocik",
+     "R. Bamba",
+     "S. Yohou",
+     "Raúl Torrente",
+     "L. Bretelle",
+     "L. Buadés",
+     "D. Traoré",
+     "J. Vercruysse",
+     "L. Calodat",
+     "L. Mafouta",
+     "D. Guèye"
+    ]
+   }
+  },
   "ou": [
    0.5804020100502513,
    0.41959798994974873
@@ -585,7 +717,40 @@
     "P. Katseris"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "F. Jörgensen",
+     "Tyrese Noubissie",
+     "L. Høgsberg",
+     "Abdoul Karim Coulibaly",
+     "M. Del Blanco",
+     "S. El Mourabet",
+     "P. Diop",
+     "Gessime Yassine",
+     "S. Nanasi",
+     "M. Godo",
+     "C. Harder"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Y. Mvogo",
+     "S. Kuzmić",
+     "M. Talbi",
+     "S. Touré",
+     "T. Le Bris",
+     "N. Cadiou",
+     "A. Avom",
+     "D. Sylla",
+     "J. Makengo",
+     "S. Faye",
+     "M. Kone"
+    ]
+   }
+  },
   "ou": [
    0.4668367346938776,
    0.5331632653061223
@@ -1425,9 +1590,9 @@
   "home": "Athletic Club",
   "away": "Real Madrid",
   "p": [
-   0.17743345252284462,
-   0.1957886372665872,
-   0.6267779102105681
+   0.17261698440207973,
+   0.1944540727902946,
+   0.6329289428076257
   ],
   "source": "Pinnacle",
   "out": {
@@ -1455,27 +1620,27 @@
   ],
   "best": [
    {
-    "book": "Betfair",
-    "odd": 5.5,
-    "edge": -0.024116011124354575
+    "book": "Pinnacle",
+    "odd": 5.61,
+    "edge": -0.03161871750433265
    },
    {
     "book": "Pinnacle",
-    "odd": 4.93,
-    "edge": -0.034762018275725115
+    "odd": 4.98,
+    "edge": -0.03161871750433276
    },
    {
     "book": "1xBet",
     "odd": 1.6,
-    "edge": 0.0028446563369088906
+    "edge": 0.012686308492201093
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.03036527588602919,
-    -0.016567080800375944,
-    0.04693235668640516
+    -0.03518174400679408,
+    -0.017901645276668543,
+    0.05308338928346279
    ],
    "since": "03/12 00:01"
   }
