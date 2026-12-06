@@ -1,58 +1,5 @@
 [
  {
-  "league": "الدوري الكويتي",
-  "type": "arab",
-  "en": "Kuwait Premier League",
-  "id": 1622672,
-  "kickoff": "2026-12-06T17:20:00+03:00",
-  "home": "Al Jahra",
-  "away": "Al Tadhamon",
-  "p": [
-   0.30242585579843284,
-   0.2820791621361529,
-   0.4154949820654144
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": [
-   0.5294117647058824,
-   0.47058823529411764
-  ],
-  "btts": [
-   0.5682106125617532,
-   0.43178938743824674
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 3.08,
-    "edge": -0.06852836414082686
-   },
-   {
-    "book": "Bet365",
-    "odd": 3.4,
-    "edge": -0.04093084873708008
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 2.22,
-    "edge": -0.0776011398147799
-   }
-  ],
-  "nbooks": 8,
-  "live": {
-   "st": "2H",
-   "min": 80,
-   "gh": 1,
-   "ga": 1,
-   "at": "2026-12-06T16:01:05.438521+00:00"
-  }
- },
- {
   "league": "الدوري الألماني",
   "type": "top",
   "en": "Bundesliga",
@@ -145,10 +92,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 72,
+   "min": 87,
    "gh": 0,
    "ga": 1,
-   "at": "2026-12-06T16:01:05.438521+00:00"
+   "at": "2026-12-06T16:15:42.594294+00:00"
   }
  },
  {
@@ -240,11 +187,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "1H",
+   "st": "HT",
    "min": 45,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-06T16:01:05.438521+00:00"
+   "at": "2026-12-06T16:15:42.594294+00:00"
   }
  },
  {
@@ -292,13 +239,12 @@
    }
   ],
   "nbooks": 9,
-  "move": {
-   "diff": [
-    -0.0036228678382417834,
-    0.0047812537414810286,
-    -0.0011583859032391897
-   ],
-   "since": "05/12 13:01"
+  "live": {
+   "st": "1H",
+   "min": 14,
+   "gh": 0,
+   "ga": 1,
+   "at": "2026-12-06T16:15:42.594294+00:00"
   }
  },
  {
@@ -386,13 +332,12 @@
    }
   ],
   "nbooks": 9,
-  "move": {
-   "diff": [
-    -0.0016046310833952582,
-    -0.0047889206821528085,
-    0.006393551765547956
-   ],
-   "since": "03/12 00:01"
+  "live": {
+   "st": "1H",
+   "min": 1,
+   "gh": 0,
+   "ga": 0,
+   "at": "2026-12-06T16:15:42.594294+00:00"
   }
  },
  {
@@ -422,7 +367,40 @@
     "M. Zubimendi"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "A. Kinský",
+     "Pedro Porro",
+     "J. van Hecke",
+     "M. van de Ven",
+     "A. Robertson",
+     "S. Tonali",
+     "R. Bentancur",
+     "M. Kudus",
+     "J. Maddison",
+     "L. Williams-Barnett",
+     "D. Solanke"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "David Raya",
+     "J. Timber",
+     "E. Konsa",
+     "Gabriel Magalhães",
+     "R. Calafiori",
+     "D. Rice",
+     "Bruno Guimarães",
+     "N. Madueke",
+     "M. Ødegaard",
+     "E. Eze",
+     "K. Havertz"
+    ]
+   }
+  },
   "ou": [
    0.5115089514066496,
    0.48849104859335046
@@ -483,7 +461,40 @@
     "F. Jeltsch"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "N. Kristof",
+     "L. Sirch",
+     "L. Pinckert",
+     "M. Rohr",
+     "L. Günther",
+     "F. Keidel",
+     "Ł. Poręba",
+     "L. Petkov",
+     "Francis-Ikechukwu Onyeka",
+     "T. Zimmerschied",
+     "N. Futkeu"
+    ]
+   },
+   "away": {
+    "formation": "3-5-2",
+    "xi": [
+     "D. Seimen",
+     "L. Jaquez",
+     "A. Al Dakhil",
+     "R. Hendriks",
+     "J. Leweling",
+     "G. Prömel",
+     "A. Karazor",
+     "A. Stiller",
+     "C. Führich",
+     "E. Demirović",
+     "B. El Khannouss"
+    ]
+   }
+  },
   "ou": [
    0.6853932584269663,
    0.3146067415730337
