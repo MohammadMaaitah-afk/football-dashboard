@@ -88,10 +88,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 29,
+   "min": 45,
    "gh": 1,
    "ga": 0,
-   "at": "2026-12-06T13:30:55.747347+00:00"
+   "at": "2026-12-06T13:45:40.537206+00:00"
   }
  },
  {
@@ -141,10 +141,10 @@
   "nbooks": 6,
   "live": {
    "st": "1H",
-   "min": 31,
+   "min": 45,
    "gh": 0,
-   "ga": 0,
-   "at": "2026-12-06T13:30:55.747347+00:00"
+   "ga": 1,
+   "at": "2026-12-06T13:45:40.537206+00:00"
   }
  },
  {
@@ -194,10 +194,10 @@
   "nbooks": 6,
   "live": {
    "st": "1H",
-   "min": 22,
+   "min": 38,
    "gh": 0,
-   "ga": 0,
-   "at": "2026-12-06T13:30:55.747347+00:00"
+   "ga": 1,
+   "at": "2026-12-06T13:45:40.537206+00:00"
   }
  },
  {
@@ -247,10 +247,10 @@
   "nbooks": 6,
   "live": {
    "st": "1H",
-   "min": 30,
+   "min": 45,
    "gh": 1,
    "ga": 0,
-   "at": "2026-12-06T13:30:55.747347+00:00"
+   "at": "2026-12-06T13:45:40.537206+00:00"
   }
  },
  {
@@ -281,7 +281,40 @@
     "G. Raspadori"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "C. Mandas",
+     "R. Floriani Mussolini",
+     "D. Doekhi",
+     "O. Provstgaard",
+     "Pedraza",
+     "D. Frattesi",
+     "R. Belahyane",
+     "F. Dele-Bashiru",
+     "G. Isaksen",
+     "T. Noslin",
+     "M. Zaccagni"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "M. Sportiello",
+     "R. Bellanova",
+     "T. Kristensen",
+     "G. Scalvini",
+     "D. Zappacosta",
+     "F. Kessié",
+     "Mario Pasalic",
+     "C. De Ketelaere",
+     "E. Elmas",
+     "N. Zalewski",
+     "N. Krstović"
+    ]
+   }
+  },
   "ou": [
    0.65,
    0.35000000000000003
@@ -350,7 +383,40 @@
     "P. Sulc"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "H. Konaté",
+     "L. Maronnier",
+     "A. Monfray",
+     "M. Diaz",
+     "I. Boura",
+     "A. Mille",
+     "D. Karim",
+     "M. Diop",
+     "M. Ifnaoui",
+     "T. Nkada",
+     "K. Diawara"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "D. Greif",
+     "Z. Athekame",
+     "F. Bacher",
+     "M. Niakhaté",
+     "Abner",
+     "C. Tolisso",
+     "T. Tessmann",
+     "E. Nuamah",
+     "K. Merah",
+     "Keito Nakamura",
+     "Alejandro Gomes Rodriguez"
+    ]
+   }
+  },
   "ou": [
    0.4961439588688946,
    0.5038560411311055
@@ -411,7 +477,40 @@
     "J. Andersen"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "J. Pickford",
+     "M. Röhl",
+     "M. Keane",
+     "J. Branthwaite",
+     "V. Mykolenko",
+     "H. Hackney",
+     "J. Garner",
+     "T. Dibling",
+     "K. Dewsbury-Hall",
+     "J. Grealish",
+     "T. Barry"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "B. Leno",
+     "T. Castagne",
+     "D. Affengruber",
+     "C. Bassey",
+     "A. Robinson",
+     "S. Berge",
+     "S. Charles",
+     "R. Sessegnon",
+     "H. Larsson",
+     "César Palacios",
+     "Rodrigo Muniz"
+    ]
+   }
+  },
   "ou": [
    0.4656488549618321,
    0.5343511450381679
@@ -478,7 +577,40 @@
     "N. Mukiele"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "L. Horníček",
+     "T. Livramento",
+     "M. Thiaw",
+     "D. Burn",
+     "L. Hall",
+     "L. Miley",
+     "J. Ramsey",
+     "A. Elanga",
+     "J. Willock",
+     "H. Barnes",
+     "W. Osula"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "R. Roefs",
+     "N. Mukiele",
+     "K. Danso",
+     "L. O&apos;Nien",
+     "Reinildo",
+     "Jules Ahoka",
+     "N. Sadiki",
+     "T. Hume",
+     "C. Rigg",
+     "C. Talbi",
+     "W. Isidor"
+    ]
+   }
+  },
   "ou": [
    0.47959183673469385,
    0.5204081632653061
@@ -1307,9 +1439,9 @@
   "home": "Marseille",
   "away": "Nice",
   "p": [
-   0.4733457195941118,
-   0.26368443618693727,
-   0.26296984421895103
+   0.46043843244231336,
+   0.26381877750748767,
+   0.275742790050199
   ],
   "source": "Pinnacle",
   "out": {
@@ -1327,36 +1459,36 @@
   },
   "lineups": null,
   "ou": [
-   0.5685279187817259,
-   0.43147208121827413
+   0.5825,
+   0.4175
   ],
   "btts": [
-   0.6075641643276126,
-   0.3924358356723875
+   0.6103987173956803,
+   0.38960128260431975
   ],
   "best": [
    {
-    "book": "1xBet",
-    "odd": 2.08,
-    "edge": -0.015440903244247406
+    "book": "Pinnacle",
+    "odd": 2.12,
+    "edge": -0.02387052322229566
    },
    {
     "book": "1xBet",
     "odd": 3.8,
-    "edge": 0.002000857510361609
+    "edge": 0.0025113545284531913
    },
    {
-    "book": "Betano",
-    "odd": 3.8,
-    "edge": -0.0007145919679861779
+    "book": "1xBet",
+    "odd": 3.68,
+    "edge": 0.014733467384732357
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.01432192155643408,
-    0.021674808783050392,
-    -0.0073528872266162
+    -0.027229208708232533,
+    0.021809150103600794,
+    0.0054200586046317945
    ],
    "since": "03/12 00:01"
   }
