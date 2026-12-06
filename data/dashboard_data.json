@@ -87,11 +87,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "HT",
-   "min": 45,
+   "st": "2H",
+   "min": 56,
    "gh": 1,
    "ga": 1,
-   "at": "2026-12-06T12:30:58.349576+00:00"
+   "at": "2026-12-06T12:45:40.424039+00:00"
   }
  },
  {
@@ -121,7 +121,40 @@
     "T. Lemar"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Sergio Herrera",
+     "V. Rosier",
+     "Catena",
+     "F. Boyomo",
+     "Diego Rico",
+     "Moncayola",
+     "Lucas Torró",
+     "Rubén García",
+     "Aimar Oroz",
+     "Raul Moro",
+     "A. Budimir"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "M. Dituro",
+     "Buba Sangaré",
+     "F. Redondo",
+     "Víctor Chust",
+     "R. Revivo",
+     "Gonzalo Villar",
+     "J. Morcillo",
+     "Martim Neto",
+     "L. Cepeda",
+     "Fer Niño",
+     "Germán Valera"
+    ]
+   }
+  },
   "ou": [
    0.4441624365482234,
    0.5558375634517766
