@@ -1,106 +1,5 @@
 [
  {
-  "league": "الدوري الإيطالي",
-  "type": "top",
-  "en": "Serie A",
-  "id": 1550222,
-  "kickoff": "2026-12-06T20:00:00+03:00",
-  "home": "Juventus",
-  "away": "Udinese",
-  "p": [
-   0.6338481217433833,
-   0.23312202554504238,
-   0.13302985271157428
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "J. Cabal",
-    "K. Grabara",
-    "R. Kolo Muani",
-    "M. Locatelli",
-    "A. Milik",
-    "K. Thuram",
-    "K. Yildiz"
-   ],
-   "away": [
-    "N. Bertola",
-    "K. Davis",
-    "I. Gueye",
-    "J. Piotrowski",
-    "A. Zanoli",
-    "E. Ebosse"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "G. Vicario",
-     "Z. Çelik",
-     "Bremer",
-     "L. Kelly",
-     "P. Kalulu",
-     "A. Cambiaso",
-     "T. Koopmeiners",
-     "Francisco Conceição",
-     "W. McKennie",
-     "Kerim-Sam Alajbegović",
-     "N. Woltemade"
-    ]
-   },
-   "away": {
-    "formation": "3-5-2",
-    "xi": [
-     "M. Okoye",
-     "J. Abankwah",
-     "C. Kabasele",
-     "O. Solet",
-     "M. Vojvoda",
-     "S. Lovrić",
-     "J. Karlström",
-     "Oier Zarraga",
-     "H. Kamara",
-     "N. Zaniolo",
-     "J. Ekkelenkamp"
-    ]
-   }
-  },
-  "ou": [
-   0.455470737913486,
-   0.544529262086514
-  ],
-  "btts": [
-   0.437349951311213,
-   0.562650048688787
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 1.57,
-    "edge": -0.0048584488628881095
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.38,
-    "edge": 0.021074471887285506
-   },
-   {
-    "book": "Betfair",
-    "odd": 7.5,
-    "edge": -0.002276104663192946
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 89,
-   "gh": 4,
-   "ga": 0,
-   "at": "2026-12-06T18:45:40.270369+00:00"
-  }
- },
- {
   "league": "الدوري الإسباني",
   "type": "top",
   "en": "La Liga",
@@ -191,10 +90,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 57,
+   "min": 72,
    "gh": 0,
-   "ga": 0,
-   "at": "2026-12-06T18:45:40.270369+00:00"
+   "ga": 2,
+   "at": "2026-12-06T19:01:09.620445+00:00"
   }
  },
  {
@@ -276,11 +175,11 @@
   ],
   "nbooks": 8,
   "live": {
-   "st": "1H",
+   "st": "HT",
    "min": 45,
    "gh": 1,
    "ga": 0,
-   "at": "2026-12-06T18:45:40.270369+00:00"
+   "at": "2026-12-06T19:01:09.620445+00:00"
   }
  },
  {
@@ -362,11 +261,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "1H",
-   "min": 44,
+   "st": "HT",
+   "min": 45,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-06T18:45:40.270369+00:00"
+   "at": "2026-12-06T19:01:09.620445+00:00"
   }
  },
  {
