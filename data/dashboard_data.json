@@ -1,102 +1,5 @@
 [
  {
-  "league": "الدوري الإسباني",
-  "type": "top",
-  "en": "La Liga",
-  "id": 1570477,
-  "kickoff": "2026-12-06T20:30:00+03:00",
-  "home": "Getafe",
-  "away": "Valencia",
-  "p": [
-   0.3469636791829565,
-   0.3385305342028152,
-   0.3145057866142283
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "D. Carvajal",
-    "Juanmi",
-    "C. Uche",
-    "Djene"
-   ],
-   "away": [
-    "S. Canos",
-    "A. Dieng",
-    "D. Lopez",
-    "G. Rodriguez",
-    "J. Vazquez"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-5-2",
-    "xi": [
-     "David Soria",
-     "S. Boselli",
-     "N. Gudelj",
-     "Z. Romero",
-     "Andrés García",
-     "Ramón Terrats",
-     "O. Mangala",
-     "Mario Martín",
-     "J. Mojica",
-     "E. Ünal",
-     "M. Satriano"
-    ]
-   },
-   "away": {
-    "formation": "4-4-2",
-    "xi": [
-     "S. Dimitrievski",
-     "Arnau Martínez",
-     "César Tárrega",
-     "Copete",
-     "José Gayà",
-     "Pablo Maffeo",
-     "F. Ugrinic",
-     "Pepelu",
-     "A. Danjuma",
-     "Javi Guerra",
-     "U. Sadiq"
-    ]
-   }
-  },
-  "ou": [
-   0.32568807339449535,
-   0.6743119266055045
-  ],
-  "btts": [
-   0.42744833287407,
-   0.5725516671259301
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 2.85,
-    "edge": -0.011153514328573921
-   },
-   {
-    "book": "1xBet",
-    "odd": 2.95,
-    "edge": -0.0013349241016951119
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.1,
-    "edge": -0.02503206149589232
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 87,
-   "gh": 0,
-   "ga": 3,
-   "at": "2026-12-06T19:15:41.333410+00:00"
-  }
- },
- {
   "league": "الدوري الجزائري",
   "type": "arab",
   "en": "Algeria Ligue 1",
@@ -176,10 +79,10 @@
   "nbooks": 8,
   "live": {
    "st": "2H",
-   "min": 52,
-   "gh": 1,
+   "min": 67,
+   "gh": 2,
    "ga": 0,
-   "at": "2026-12-06T19:15:41.333410+00:00"
+   "at": "2026-12-06T19:30:57.193099+00:00"
   }
  },
  {
@@ -262,10 +165,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 52,
+   "min": 67,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-06T19:15:41.333410+00:00"
+   "at": "2026-12-06T19:30:57.193099+00:00"
   }
  },
  {
