@@ -79,10 +79,10 @@
   "nbooks": 8,
   "live": {
    "st": "2H",
-   "min": 68,
-   "gh": 2,
+   "min": 82,
+   "gh": 3,
    "ga": 0,
-   "at": "2026-12-06T19:31:23.349248+00:00"
+   "at": "2026-12-06T19:45:42.160504+00:00"
   }
  },
  {
@@ -165,10 +165,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 67,
-   "gh": 0,
+   "min": 82,
+   "gh": 1,
    "ga": 0,
-   "at": "2026-12-06T19:31:23.349248+00:00"
+   "at": "2026-12-06T19:45:42.160504+00:00"
   }
  },
  {
@@ -355,13 +355,12 @@
    }
   ],
   "nbooks": 9,
-  "move": {
-   "diff": [
-    -0.027229208708232533,
-    0.021809150103600794,
-    0.0054200586046317945
-   ],
-   "since": "03/12 00:01"
+  "live": {
+   "st": "1H",
+   "min": 1,
+   "gh": 0,
+   "ga": 0,
+   "at": "2026-12-06T19:45:42.160504+00:00"
   }
  },
  {
@@ -389,7 +388,40 @@
     "J. Morante"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "J. Oblak",
+     "M. Llorente",
+     "Marc Pubill",
+     "D. Hancko",
+     "Dani MartÃ­nez",
+     "G. Simeone",
+     "J. Cardoso",
+     "Pablo Barrios",
+     "Álex Baena",
+     "J. David",
+     "Lee Kang-In"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Álvaro Vallés",
+     "Héctor Bellerín",
+     "Marc Bartra",
+     "Natan",
+     "Fran García",
+     "Pablo Fornals",
+     "Marc Roca",
+     "N. Deossa",
+     "Isco",
+     "A. Ezzalzouli",
+     "C. Hernández"
+    ]
+   }
+  },
   "ou": [
    0.5945273631840796,
    0.4054726368159204
@@ -443,7 +475,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "Ayoub Lakred",
+     "Anderson Cruz",
+     "Yassine Amhih",
+     "Anas Serrhat",
+     "Faraji Karmoune",
+     "Ismail Moutaraji",
+     "Abdessamad Mahir",
+     "Issam Naji",
+     "Amine Souane",
+     "Mountassir Lahtimi",
+     "Chouaib Faidi"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Badreddine Abyir",
+     "Bilal El Ouadghiri",
+     "Mohamed Saoud",
+     "Anas Lamrabat",
+     "Reda El Meliani",
+     "Babacar Sarr",
+     "Hamza El Moudene",
+     "Soufyan Ahannach",
+     "Abdel Hamid Maali",
+     "Mohamed El Arouch",
+     "Ibrahima Dieng"
+    ]
+   }
+  },
   "ou": [
    0.3571428571428571,
    0.6428571428571428
@@ -608,9 +673,9 @@
   "home": "Fiorentina",
   "away": "Cagliari",
   "p": [
-   0.562365934918534,
-   0.23942312080690065,
-   0.1982109442745653
+   0.5622598012502461,
+   0.23997192509936058,
+   0.1977682736503933
   ],
   "source": "Pinnacle",
   "out": {
@@ -641,25 +706,25 @@
    {
     "book": "1xBet",
     "odd": 1.74,
-    "edge": -0.02148327324175081
+    "edge": -0.021667945824571766
    },
    {
     "book": "1xBet",
     "odd": 4.12,
-    "edge": -0.013576742275569265
+    "edge": -0.011315668590634376
    },
    {
     "book": "1xBet",
     "odd": 5.08,
-    "edge": 0.006911596914791707
+    "edge": 0.004662830143997931
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.014786221306038794,
-    0.00521644871576965,
-    0.009569772590269116
+    -0.014892354974326727,
+    0.005765253008229582,
+    0.009127101966097118
    ],
    "since": "04/12 00:01"
   }
