@@ -86,96 +86,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 83,
+   "min": 90,
    "gh": 5,
-   "ga": 4,
-   "at": "2026-12-06T21:45:48.282793+00:00"
-  }
- },
- {
-  "league": "الدوري المغربي",
-  "type": "arab",
-  "en": "Morocco Botola Pro",
-  "id": 1651752,
-  "kickoff": "2026-12-06T23:00:00+03:00",
-  "home": "FUS Rabat",
-  "away": "Ittihad Tanger",
-  "p": [
-   0.4495949332659841,
-   0.3233928467351815,
-   0.22701221999883434
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "Ayoub Lakred",
-     "Anderson Cruz",
-     "Yassine Amhih",
-     "Anas Serrhat",
-     "Faraji Karmoune",
-     "Ismail Moutaraji",
-     "Abdessamad Mahir",
-     "Issam Naji",
-     "Amine Souane",
-     "Mountassir Lahtimi",
-     "Chouaib Faidi"
-    ]
-   },
-   "away": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "Badreddine Abyir",
-     "Bilal El Ouadghiri",
-     "Mohamed Saoud",
-     "Anas Lamrabat",
-     "Reda El Meliani",
-     "Babacar Sarr",
-     "Hamza El Moudene",
-     "Soufyan Ahannach",
-     "Abdel Hamid Maali",
-     "Mohamed El Arouch",
-     "Ibrahima Dieng"
-    ]
-   }
-  },
-  "ou": [
-   0.3571428571428571,
-   0.6428571428571428
-  ],
-  "btts": [
-   0.42992018621639366,
-   0.5700798137836063
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 2.1,
-    "edge": -0.05585064014143337
-   },
-   {
-    "book": "BetVictor",
-    "odd": 3.0,
-    "edge": -0.029821459794455496
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 4.06,
-    "edge": -0.0783303868047327
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 86,
-   "gh": 0,
-   "ga": 0,
-   "at": "2026-12-06T21:45:48.282793+00:00"
+   "ga": 5,
+   "at": "2026-12-06T22:01:07.536955+00:00"
   }
  },
  {
