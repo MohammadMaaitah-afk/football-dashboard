@@ -1,394 +1,5 @@
 [
  {
-  "league": "الدوري الإيطالي",
-  "type": "top",
-  "en": "Serie A",
-  "id": 1550223,
-  "kickoff": "2026-12-06T17:00:00+03:00",
-  "home": "Lazio",
-  "away": "Atalanta",
-  "p": [
-   0.5057618437900128,
-   0.24711907810499353,
-   0.24711907810499353
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "A. Furlanetto",
-    "A. Marusic",
-    "J. Sutalo",
-    "N. Tavares",
-    "K. Taylor"
-   ],
-   "away": [
-    "M. Carnesecchi",
-    "I. Hien",
-    "G. Raspadori"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "C. Mandas",
-     "R. Floriani Mussolini",
-     "D. Doekhi",
-     "O. Provstgaard",
-     "Pedraza",
-     "D. Frattesi",
-     "R. Belahyane",
-     "F. Dele-Bashiru",
-     "G. Isaksen",
-     "T. Noslin",
-     "M. Zaccagni"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "M. Sportiello",
-     "R. Bellanova",
-     "T. Kristensen",
-     "G. Scalvini",
-     "D. Zappacosta",
-     "F. Kessié",
-     "Mario Pasalic",
-     "C. De Ketelaere",
-     "E. Elmas",
-     "N. Zalewski",
-     "N. Krstović"
-    ]
-   }
-  },
-  "ou": [
-   0.6720183486238532,
-   0.32798165137614677
-  ],
-  "btts": [
-   0.674447203008579,
-   0.325552796991421
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 1.94,
-    "edge": -0.018822023047375236
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.11,
-    "edge": 0.015659411011523572
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.95,
-    "edge": -0.02387964148527555
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 88,
-   "gh": 2,
-   "ga": 2,
-   "at": "2026-12-06T15:45:41.561758+00:00"
-  }
- },
- {
-  "league": "الدوري الفرنسي",
-  "type": "top",
-  "en": "Ligue 1",
-  "id": 1552845,
-  "kickoff": "2026-12-06T17:00:00+03:00",
-  "home": "Estac Troyes",
-  "away": "Lyon",
-  "p": [
-   0.24351520572450802,
-   0.26699463327370304,
-   0.48949016100178894
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "N. Donkor",
-    "P. Gozzi",
-    "Y. Kone",
-    "J. Le Douaron",
-    "Y. Titi"
-   ],
-   "away": [
-    "M. Bidstrup",
-    "L. Diarra",
-    "J. Duranville",
-    "C. Mata",
-    "T. Morton",
-    "L. Openda",
-    "M. Ouedraogo",
-    "P. Sulc"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "H. Konaté",
-     "L. Maronnier",
-     "A. Monfray",
-     "M. Diaz",
-     "I. Boura",
-     "A. Mille",
-     "D. Karim",
-     "M. Diop",
-     "M. Ifnaoui",
-     "T. Nkada",
-     "K. Diawara"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "D. Greif",
-     "Z. Athekame",
-     "F. Bacher",
-     "M. Niakhaté",
-     "Abner",
-     "C. Tolisso",
-     "T. Tessmann",
-     "E. Nuamah",
-     "K. Merah",
-     "Keito Nakamura",
-     "Alejandro Gomes Rodriguez"
-    ]
-   }
-  },
-  "ou": [
-   0.4961439588688946,
-   0.5038560411311055
-  ],
-  "btts": [
-   0.5423868256668478,
-   0.45761317433315213
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 4.0,
-    "edge": -0.025939177101967914
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.8,
-    "edge": 0.014579606440071613
-   },
-   {
-    "book": "Betfair",
-    "odd": 2.0,
-    "edge": -0.021019677996422126
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 86,
-   "gh": 1,
-   "ga": 2,
-   "at": "2026-12-06T15:45:41.561758+00:00"
-  }
- },
- {
-  "league": "الدوري الإنجليزي",
-  "type": "top",
-  "en": "Premier League",
-  "id": 1557501,
-  "kickoff": "2026-12-06T17:00:00+03:00",
-  "home": "Everton",
-  "away": "Fulham",
-  "p": [
-   0.4018455901478055,
-   0.298619200018094,
-   0.2995352098341004
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "C. Norgaard"
-   ],
-   "away": [
-    "O. Bobb",
-    "B. Lecomte",
-    "E. Smith Rowe",
-    "J. Andersen"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "J. Pickford",
-     "M. Röhl",
-     "M. Keane",
-     "J. Branthwaite",
-     "V. Mykolenko",
-     "H. Hackney",
-     "J. Garner",
-     "T. Dibling",
-     "K. Dewsbury-Hall",
-     "J. Grealish",
-     "T. Barry"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "B. Leno",
-     "T. Castagne",
-     "D. Affengruber",
-     "C. Bassey",
-     "A. Robinson",
-     "S. Berge",
-     "S. Charles",
-     "R. Sessegnon",
-     "H. Larsson",
-     "César Palacios",
-     "Rodrigo Muniz"
-    ]
-   }
-  },
-  "ou": [
-   0.4656488549618321,
-   0.5343511450381679
-  ],
-  "btts": [
-   0.5351563536724827,
-   0.46484364632751735
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 2.44,
-    "edge": -0.01949676003935452
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.38,
-    "edge": 0.009332896061157614
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.26,
-    "edge": -0.023515215940832723
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 87,
-   "gh": 2,
-   "ga": 2,
-   "at": "2026-12-06T15:45:41.561758+00:00"
-  }
- },
- {
-  "league": "الدوري الإنجليزي",
-  "type": "top",
-  "en": "Premier League",
-  "id": 1557504,
-  "kickoff": "2026-12-06T17:00:00+03:00",
-  "home": "Newcastle",
-  "away": "Sunderland",
-  "p": [
-   0.5366577372369113,
-   0.2690721618833267,
-   0.1942701008797619
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "E. Jaouen",
-    "Joelinton",
-    "S. Steur"
-   ],
-   "away": [
-    "D. Ballard",
-    "B. Brobbey",
-    "H. Diarra",
-    "E. Le Fee",
-    "R. Mundle",
-    "G. Xhaka",
-    "O. Alderete",
-    "N. Mukiele"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "L. Horníček",
-     "T. Livramento",
-     "M. Thiaw",
-     "D. Burn",
-     "L. Hall",
-     "L. Miley",
-     "J. Ramsey",
-     "A. Elanga",
-     "J. Willock",
-     "H. Barnes",
-     "W. Osula"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "R. Roefs",
-     "N. Mukiele",
-     "K. Danso",
-     "L. O&apos;Nien",
-     "Reinildo",
-     "Jules Ahoka",
-     "N. Sadiki",
-     "T. Hume",
-     "C. Rigg",
-     "C. Talbi",
-     "W. Isidor"
-    ]
-   }
-  },
-  "ou": [
-   0.46310432569974563,
-   0.5368956743002545
-  ],
-  "btts": [
-   0.5005703183514061,
-   0.49942968164859397
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 1.82,
-    "edge": -0.023282918228821337
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.8,
-    "edge": 0.022474215156641497
-   },
-   {
-    "book": "Betfair",
-    "odd": 5.0,
-    "edge": -0.028649495601190456
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 81,
-   "gh": 0,
-   "ga": 1,
-   "at": "2026-12-06T15:45:41.561758+00:00"
-  }
- },
- {
   "league": "الدوري الكويتي",
   "type": "arab",
   "en": "Kuwait Premier League",
@@ -435,10 +46,10 @@
   "nbooks": 8,
   "live": {
    "st": "2H",
-   "min": 64,
+   "min": 80,
    "gh": 1,
    "ga": 1,
-   "at": "2026-12-06T15:45:41.561758+00:00"
+   "at": "2026-12-06T16:01:05.438521+00:00"
   }
  },
  {
@@ -534,10 +145,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 57,
+   "min": 72,
    "gh": 0,
    "ga": 1,
-   "at": "2026-12-06T15:45:41.561758+00:00"
+   "at": "2026-12-06T16:01:05.438521+00:00"
   }
  },
  {
@@ -630,10 +241,10 @@
   "nbooks": 9,
   "live": {
    "st": "1H",
-   "min": 29,
+   "min": 45,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-06T15:45:41.561758+00:00"
+   "at": "2026-12-06T16:01:05.438521+00:00"
   }
  },
  {
@@ -856,9 +467,9 @@
   "home": "SV Elversberg",
   "away": "VfB Stuttgart",
   "p": [
-   0.2877934415248302,
-   0.23396157476479007,
-   0.47824498371037966
+   0.2944099634322297,
+   0.23481854914715183,
+   0.47077148742061853
   ],
   "source": "Pinnacle",
   "out": {
@@ -885,25 +496,25 @@
    {
     "book": "1xBet",
     "odd": 3.4,
-    "edge": -0.021502298815577303
+    "edge": 0.0009938756695808681
    },
    {
     "book": "1xBet",
     "odd": 4.26,
-    "edge": -0.003323691501994297
+    "edge": 0.00032701936686674316
    },
    {
-    "book": "1xBet",
-    "odd": 2.05,
-    "edge": -0.019597783393721757
+    "book": "Pinnacle",
+    "odd": 2.07,
+    "edge": -0.025503021039319673
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    0.015029508949622516,
-    0.016363381362096308,
-    -0.031392890311718824
+    0.02164603085702199,
+    0.01722035574445807,
+    -0.03886638660147995
    ],
    "since": "03/12 00:01"
   }
@@ -932,8 +543,8 @@
    0.5
   ],
   "btts": [
-   0.5551984076859038,
-   0.44480159231409616
+   0.5556314274079839,
+   0.44436857259201606
   ],
   "best": [
    {
