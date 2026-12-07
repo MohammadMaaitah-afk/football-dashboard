@@ -3,101 +3,6 @@
   "league": "الدوري الإيطالي",
   "type": "top",
   "en": "Serie A",
-  "id": 1550226,
-  "kickoff": "2026-12-07T20:30:00+03:00",
-  "home": "Venezia",
-  "away": "Sassuolo",
-  "p": [
-   0.40965771004156537,
-   0.29068526131691924,
-   0.29965702864151544
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "B. Franjic",
-    "M. Sverko"
-   ],
-   "away": [
-    "V. Adzic",
-    "D. Boloca",
-    "I. Kone",
-    "F. Leysen",
-    "S. Turati"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-5-2",
-    "xi": [
-     "F. Stanković",
-     "R. Halhal",
-     "M. Moreno",
-     "Juan Jesus",
-     "A. Hainaut",
-     "Kike Pérez",
-     "S. Sohm",
-     "G. Busio",
-     "R. Haps",
-     "J. Yeboah",
-     "A. Adams"
-    ]
-   },
-   "away": {
-    "formation": "4-3-3",
-    "xi": [
-     "A. Murić",
-     "S. Walukiewicz",
-     "J. Idzes",
-     "D. Ćaleta-Car",
-     "J. Doig",
-     "K. Thorstvedt",
-     "N. Matić",
-     "D. Bakola",
-     "D. Berardi",
-     "K. Bowie",
-     "A. Laurienté"
-    ]
-   }
-  },
-  "ou": [
-   0.4974226804123712,
-   0.502577319587629
-  ],
-  "btts": [
-   0.5646378988847928,
-   0.4353621011152073
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 2.37,
-    "edge": -0.029111227201490064
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.5,
-    "edge": 0.017398414609217427
-   },
-   {
-    "book": "Betfair",
-    "odd": 3.3,
-    "edge": -0.01113180548299908
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 70,
-   "gh": 1,
-   "ga": 1,
-   "at": "2026-12-07T19:01:17.944197+00:00"
-  }
- },
- {
-  "league": "الدوري الإيطالي",
-  "type": "top",
-  "en": "Serie A",
   "id": 1550219,
   "kickoff": "2026-12-07T22:45:00+03:00",
   "home": "Fiorentina",
@@ -122,7 +27,40 @@
     "Y. Mina"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "David de Gea",
+     "Álex Jiménez",
+     "R. Drăgușin",
+     "L. Ranieri",
+     "Valde",
+     "C. Ndour",
+     "C. Inao OulaÃ¯",
+     "M. Brescianini",
+     "Franco Mastantuono",
+     "Mateo Pellegrino",
+     "Pote"
+    ]
+   },
+   "away": {
+    "formation": "4-3-2-1",
+    "xi": [
+     "E. Caprile",
+     "Zé Pedro",
+     "A. Deiola",
+     "J. Rodríguez",
+     "A. Obert",
+     "H. Winks",
+     "A. Romano",
+     "J. Fazzini",
+     "M. Adopo",
+     "D. Maldini",
+     "P. Mendy"
+    ]
+   }
+  },
   "ou": [
    0.5347043701799487,
    0.4652956298200514
@@ -186,7 +124,40 @@
     "A. Ochoa"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "O. Vlachodimos",
+     "Juan Iglesias",
+     "Andrés Castrín",
+     "Kike Salas",
+     "G. Suazo",
+     "L. Agoumé",
+     "G. Kochorashvili",
+     "R. Vargas",
+     "Y. Fofana",
+     "Félix Correia",
+     "L. Stassin"
+    ]
+   },
+   "away": {
+    "formation": "3-5-2",
+    "xi": [
+     "Alfonso Herrero",
+     "Puga",
+     "Diego Murillo",
+     "Ángel Recio",
+     "David Larrubia",
+     "J. Cajuste",
+     "Izan Merino",
+     "Pablo Martínez",
+     "Joaquín Muñoz",
+     "Chupe",
+     "Adrián Niño Heredia"
+    ]
+   }
+  },
   "ou": [
    0.548469387755102,
    0.45153061224489793
