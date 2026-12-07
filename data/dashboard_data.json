@@ -88,11 +88,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "HT",
-   "min": 45,
+   "st": "2H",
+   "min": 52,
    "gh": 2,
    "ga": 1,
-   "at": "2026-12-07T20:45:44.504826+00:00"
+   "at": "2026-12-07T21:01:20.440650+00:00"
   }
  },
  {
@@ -184,11 +184,11 @@
   ],
   "nbooks": 10,
   "live": {
-   "st": "1H",
-   "min": 43,
+   "st": "HT",
+   "min": 45,
    "gh": 2,
    "ga": 1,
-   "at": "2026-12-07T20:45:44.504826+00:00"
+   "at": "2026-12-07T21:01:20.440650+00:00"
   }
  },
  {
@@ -545,9 +545,9 @@
   "home": "AEK Athens FC",
   "away": "Galatasaray",
   "p": [
-   0.364881513153127,
-   0.2688600623233568,
-   0.3662584245235162
+   0.3612761083565767,
+   0.26920574279201975,
+   0.36951814885140355
   ],
   "source": "Pinnacle",
   "out": {
@@ -556,36 +556,36 @@
   },
   "lineups": null,
   "ou": [
-   0.5974683544303797,
-   0.4025316455696203
+   0.5949367088607596,
+   0.40506329113924056
   ],
   "btts": [
-   0.6376682679759851,
-   0.3623317320240149
+   0.6383135125236686,
+   0.36168648747633136
   ],
   "best": [
    {
-    "book": "1xBet",
-    "odd": 2.68,
-    "edge": -0.022117544749619578
+    "book": "Pinnacle",
+    "odd": 2.69,
+    "edge": -0.028167268520808753
    },
    {
     "book": "1xBet",
     "odd": 3.74,
-    "edge": 0.005536633089354481
+    "edge": 0.006829478042153836
    },
    {
     "book": "1xBet",
     "odd": 2.67,
-    "edge": -0.022090006522211714
+    "edge": -0.013386542566752535
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.005591828391831588,
-    0.005548431142642363,
-    4.3397249189280895e-05
+    -0.009197233188381893,
+    0.005894111611305319,
+    0.0033031215770766287
    ],
    "since": "05/12 00:01"
   }
@@ -661,9 +661,9 @@
   "home": "Aston Villa",
   "away": "Paris Saint Germain",
   "p": [
-   0.26181180518793007,
-   0.2362691900476443,
-   0.5019190047644257
+   0.271961418716806,
+   0.23905744460045172,
+   0.4889811366827422
   ],
   "source": "Pinnacle",
   "out": {
@@ -682,36 +682,36 @@
   },
   "lineups": null,
   "ou": [
-   0.6507177033492824,
-   0.3492822966507177
+   0.6474820143884892,
+   0.35251798561151076
   ],
   "btts": [
-   0.6563780693183604,
-   0.34362193068163954
+   0.6560053758053466,
+   0.3439946241946535
   ],
   "best": [
    {
     "book": "1xBet",
-    "odd": 3.96,
-    "edge": 0.03677474854420315
+    "odd": 3.75,
+    "edge": 0.019855320188022496
    },
    {
     "book": "Bet365",
     "odd": 4.2,
-    "edge": -0.007669401799893949
+    "edge": 0.004041267321897246
    },
    {
-    "book": "Betfair",
-    "odd": 1.95,
-    "edge": -0.021257940709369816
+    "book": "Pinnacle",
+    "odd": 1.98,
+    "edge": -0.03181734936817049
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    0.001885857780107969,
-    0.003603768831374282,
-    -0.005489626611482223
+    0.012035471308983914,
+    0.006392023384181711,
+    -0.01842749469316579
    ],
    "since": "05/12 00:01"
   }
@@ -725,9 +725,9 @@
   "home": "Barcelona",
   "away": "Manchester City",
   "p": [
-   0.48479718471320593,
-   0.21594529385888905,
-   0.2992575214279049
+   0.48896410290611403,
+   0.21854377511379364,
+   0.29249212198009233
   ],
   "source": "Pinnacle",
   "out": {
@@ -747,36 +747,36 @@
   },
   "lineups": null,
   "ou": [
-   0.7384446827705289,
-   0.2615553172294711
+   0.7389005352145993,
+   0.26109946478540075
   ],
   "btts": [
-   0.727625485126074,
-   0.2723745148739261
+   0.7276237560723546,
+   0.27237624392764537
   ],
   "best": [
    {
     "book": "1xBet",
     "odd": 2.02,
-    "edge": -0.020709686879324063
+    "edge": -0.012292512129649658
    },
    {
     "book": "Bet365",
     "odd": 4.5,
-    "edge": -0.02824617763499926
+    "edge": -0.01655301198792869
    },
    {
     "book": "1xBet",
     "odd": 3.37,
-    "edge": 0.008497847212039611
+    "edge": -0.014301548927088792
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.02744486256824258,
-    0.005155424844841633,
-    0.02228943772340075
+    -0.02327794437533448,
+    0.007753906099746216,
+    0.015524038275588181
    ],
    "since": "05/12 00:01"
   }
@@ -3086,8 +3086,8 @@
    0.691609977324263
   ],
   "btts": [
-   0.3948794109910867,
-   0.6051205890089133
+   0.38683948938400237,
+   0.6131605106159976
   ],
   "best": [
    {
@@ -3096,9 +3096,9 @@
     "edge": -0.05595299211148408
    },
    {
-    "book": "Betano",
-    "odd": 2.87,
-    "edge": -0.02888354385661629
+    "book": "Bet365",
+    "odd": 2.88,
+    "edge": -0.025499862824757802
    },
    {
     "book": "Pinnacle",
@@ -3106,7 +3106,7 @@
     "edge": -0.05595299211148397
    }
   ],
-  "nbooks": 6,
+  "nbooks": 7,
   "move": {
    "diff": [
     0.0,
@@ -3125,9 +3125,9 @@
   "home": "Ghazl El Mehalla",
   "away": "Al Ahly",
   "p": [
-   0.14532100741385753,
-   0.24808098099410505,
-   0.6065980115920375
+   0.1442713529276341,
+   0.24978896477630266,
+   0.6059396822960632
   ],
   "source": "Pinnacle",
   "out": {
@@ -3136,36 +3136,36 @@
   },
   "lineups": null,
   "ou": [
-   0.43264248704663216,
-   0.5673575129533679
+   0.42377260981912146,
+   0.5762273901808785
   ],
   "btts": [
-   0.42970617922470455,
-   0.5702938207752954
+   0.4259638962593447,
+   0.5740361037406552
   ],
   "best": [
    {
     "book": "Pinnacle",
-    "odd": 6.47,
-    "edge": -0.05977308203234177
+    "odd": 6.51,
+    "edge": -0.06079349244110199
    },
    {
     "book": "Betfair",
     "odd": 3.9,
-    "edge": -0.03248417412299032
+    "edge": -0.025823037372419644
    },
    {
     "book": "Betano",
     "odd": 1.57,
-    "edge": -0.04764112180050106
+    "edge": -0.048674698795180715
    }
   ],
-  "nbooks": 6,
+  "nbooks": 7,
   "move": {
    "diff": [
-    0.0,
-    0.0,
-    0.0
+    -0.0010496544862234336,
+    0.0017079837821976085,
+    -0.0006583292959743137
    ],
    "since": "07/12 00:01"
   }
@@ -4087,5 +4087,604 @@
    ],
    "since": "07/12 00:01"
   }
+ },
+ {
+  "league": "الدوري السعودي",
+  "type": "arab",
+  "en": "Saudi-Arabia Pro League",
+  "id": 1603105,
+  "kickoff": "2026-12-11T14:40:00+03:00",
+  "home": "Al-Qadisiyah FC",
+  "away": "Al-Fateh",
+  "p": [
+   0.777570093457944,
+   0.12271994843699648,
+   0.09970995810505963
+  ],
+  "source": "Pinnacle",
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": [
+   0.7640232108317214,
+   0.2359767891682785
+  ],
+  "btts": [
+   0.6002485894359435,
+   0.3997514105640565
+  ],
+  "best": [
+   {
+    "book": "Betano",
+    "odd": 1.24,
+    "edge": -0.03581308411214945
+   },
+   {
+    "book": "1xBet",
+    "odd": 7.65,
+    "edge": -0.061192394456976884
+   },
+   {
+    "book": "1xBet",
+    "odd": 10.9,
+    "edge": 0.08683854334514995
+   }
+  ],
+  "nbooks": 6,
+  "move": null
+ },
+ {
+  "league": "الدوري الأردني",
+  "type": "arab",
+  "en": "Jordan League",
+  "id": 1649638,
+  "kickoff": "2026-12-11T16:00:00+03:00",
+  "home": "Al Buqa'a",
+  "away": "Al Hussein",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري السعودي",
+  "type": "arab",
+  "en": "Saudi-Arabia Pro League",
+  "id": 1603103,
+  "kickoff": "2026-12-11T17:50:00+03:00",
+  "home": "Al Kholood",
+  "away": "Al-Hilal Saudi FC",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628069,
+  "kickoff": "2026-12-11T19:00:00+03:00",
+  "home": "Gharraf",
+  "away": "Zakho",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628070,
+  "kickoff": "2026-12-11T19:00:00+03:00",
+  "home": "Al-Jolan SC",
+  "away": "Karbala",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628071,
+  "kickoff": "2026-12-11T19:00:00+03:00",
+  "home": "Al Karkh",
+  "away": "Al Minaa Basra",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628072,
+  "kickoff": "2026-12-11T19:00:00+03:00",
+  "home": "Al-Karma",
+  "away": "Al Talaba",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628073,
+  "kickoff": "2026-12-11T19:00:00+03:00",
+  "home": "Mosul",
+  "away": "Ghaz Al Shamal",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628074,
+  "kickoff": "2026-12-11T19:00:00+03:00",
+  "home": "Al Quwa Al Jawiya",
+  "away": "Al Kahrabaa",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628075,
+  "kickoff": "2026-12-11T19:00:00+03:00",
+  "home": "Al Zawra'a",
+  "away": "Newroz",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628076,
+  "kickoff": "2026-12-11T19:00:00+03:00",
+  "home": "Diyala",
+  "away": "Al Shorta",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628077,
+  "kickoff": "2026-12-11T19:00:00+03:00",
+  "home": "Duhok",
+  "away": "Naft Maysan",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628078,
+  "kickoff": "2026-12-11T19:00:00+03:00",
+  "home": "Erbil",
+  "away": "Naft",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري الأردني",
+  "type": "arab",
+  "en": "Jordan League",
+  "id": 1649639,
+  "kickoff": "2026-12-11T19:00:00+03:00",
+  "home": "Al Wihdat",
+  "away": "Al Salt",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري السعودي",
+  "type": "arab",
+  "en": "Saudi-Arabia Pro League",
+  "id": 1603102,
+  "kickoff": "2026-12-11T20:30:00+03:00",
+  "home": "Al-Ittihad FC",
+  "away": "Al-Ahli Jeddah",
+  "p": [
+   0.33764209435181003,
+   0.23763165121469154,
+   0.42472625443349854
+  ],
+  "source": "Pinnacle",
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": [
+   0.6403940886699507,
+   0.3596059113300492
+  ],
+  "btts": [
+   0.6566605183369697,
+   0.3433394816630303
+  ],
+  "best": [
+   {
+    "book": "Betano",
+    "odd": 2.8,
+    "edge": -0.05460213581493201
+   },
+   {
+    "book": "Pinnacle",
+    "odd": 3.95,
+    "edge": -0.061354977701968405
+   },
+   {
+    "book": "Betano",
+    "odd": 2.27,
+    "edge": -0.03587140243595832
+   }
+  ],
+  "nbooks": 6,
+  "move": null
+ },
+ {
+  "league": "الدوري المغربي",
+  "type": "arab",
+  "en": "Morocco Botola Pro",
+  "id": 1651753,
+  "kickoff": "2026-12-11T21:00:00+03:00",
+  "home": "Kawkab Marrakech",
+  "away": "Moghreb Tetouan",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري الألماني",
+  "type": "top",
+  "en": "Bundesliga",
+  "id": 1575253,
+  "kickoff": "2026-12-11T22:30:00+03:00",
+  "home": "Hamburger SV",
+  "away": "FC Schalke 04",
+  "p": [
+   0.41107983479087673,
+   0.2687391717746452,
+   0.3201809934344782
+  ],
+  "source": "Pinnacle",
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": [
+   0.5447570332480818,
+   0.4552429667519181
+  ],
+  "btts": [
+   0.5863432693679292,
+   0.41365673063207076
+  ],
+  "best": [
+   {
+    "book": "Pinnacle",
+    "odd": 2.36,
+    "edge": -0.029851589893530983
+   },
+   {
+    "book": "1xBet",
+    "odd": 3.72,
+    "edge": -0.00029028099831984733
+   },
+   {
+    "book": "1xBet",
+    "odd": 3.18,
+    "edge": 0.018175559121640816
+   }
+  ],
+  "nbooks": 9,
+  "move": null
+ },
+ {
+  "league": "الدوري الإيطالي",
+  "type": "top",
+  "en": "Serie A",
+  "id": 1550236,
+  "kickoff": "2026-12-11T22:45:00+03:00",
+  "home": "Udinese",
+  "away": "Frosinone",
+  "p": [
+   0.30382984812979624,
+   0.24537144697064553,
+   0.45079870489955814
+  ],
+  "source": "Pinnacle",
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": [
+   0.6396181384248211,
+   0.360381861575179
+  ],
+  "btts": [
+   0.6566590946726248,
+   0.34334090532737516
+  ],
+  "best": [
+   {
+    "book": "Betfair",
+    "odd": 3.25,
+    "edge": -0.012552993578162197
+   },
+   {
+    "book": "1xBet",
+    "odd": 3.96,
+    "edge": -0.02832906999624374
+   },
+   {
+    "book": "1xBet",
+    "odd": 2.24,
+    "edge": 0.009789098975010235
+   }
+  ],
+  "nbooks": 9,
+  "move": null
+ },
+ {
+  "league": "الدوري الفرنسي",
+  "type": "top",
+  "en": "Ligue 1",
+  "id": 1552847,
+  "kickoff": "2026-12-11T22:45:00+03:00",
+  "home": "Auxerre",
+  "away": "Toulouse",
+  "p": [
+   0.23157820440429136,
+   0.25077639751552794,
+   0.5176453980801806
+  ],
+  "source": "Pinnacle",
+  "out": {
+   "home": [
+    "B. Okoh"
+   ],
+   "away": []
+  },
+  "lineups": null,
+  "ou": [
+   0.5396419437340153,
+   0.46035805626598464
+  ],
+  "btts": [
+   0.5611438732430507,
+   0.4388561267569494
+  ],
+  "best": [
+   {
+    "book": "1xBet",
+    "odd": 4.36,
+    "edge": 0.009680971202710387
+   },
+   {
+    "book": "1xBet",
+    "odd": 3.9,
+    "edge": -0.02197204968944111
+   },
+   {
+    "book": "1xBet",
+    "odd": 1.89,
+    "edge": -0.021650197628458656
+   }
+  ],
+  "nbooks": 9,
+  "move": null
+ },
+ {
+  "league": "الدوري الإسباني",
+  "type": "top",
+  "en": "La Liga",
+  "id": 1570486,
+  "kickoff": "2026-12-11T23:00:00+03:00",
+  "home": "Elche",
+  "away": "Sevilla",
+  "p": [
+   0.28672643307487394,
+   0.2825467474615376,
+   0.43072681946358843
+  ],
+  "source": "Pinnacle",
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": [
+   0.4717948717948718,
+   0.5282051282051282
+  ],
+  "btts": [
+   0.5281293910832544,
+   0.4718706089167456
+  ],
+  "best": [
+   {
+    "book": "Pinnacle",
+    "odd": 3.38,
+    "edge": -0.030864656206926133
+   },
+   {
+    "book": "1xBet",
+    "odd": 3.57,
+    "edge": 0.0086918884376892
+   },
+   {
+    "book": "1xBet",
+    "odd": 2.3,
+    "edge": -0.009328315233746665
+   }
+  ],
+  "nbooks": 9,
+  "move": null
+ },
+ {
+  "league": "الدوري المغربي",
+  "type": "arab",
+  "en": "Morocco Botola Pro",
+  "id": 1651754,
+  "kickoff": "2026-12-11T23:00:00+03:00",
+  "home": "Widad Témara",
+  "away": "FUS Rabat",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
  }
 ]
