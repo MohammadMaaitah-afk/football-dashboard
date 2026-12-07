@@ -1379,6 +1379,34 @@
   }
  },
  {
+  "league": "الدوري الإسباني",
+  "type": "top",
+  "en": "La Liga",
+  "id": 1570410,
+  "kickoff": "2026-12-09T22:00:00+03:00",
+  "home": "Rayo Vallecano",
+  "away": "Athletic Club",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [
+    "A. Batalla"
+   ],
+   "away": [
+    "A. Djalo",
+    "U. Egiluz",
+    "O. Sancet",
+    "N. Williams"
+   ]
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
   "league": "دوري أبطال أوروبا",
   "type": "euro",
   "en": "Champions League",
