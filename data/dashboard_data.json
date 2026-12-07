@@ -297,9 +297,9 @@
   "home": "Ceramica Cleopatra",
   "away": "El Mokawloon",
   "p": [
-   0.44717881538317583,
-   0.3198465425283054,
-   0.23297464208851879
+   0.44898931763360284,
+   0.3194152192561202,
+   0.2315954631102769
   ],
   "source": "Pinnacle",
   "out": {
@@ -308,8 +308,8 @@
   },
   "lineups": null,
   "ou": [
-   0.3790523690773067,
-   0.6209476309226933
+   0.37871287128712877,
+   0.6212871287128713
   ],
   "btts": [
    0.4543751256736445,
@@ -318,26 +318,26 @@
   "best": [
    {
     "book": "Pinnacle",
-    "odd": 2.11,
-    "edge": -0.05645269954149901
+    "odd": 2.12,
+    "edge": -0.04814264661676193
    },
    {
     "book": "Betano",
     "odd": 3.05,
-    "edge": -0.024468045288668527
+    "edge": -0.0257835812688334
    },
    {
     "book": "Pinnacle",
-    "odd": 4.05,
-    "edge": -0.05645269954149901
+    "odd": 4.11,
+    "edge": -0.04814264661676182
    }
   ],
-  "nbooks": 8,
+  "nbooks": 9,
   "move": {
    "diff": [
-    0.004275969786273981,
-    -0.007717020361069915,
-    0.003441050574795934
+    0.006086472036700985,
+    -0.008148343633255117,
+    0.002061871596554049
    ],
    "since": "05/12 00:01"
   }
@@ -483,7 +483,8 @@
    "away": [
     "D. Doue",
     "K. Kvaratskhelia",
-    "A. Longoni"
+    "A. Longoni",
+    "F. Ruiz"
    ]
   },
   "lineups": null,
@@ -539,17 +540,13 @@
   "out": {
    "home": [
     "R. Bardghji",
-    "M. Bernal",
     "A. Christensen",
     "F. de Jong",
     "X. Espart",
     "Lamine Yamal",
-    "Pedri",
-    "J. Cancelo"
+    "Pedri"
    ],
-   "away": [
-    "M. Kovacic"
-   ]
+   "away": []
   },
   "lineups": null,
   "ou": [
@@ -603,7 +600,6 @@
   "source": "Pinnacle",
   "out": {
    "home": [
-    "A. Davies",
     "S. Gnabry",
     "H. Kane",
     "K. Laimer",
@@ -750,6 +746,7 @@
    "home": [
     "Alisson Santos",
     "A. Buongiorno",
+    "David Neres",
     "S. Lobotka",
     "L. Marianucci",
     "A. Meret",
