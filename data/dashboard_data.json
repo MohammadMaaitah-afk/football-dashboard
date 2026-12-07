@@ -17,7 +17,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "D. Léon",
+     "Mohammed Al Dossary",
+     "Abdullah Al Fahad",
+     "A. Diallo",
+     "Safwan Saud",
+     "M. Borrell",
+     "L. Rosier",
+     "A. Gory",
+     "N. Fekir",
+     "G. Nkoudou",
+     "M. Batshuayi"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Hamed Abdullah Yousef",
+     "Ramzi Solan",
+     "E. Utkus",
+     "S. Pinas",
+     "Sultan Al Shehri",
+     "S. Cissé",
+     "J. Buckley",
+     "Muhammad Sawan",
+     "Iker Kortajarena",
+     "Coba",
+     "J. Domingues"
+    ]
+   }
+  },
   "ou": [
    0.5,
    0.5
