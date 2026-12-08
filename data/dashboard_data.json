@@ -91,13 +91,12 @@
    }
   ],
   "nbooks": 9,
-  "move": {
-   "diff": [
-    0.08089309764429192,
-    -0.01163696445869672,
-    -0.06925613318559515
-   ],
-   "since": "05/12 00:01"
+  "live": {
+   "st": "1H",
+   "min": 1,
+   "gh": 0,
+   "ga": 0,
+   "at": "2026-12-08T17:45:49.081911+00:00"
   }
  },
  {
@@ -184,13 +183,12 @@
    }
   ],
   "nbooks": 9,
-  "move": {
-   "diff": [
-    0.037611779464316486,
-    -0.012770472140432837,
-    -0.024841307323883677
-   ],
-   "since": "05/12 00:01"
+  "live": {
+   "st": "1H",
+   "min": 1,
+   "gh": 0,
+   "ga": 0,
+   "at": "2026-12-08T17:45:49.081911+00:00"
   }
  },
  {
@@ -298,7 +296,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Mohamed Bassam",
+     "Ahmed Hany",
+     "Ahmed Ramadan",
+     "Mohamed El Maghraby",
+     "Hussein Al Sayed",
+     "Amr Kalawa",
+     "Ahmed Belhadji",
+     "P. Gwargis",
+     "Mohamed Reda",
+     "Marwan Osman",
+     "N. Gradišar"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Mohamed Fawzi",
+     "Ahmed Magdy Kahraba",
+     "Hassan Hussein",
+     "Mohamed Hamed",
+     "Nader Hesham",
+     "Mostafa Gamal",
+     "Omar El Wahsh",
+     "Islam Gaber",
+     "D. Dokou",
+     "Joackiam Ojera",
+     "I. Thiam"
+    ]
+   }
+  },
   "ou": [
    0.3682926829268293,
    0.6317073170731708
