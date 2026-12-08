@@ -1,5 +1,5 @@
 {
- "time": "2026-12-08 03:15",
+ "time": "2026-12-08 03:30",
  "ok": true,
  "error": "",
  "calls": 5,
@@ -12,7 +12,7 @@
    "active": true
   },
   "requests": {
-   "current": 32,
+   "current": 37,
    "limit_day": 7500
   }
  }
