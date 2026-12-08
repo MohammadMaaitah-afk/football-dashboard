@@ -211,7 +211,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Sobhi Soliman",
+     "Mohamed Mostafa Mido",
+     "Islam Abdallah",
+     "Mostafa Ibrahim",
+     "Mazen Osama",
+     "Mahmoud Emad",
+     "Mohamed Fakhry",
+     "Nour Alaa",
+     "Ahmed Hamdi",
+     "Youssry Wahid",
+     "Hossam Hassan"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Abdel Rahman Samir",
+     "M. Basir",
+     "Ahmed Khalil Kalousha",
+     "Seif Elkhashab",
+     "Mohamed Hamdy",
+     "Zeyad Kamal",
+     "Emad Mayhoub",
+     "Ahmed Hawash",
+     "Hossam Gahnem",
+     "Hamed Abdallah",
+     "Mohamed El Nahass"
+    ]
+   }
+  },
   "ou": [
    0.3467933491686461,
    0.6532066508313539
