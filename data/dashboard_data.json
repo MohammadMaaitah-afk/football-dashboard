@@ -31,7 +31,40 @@
     "T. Wessels"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "A. Østbø",
+     "H. Heggheim",
+     "G. Stensness",
+     "J. Daland",
+     "K. Haugen",
+     "H. Bjørdal",
+     "T. Moi",
+     "K. Askildsen",
+     "P. Christiansen",
+     "E. Botheim",
+     "Z. Tripić"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "F. Kastenmeier",
+     "G. Read",
+     "T. Kraaijeveld",
+     "Mika Màrmol",
+     "Javi López",
+     "O. Targhalline",
+     "C. Vanhoutte",
+     "L. Valente",
+     "J. Schaken",
+     "Nacho Ferri",
+     "R. Nelson"
+    ]
+   }
+  },
   "ou": [
    0.7184873949579833,
    0.28151260504201686
@@ -91,7 +124,40 @@
     "A. McCarthy"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "Luíz Júnior",
+     "A. Freeman",
+     "Pau Navarro",
+     "Logan Costa",
+     "Sergi Cardona",
+     "T. Buchanan",
+     "Santi Comesaña",
+     "P. Gueye",
+     "Ayoze Pérez",
+     "N. Pépé",
+     "Gerard Moreno"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "S. Pokatilov",
+     "A. Zedadka",
+     "S. Solvet",
+     "Erivaldo Almeida",
+     "T. Puchacz",
+     "U. Rahmonaliyev",
+     "I. Lepinjica",
+     "X. Severina",
+     "V. Simić",
+     "C. Nwachukwu",
+     "J. Mickels"
+    ]
+   }
+  },
   "ou": [
    0.7593367041440012,
    0.24066329585599874
@@ -733,7 +799,14 @@
    }
   ],
   "nbooks": 7,
-  "move": null
+  "move": {
+   "diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "since": "08/12 20:01"
+  }
  },
  {
   "league": "الدوري التونسي",
@@ -1535,7 +1608,14 @@
    }
   ],
   "nbooks": 7,
-  "move": null
+  "move": {
+   "diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "since": "08/12 20:01"
+  }
  },
  {
   "league": "الدوري العراقي",
