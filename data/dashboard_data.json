@@ -1,197 +1,5 @@
 [
  {
-  "league": "دوري أبطال أوروبا",
-  "type": "euro",
-  "en": "Champions League",
-  "id": 1635744,
-  "kickoff": "2026-12-08T20:45:00+03:00",
-  "home": "Viking",
-  "away": "Feyenoord",
-  "p": [
-   0.4494065037516252,
-   0.23499087063639196,
-   0.3156026256119828
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "S. Bjorshol",
-    "H. Falchener",
-    "K. Frimpong",
-    "M. Roseth",
-    "N. D'Agostino"
-   ],
-   "away": [
-    "T. Beelen",
-    "J. Bos",
-    "T. Delianidis",
-    "A. Hadj Moussa",
-    "B. Nieuwkoop",
-    "J. St. Juste",
-    "T. Wessels"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "A. Østbø",
-     "H. Heggheim",
-     "G. Stensness",
-     "J. Daland",
-     "K. Haugen",
-     "H. Bjørdal",
-     "T. Moi",
-     "K. Askildsen",
-     "P. Christiansen",
-     "E. Botheim",
-     "Z. Tripić"
-    ]
-   },
-   "away": {
-    "formation": "4-3-3",
-    "xi": [
-     "F. Kastenmeier",
-     "G. Read",
-     "T. Kraaijeveld",
-     "Mika Màrmol",
-     "Javi López",
-     "O. Targhalline",
-     "C. Vanhoutte",
-     "L. Valente",
-     "J. Schaken",
-     "Nacho Ferri",
-     "R. Nelson"
-    ]
-   }
-  },
-  "ou": [
-   0.7184873949579833,
-   0.28151260504201686
-  ],
-  "btts": [
-   0.7186440725388971,
-   0.28135592746110294
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 2.24,
-    "edge": 0.006670568403640553
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 4.15,
-    "edge": -0.024787886858973263
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.09,
-    "edge": -0.02478788685897315
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 89,
-   "gh": 3,
-   "ga": 2,
-   "at": "2026-12-08T19:31:02.798988+00:00"
-  }
- },
- {
-  "league": "دوري أبطال أوروبا",
-  "type": "euro",
-  "en": "Champions League",
-  "id": 1635749,
-  "kickoff": "2026-12-08T20:45:00+03:00",
-  "home": "Villarreal",
-  "away": "Sabah FA",
-  "p": [
-   0.8344791885727226,
-   0.10696086836954234,
-   0.05855994305773492
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "A. Diatta",
-    "N. Saliba",
-    "R. Veiga"
-   ],
-   "away": [
-    "A. McCarthy"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-4-2",
-    "xi": [
-     "Luíz Júnior",
-     "A. Freeman",
-     "Pau Navarro",
-     "Logan Costa",
-     "Sergi Cardona",
-     "T. Buchanan",
-     "Santi Comesaña",
-     "P. Gueye",
-     "Ayoze Pérez",
-     "N. Pépé",
-     "Gerard Moreno"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "S. Pokatilov",
-     "A. Zedadka",
-     "S. Solvet",
-     "Erivaldo Almeida",
-     "T. Puchacz",
-     "U. Rahmonaliyev",
-     "I. Lepinjica",
-     "X. Severina",
-     "V. Simić",
-     "C. Nwachukwu",
-     "J. Mickels"
-    ]
-   }
-  },
-  "ou": [
-   0.7593367041440012,
-   0.24066329585599874
-  ],
-  "btts": [
-   0.5535368608134349,
-   0.44646313918656505
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 1.2,
-    "edge": 0.001375026287267156
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 9.05,
-    "edge": -0.03200414125564177
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 16.53,
-    "edge": -0.03200414125564177
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 88,
-   "gh": 3,
-   "ga": 2,
-   "at": "2026-12-08T19:31:02.798988+00:00"
-  }
- },
- {
   "league": "الدوري المصري",
   "type": "arab",
   "en": "Egypt Premier League",
@@ -271,10 +79,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 69,
+   "min": 84,
    "gh": 1,
    "ga": 2,
-   "at": "2026-12-08T19:31:02.798988+00:00"
+   "at": "2026-12-08T19:45:45.002533+00:00"
   }
  },
  {
@@ -357,10 +165,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 63,
+   "min": 78,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-08T19:31:02.798988+00:00"
+   "at": "2026-12-08T19:45:45.002533+00:00"
   }
  },
  {
