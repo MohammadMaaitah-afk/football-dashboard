@@ -93,10 +93,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 74,
-   "gh": 2,
-   "ga": 1,
-   "at": "2026-12-08T19:15:42.871843+00:00"
+   "min": 89,
+   "gh": 3,
+   "ga": 2,
+   "at": "2026-12-08T19:31:02.798988+00:00"
   }
  },
  {
@@ -185,10 +185,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 72,
+   "min": 88,
    "gh": 3,
    "ga": 2,
-   "at": "2026-12-08T19:15:42.871843+00:00"
+   "at": "2026-12-08T19:31:02.798988+00:00"
   }
  },
  {
@@ -271,10 +271,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 54,
+   "min": 69,
    "gh": 1,
-   "ga": 1,
-   "at": "2026-12-08T19:15:42.871843+00:00"
+   "ga": 2,
+   "at": "2026-12-08T19:31:02.798988+00:00"
   }
  },
  {
@@ -355,13 +355,12 @@
    }
   ],
   "nbooks": 10,
-  "move": {
-   "diff": [
-    -0.01576055258650294,
-    -0.0032250081967334365,
-    0.018985560783236488
-   ],
-   "since": "05/12 00:01"
+  "live": {
+   "st": "2H",
+   "min": 63,
+   "gh": 0,
+   "ga": 0,
+   "at": "2026-12-08T19:31:02.798988+00:00"
   }
  },
  {
@@ -382,7 +381,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "T. Strakosha",
+     "L. Rota",
+     "H. Moukoudi",
+     "Filipe Relvas",
+     "S. Pilios",
+     "L. Majer",
+     "M. Vitális",
+     "R. Marin",
+     "D. Kutesa",
+     "M. Gaćinović",
+     "L. Jović"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "U. Çakır",
+     "W. Singo",
+     "D. Sánchez",
+     "A. Bardakcı",
+     "R. Sallai",
+     "M. Lemina",
+     "L. Torreira",
+     "I. Jakobs",
+     "Y. Akgün",
+     "B. Yılmaz",
+     "A. Batrakov"
+    ]
+   }
+  },
   "ou": [
    0.5612244897959184,
    0.4387755102040816
@@ -445,7 +477,40 @@
     "N. Santos"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "M. Svilar",
+     "L. Balerdi",
+     "E. Ndicka",
+     "Hermoso",
+     "E. Lulli",
+     "B. Cristante",
+     "M. Koné",
+     "N. Molina",
+     "M. Soulé",
+     "Rodrigo Mora",
+     "D. Malen"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Rui Silva",
+     "Ibrahima Ba",
+     "Eduardo Felicíssimo",
+     "Gonçalo Inácio",
+     "Iván Fresneda",
+     "S. Andersen",
+     "Sergi Altimira",
+     "M. Araújo",
+     "Luis Guilherme",
+     "I. Doumbia",
+     "L. Suárez"
+    ]
+   }
+  },
   "ou": [
    0.6832579185520362,
    0.3167420814479638
@@ -510,7 +575,40 @@
     "F. Ruiz"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Z. Suzuki",
+     "T. Harwood-Bellis",
+     "V. Lindelöf",
+     "Pau Torres",
+     "I. Maatsen",
+     "B. Kamara",
+     "L. Goretzka",
+     "I. Mbaye",
+     "J.  McGinn",
+     "J. Manzambi",
+     "N. Jackson"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "M. Safonov",
+     "A. Hakimi",
+     "I. Zabarnyi",
+     "W. Pacho",
+     "Nuno Mendes",
+     "W. Zaïre-Emery",
+     "Vitinha",
+     "João Neves",
+     "M. Akliouche",
+     "O. Dembélé",
+     "Senny Mayulu"
+    ]
+   }
+  },
   "ou": [
    0.6460807600950119,
    0.35391923990498814
@@ -573,7 +671,40 @@
     "R. Cherki"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-1-4-1",
+    "xi": [
+     "Joan García",
+     "J. Koundé",
+     "Pau Cubarsí Paredes",
+     "Eric García",
+     "Gerard Martín",
+     "Rodri",
+     "K. Adeyemi",
+     "Fermín",
+     "Dani Olmo",
+     "A. Gordon",
+     "Raphinha"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "G. Donnarumma",
+     "Matheus Nunes",
+     "A. Khusanov",
+     "M. Guéhi",
+     "J. Gvardiol",
+     "E. Anderson",
+     "A. Bouaddi",
+     "I. Ndiaye",
+     "E. Fernández",
+     "J. Doku",
+     "E. Haaland"
+    ]
+   }
+  },
   "ou": [
    0.7223382045929019,
    0.2776617954070982
@@ -647,7 +778,40 @@
     "D. Sturm"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "S. Ulreich",
+     "J. Stanišić",
+     "D. Upamecano",
+     "Kim Min-Jae",
+     "H. Ito",
+     "J. Kimmich",
+     "A. Pavlović",
+     "M. Olise",
+     "T. Bischof",
+     "L. Karl",
+     "L. Díaz"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "J. Markovič",
+     "T. Holeš",
+     "D. Zima",
+     "A. N&apos;Guessan",
+     "T. Vlček",
+     "W. Nowak",
+     "M. Sadílek",
+     "D. Jurásek",
+     "O. Kubiak",
+     "M. E. Suleiman",
+     "E. Ayaosi"
+    ]
+   }
+  },
   "ou": [
    0.7641374821072388,
    0.23586251789276133
@@ -716,7 +880,40 @@
     "L. Zingerle"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "S. Lammens",
+     "N. Mazraoui",
+     "M. de Ligt",
+     "A. Heaven",
+     "L. Shaw",
+     "Andrey Santos",
+     "M. Mount",
+     "B. Mbeumo",
+     "Bruno Fernandes",
+     "Matheus Cunha",
+     "J. Zirkzee"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "M. Vandevoordt",
+     "R. Baku",
+     "W. Orbán",
+     "C. Lukeba",
+     "D. Raum",
+     "N. El Aynaoui",
+     "C. Baumgartner",
+     "E. Banzuzi",
+     "B. Gruda",
+     "Rômulo",
+     "A. Nusa"
+    ]
+   }
+  },
   "ou": [
    0.7298969072164948,
    0.27010309278350514
@@ -780,7 +977,40 @@
     "J. Ordonez"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "V. Milinković-Savić",
+     "G. Di Lorenzo",
+     "S. Beukema",
+     "B. Badiashile",
+     "L. Spinazzola",
+     "K. De Bruyne",
+     "B. Gilmour",
+     "S. McTominay",
+     "M. Politano",
+     "R. Højlund",
+     "N. Lang"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Y. Sommer",
+     "K. Sabbe",
+     "Lee Han-Beom",
+     "B. Mechele",
+     "J. Seys",
+     "F. Potts",
+     "H. Vanaken",
+     "Carlos Forbs",
+     "C. Tsawa",
+     "F. Lemaréchal",
+     "N. Tresoldi"
+    ]
+   }
+  },
   "ou": [
    0.7267080745341615,
    0.2732919254658385
