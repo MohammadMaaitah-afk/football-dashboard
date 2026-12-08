@@ -17,7 +17,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Omar Radwan",
+     "Ahmed Abdel Rahman Zola",
+     "Momen Mahmoud",
+     "Mohamed Fathallah",
+     "Amro Tarek",
+     "Ahmed Tarek",
+     "Mostafa Khawaga",
+     "Khaled Abo Ziada",
+     "Yehia Mostafa",
+     "Ragab Omran",
+     "Islam Mohareb"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Amr Hossam",
+     "Shady Maher",
+     "S. Teka",
+     "Omar Adly",
+     "Ahmed Reda",
+     "Ahmed Abdin",
+     "Ahmed Scholes",
+     "Youssef Oya",
+     "Mohamed Abdel Aati",
+     "Mahmoud Diasty",
+     "Mohamed Juhayna"
+    ]
+   }
+  },
   "ou": [
    0.31011235955056177,
    0.6898876404494382
@@ -71,7 +104,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "",
+    "xi": [
+     "Abdel Aziz El Balouti",
+     "C. Dao",
+     "Hisham Saleh",
+     "Amir Medhat",
+     "Ahmed Meteb",
+     "Anderson Ceará",
+     "Mohamed Ashraf",
+     "S. Bouchama",
+     "Mostafa Shalaby",
+     "K. Hamed",
+     "Ahmed Yasser Rayan"
+    ]
+   },
+   "away": {
+    "formation": "",
+    "xi": [
+     "Eslam Risha",
+     "Abdel Gawad Taalab",
+     "Ahmed Belia",
+     "Omar El Gazar",
+     "Saber El Shimi",
+     "M. Metawea",
+     "Belal sayed el",
+     "Nour El Sayed",
+     "Ali El Zahdi",
+     "Ahmed Gamal",
+     "T. Ojo"
+    ]
+   }
+  },
   "ou": [
    0.40201005025125625,
    0.5979899497487436
