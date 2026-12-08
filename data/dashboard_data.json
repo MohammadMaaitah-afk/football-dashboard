@@ -79,600 +79,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 84,
-   "gh": 2,
-   "ga": 3,
-   "at": "2026-12-08T21:45:43.963138+00:00"
-  }
- },
- {
-  "league": "دوري أبطال أوروبا",
-  "type": "euro",
-  "en": "Champions League",
-  "id": 1635615,
-  "kickoff": "2026-12-08T23:00:00+03:00",
-  "home": "AS Roma",
-  "away": "Sporting CP",
-  "p": [
-   0.6187564540900062,
-   0.20669380479237898,
-   0.1745497411176148
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "L. Pellegrini",
-    "D. Rensch",
-    "D. S. Vasquez Llach",
-    "Wesley Franca"
-   ],
-   "away": [
-    "S. Alexandropoulos",
-    "F. Ioannidis",
-    "N. Santos"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "M. Svilar",
-     "L. Balerdi",
-     "E. Ndicka",
-     "Hermoso",
-     "E. Lulli",
-     "B. Cristante",
-     "M. Koné",
-     "N. Molina",
-     "M. Soulé",
-     "Rodrigo Mora",
-     "D. Malen"
-    ]
-   },
-   "away": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "Rui Silva",
-     "Ibrahima Ba",
-     "Eduardo Felicíssimo",
-     "Gonçalo Inácio",
-     "Iván Fresneda",
-     "S. Andersen",
-     "Sergi Altimira",
-     "M. Araújo",
-     "Luis Guilherme",
-     "I. Doumbia",
-     "L. Suárez"
-    ]
-   }
-  },
-  "ou": [
-   0.6832579185520362,
-   0.3167420814479638
-  ],
-  "btts": [
-   0.6357987624486603,
-   0.36420123755133965
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 1.57,
-    "edge": -0.028552367078690133
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.88,
-    "edge": 0.008665767386809353
-   },
-   {
-    "book": "1xBet",
-    "odd": 5.75,
-    "edge": 0.0036610114262849436
-   }
-  ],
-  "nbooks": 10,
-  "live": {
-   "st": "2H",
-   "min": 86,
-   "gh": 0,
-   "ga": 0,
-   "at": "2026-12-08T21:45:43.963138+00:00"
-  }
- },
- {
-  "league": "دوري أبطال أوروبا",
-  "type": "euro",
-  "en": "Champions League",
-  "id": 1635618,
-  "kickoff": "2026-12-08T23:00:00+03:00",
-  "home": "Aston Villa",
-  "away": "Paris Saint Germain",
-  "p": [
-   0.26583247183921166,
-   0.246364942335835,
-   0.4878025858249533
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "M. Cisse",
-    "B. Madjo",
-    "A. Onana",
-    "M. Ruggeri",
-    "T. Mings"
-   ],
-   "away": [
-    "D. Doue",
-    "K. Kvaratskhelia",
-    "A. Longoni",
-    "F. Ruiz"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Z. Suzuki",
-     "T. Harwood-Bellis",
-     "V. Lindelöf",
-     "Pau Torres",
-     "I. Maatsen",
-     "B. Kamara",
-     "L. Goretzka",
-     "I. Mbaye",
-     "J.  McGinn",
-     "J. Manzambi",
-     "N. Jackson"
-    ]
-   },
-   "away": {
-    "formation": "4-3-3",
-    "xi": [
-     "M. Safonov",
-     "A. Hakimi",
-     "I. Zabarnyi",
-     "W. Pacho",
-     "Nuno Mendes",
-     "W. Zaïre-Emery",
-     "Vitinha",
-     "João Neves",
-     "M. Akliouche",
-     "O. Dembélé",
-     "Senny Mayulu"
-    ]
-   }
-  },
-  "ou": [
-   0.6460807600950119,
-   0.35391923990498814
-  ],
-  "btts": [
-   0.6540430759721242,
-   0.3459569240278758
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 3.7,
-    "edge": -0.01641985419491676
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.04,
-    "edge": -0.004685632963226549
-   },
-   {
-    "book": "1xBet",
-    "odd": 2.04,
-    "edge": -0.0048827249170952935
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
    "min": 90,
-   "gh": 1,
-   "ga": 1,
-   "at": "2026-12-08T21:45:43.963138+00:00"
-  }
- },
- {
-  "league": "دوري أبطال أوروبا",
-  "type": "euro",
-  "en": "Champions League",
-  "id": 1635626,
-  "kickoff": "2026-12-08T23:00:00+03:00",
-  "home": "Barcelona",
-  "away": "Manchester City",
-  "p": [
-   0.473190276069889,
-   0.22408551004689,
-   0.3027242138832209
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "R. Bardghji",
-    "A. Christensen",
-    "F. de Jong",
-    "X. Espart",
-    "Lamine Yamal",
-    "Pedri"
-   ],
-   "away": [
-    "R. Cherki"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-1-4-1",
-    "xi": [
-     "Joan García",
-     "J. Koundé",
-     "Pau Cubarsí Paredes",
-     "Eric García",
-     "Gerard Martín",
-     "Rodri",
-     "K. Adeyemi",
-     "Fermín",
-     "Dani Olmo",
-     "A. Gordon",
-     "Raphinha"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "G. Donnarumma",
-     "Matheus Nunes",
-     "A. Khusanov",
-     "M. Guéhi",
-     "J. Gvardiol",
-     "E. Anderson",
-     "A. Bouaddi",
-     "I. Ndiaye",
-     "E. Fernández",
-     "J. Doku",
-     "E. Haaland"
-    ]
-   }
-  },
-  "ou": [
-   0.7223382045929019,
-   0.2776617954070982
-  ],
-  "btts": [
-   0.7114129427451878,
-   0.28858705725481215
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 2.09,
-    "edge": -0.011032323013932088
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 4.35,
-    "edge": -0.025228031296028575
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.3,
-    "edge": -0.0010100941853710133
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 89,
-   "gh": 2,
-   "ga": 1,
-   "at": "2026-12-08T21:45:43.963138+00:00"
-  }
- },
- {
-  "league": "دوري أبطال أوروبا",
-  "type": "euro",
-  "en": "Champions League",
-  "id": 1635633,
-  "kickoff": "2026-12-08T23:00:00+03:00",
-  "home": "Bayern München",
-  "away": "Slavia Praha",
-  "p": [
-   0.8181990852904483,
-   0.11278912624330945,
-   0.06901178846624223
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "S. Gnabry",
-    "H. Kane",
-    "K. Laimer",
-    "J. Musiala",
-    "M. Neuer",
-    "I. Saibari",
-    "D. Upamecano",
-    "J. Urbig"
-   ],
-   "away": [
-    "S. Chaloupek",
-    "T. Chory",
-    "T. Diakite",
-    "H. Kante",
-    "O. Kolar",
-    "D. Moses",
-    "I. Ogbu",
-    "A. Ouanda",
-    "L. Provod",
-    "D. Sturm"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "S. Ulreich",
-     "J. Stanišić",
-     "D. Upamecano",
-     "Kim Min-Jae",
-     "H. Ito",
-     "J. Kimmich",
-     "A. Pavlović",
-     "M. Olise",
-     "T. Bischof",
-     "L. Karl",
-     "L. Díaz"
-    ]
-   },
-   "away": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "J. Markovič",
-     "T. Holeš",
-     "D. Zima",
-     "A. N&apos;Guessan",
-     "T. Vlček",
-     "W. Nowak",
-     "M. Sadílek",
-     "D. Jurásek",
-     "O. Kubiak",
-     "M. E. Suleiman",
-     "E. Ayaosi"
-    ]
-   }
-  },
-  "ou": [
-   0.7641374821072388,
-   0.23586251789276133
-  ],
-  "btts": [
-   0.5652067776897252,
-   0.4347932223102749
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 1.21,
-    "edge": -0.009979106798557624
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 8.56,
-    "edge": -0.034525079357271116
-   },
-   {
-    "book": "Betfair",
-    "odd": 15.0,
-    "edge": 0.03517682699363345
-   }
-  ],
-  "nbooks": 10,
-  "live": {
-   "st": "2H",
-   "min": 88,
    "gh": 3,
-   "ga": 5,
-   "at": "2026-12-08T21:45:43.963138+00:00"
-  }
- },
- {
-  "league": "دوري أبطال أوروبا",
-  "type": "euro",
-  "en": "Champions League",
-  "id": 1635696,
-  "kickoff": "2026-12-08T23:00:00+03:00",
-  "home": "Manchester United",
-  "away": "RB Leipzig",
-  "p": [
-   0.4758079518357546,
-   0.22950736500312865,
-   0.29468468316111684
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "C. Baleba",
-    "L. Martinez",
-    "M. Rashford",
-    "B. Sesko",
-    "Y. Tielemans",
-    "M. Ugarte",
-    "L. Yoro",
-    "K. Mainoo"
-   ],
-   "away": [
-    "M. Esteve",
-    "M. Guiu",
-    "A. Ouedraogo",
-    "N. Seiwald",
-    "L. Zingerle"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "S. Lammens",
-     "N. Mazraoui",
-     "M. de Ligt",
-     "A. Heaven",
-     "L. Shaw",
-     "Andrey Santos",
-     "M. Mount",
-     "B. Mbeumo",
-     "Bruno Fernandes",
-     "Matheus Cunha",
-     "J. Zirkzee"
-    ]
-   },
-   "away": {
-    "formation": "4-3-3",
-    "xi": [
-     "M. Vandevoordt",
-     "R. Baku",
-     "W. Orbán",
-     "C. Lukeba",
-     "D. Raum",
-     "N. El Aynaoui",
-     "C. Baumgartner",
-     "E. Banzuzi",
-     "B. Gruda",
-     "Rômulo",
-     "A. Nusa"
-    ]
-   }
-  },
-  "ou": [
-   0.7298969072164948,
-   0.27010309278350514
-  ],
-  "btts": [
-   0.7318257407809089,
-   0.2681742592190911
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 2.1,
-    "edge": -0.000803301144915336
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.36,
-    "edge": 0.0006521114136410766
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.31,
-    "edge": -0.02459369873670325
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 88,
-   "gh": 1,
-   "ga": 1,
-   "at": "2026-12-08T21:45:43.963138+00:00"
-  }
- },
- {
-  "league": "دوري أبطال أوروبا",
-  "type": "euro",
-  "en": "Champions League",
-  "id": 1635699,
-  "kickoff": "2026-12-08T23:00:00+03:00",
-  "home": "Napoli",
-  "away": "Club Brugge KV",
-  "p": [
-   0.5060832373745682,
-   0.23124856061852278,
-   0.262668202006909
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "Alisson Santos",
-    "A. Buongiorno",
-    "David Neres",
-    "S. Lobotka",
-    "L. Marianucci",
-    "A. Meret",
-    "A. Vergara"
-   ],
-   "away": [
-    "J. Ordonez"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "V. Milinković-Savić",
-     "G. Di Lorenzo",
-     "S. Beukema",
-     "B. Badiashile",
-     "L. Spinazzola",
-     "K. De Bruyne",
-     "B. Gilmour",
-     "S. McTominay",
-     "M. Politano",
-     "R. Højlund",
-     "N. Lang"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Y. Sommer",
-     "K. Sabbe",
-     "Lee Han-Beom",
-     "B. Mechele",
-     "J. Seys",
-     "F. Potts",
-     "H. Vanaken",
-     "Carlos Forbs",
-     "C. Tsawa",
-     "F. Lemaréchal",
-     "N. Tresoldi"
-    ]
-   }
-  },
-  "ou": [
-   0.7267080745341615,
-   0.2732919254658385
-  ],
-  "btts": [
-   0.7082806026243963,
-   0.29171939737560365
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 1.95,
-    "edge": -0.013137687119592067
-   },
-   {
-    "book": "Bet365",
-    "odd": 4.33,
-    "edge": 0.0013062674782036154
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.72,
-    "edge": -0.022874288534298515
-   }
-  ],
-  "nbooks": 10,
-  "live": {
-   "st": "2H",
-   "min": 88,
-   "gh": 2,
-   "ga": 1,
-   "at": "2026-12-08T21:45:43.963138+00:00"
+   "ga": 3,
+   "at": "2026-12-08T22:01:12.861656+00:00"
   }
  },
  {
@@ -1064,9 +474,9 @@
   "home": "Arsenal",
   "away": "Real Madrid",
   "p": [
-   0.44071941311035734,
-   0.23822670978938232,
-   0.32105387710026034
+   0.4525901425013589,
+   0.2379712297181592,
+   0.3094386277804818
   ],
   "source": "Pinnacle",
   "out": {
@@ -1082,36 +492,36 @@
   },
   "lineups": null,
   "ou": [
-   0.5985037406483791,
-   0.401496259351621
+   0.599502487562189,
+   0.40049751243781095
   ],
   "btts": [
-   0.6259601835503047,
-   0.3740398164496953
+   0.6263238273912257,
+   0.37367617260877434
   ],
   "best": [
    {
     "book": "1xBet",
     "odd": 2.26,
-    "edge": -0.003974126370592468
+    "edge": 0.022853722053071124
    },
    {
     "book": "Pinnacle",
     "odd": 4.07,
-    "edge": -0.03041729115721392
+    "edge": -0.03145709504709193
    },
    {
-    "book": "1xBet",
-    "odd": 3.1,
-    "edge": -0.0047329809891929475
+    "book": "Betano",
+    "odd": 3.2,
+    "edge": -0.009796391102458113
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    0.006807924344759075,
-    0.007087417952986147,
-    -0.013895342297745306
+    0.018678653735760664,
+    0.006831937881763034,
+    -0.025510591617523837
    ],
    "since": "06/12 00:01"
   }
@@ -1125,9 +535,9 @@
   "home": "Borussia Dortmund",
   "away": "Inter",
   "p": [
-   0.38508148767237776,
-   0.2501044713748433,
-   0.3648140409527789
+   0.38949862855223627,
+   0.2499617487358424,
+   0.36053962271192136
   ],
   "source": "Pinnacle",
   "out": {
@@ -1150,36 +560,36 @@
   },
   "lineups": null,
   "ou": [
-   0.6627906976744187,
-   0.3372093023255814
+   0.662004662004662,
+   0.33799533799533804
   ],
   "btts": [
-   0.6864779605580841,
-   0.3135220394419158
+   0.6842600950485563,
+   0.3157399049514436
   ],
   "best": [
    {
     "book": "1xBet",
     "odd": 2.64,
-    "edge": 0.016615127455077427
+    "edge": 0.028276379377903726
    },
    {
-    "book": "Betfair",
-    "odd": 3.9,
-    "edge": -0.024592561638111077
+    "book": "Betano",
+    "odd": 3.95,
+    "edge": -0.012651092493422444
    },
    {
     "book": "Pinnacle",
-    "odd": 2.66,
-    "edge": -0.02959465106560799
+    "odd": 2.69,
+    "edge": -0.030148414904931586
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    0.00910492517237782,
-    0.0020575963748433457,
-    -0.011162521547221027
+    0.013522066052236326,
+    0.0019148737358424262,
+    -0.015436939788078585
    ],
    "since": "06/12 00:01"
   }
@@ -1220,8 +630,8 @@
    0.35322195704057274
   ],
   "btts": [
-   0.661148959311158,
-   0.33885104068884214
+   0.6593604110581414,
+   0.3406395889418587
   ],
   "best": [
    {
@@ -1458,9 +868,9 @@
   "home": "VfB Stuttgart",
   "away": "Lille",
   "p": [
-   0.49693731265476354,
-   0.24045353838133715,
-   0.2626091489638994
+   0.49939978784744965,
+   0.23804314211893174,
+   0.26255707003361856
   ],
   "source": "Pinnacle",
   "out": {
@@ -1483,36 +893,36 @@
   },
   "lineups": null,
   "ou": [
-   0.6268292682926829,
-   0.37317073170731707
+   0.6352657004830918,
+   0.3647342995169083
   ],
   "btts": [
-   0.6367440130636499,
-   0.3632559869363501
+   0.6380104215558783,
+   0.36198957844412166
   ],
   "best": [
    {
-    "book": "Betfair",
+    "book": "Betano",
     "odd": 1.95,
-    "edge": -0.03097224032321111
+    "edge": -0.026170413697473194
    },
    {
     "book": "1xBet",
     "odd": 4.09,
-    "edge": -0.016545028020331087
+    "edge": -0.026403548733569204
    },
    {
     "book": "1xBet",
     "odd": 3.98,
-    "edge": 0.04518441287631969
+    "edge": 0.044977138733801825
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.059186666227754536,
-    0.017220673618636245,
-    0.04196599260911846
+    -0.05672419103506843,
+    0.014810277356230833,
+    0.041913913678837594
    ],
    "since": "06/12 00:01"
   }
