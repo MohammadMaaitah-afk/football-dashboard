@@ -1,205 +1,5 @@
 [
  {
-  "league": "دوري أبطال أوروبا",
-  "type": "euro",
-  "en": "Champions League",
-  "id": 1635637,
-  "kickoff": "2026-12-09T20:45:00+03:00",
-  "home": "Real Betis",
-  "away": "Como",
-  "p": [
-   0.35727797448707377,
-   0.25871853324926036,
-   0.3840034922636659
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "H. Bellerin",
-    "G. Lo Celso",
-    "I. Losada"
-   ],
-   "away": [
-    "J. Addai",
-    "E. Goldaniga",
-    "W. Kambwala",
-    "M. Kean",
-    "A. Lahdo",
-    "L. Milla",
-    "J. Rodriguez"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Álvaro Vallés",
-     "Aitor Ruibal",
-     "Diego Llorente",
-     "Natan",
-     "Fran García",
-     "F. Bernal",
-     "Dani Ceballos",
-     "Antony",
-     "Isco",
-     "A. Ezzalzouli",
-     "T. Parrott"
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "J. Butez",
-     "Yan Couto",
-     "Jacobo Ramón Naveros",
-     "M. Kempf",
-     "Álex Valle",
-     "T. Chalobah",
-     "M. Perrone",
-     "L. da Cunha",
-     "N. Paz",
-     "M. Caqueret",
-     "Assane Diao"
-    ]
-   }
-  },
-  "ou": [
-   0.6420047732696897,
-   0.3579952267303103
-  ],
-  "btts": [
-   0.6661001998714476,
-   0.3338998001285523
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 2.73,
-    "edge": -0.024631129650288575
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.9,
-    "edge": 0.00900227967211542
-   },
-   {
-    "book": "Betano",
-    "odd": 2.6,
-    "edge": -0.001590920114468597
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 0,
-   "ga": 0,
-   "at": "2026-12-09T19:31:11.882400+00:00"
-  }
- },
- {
-  "league": "دوري أبطال أوروبا",
-  "type": "euro",
-  "en": "Champions League",
-  "id": 1635732,
-  "kickoff": "2026-12-09T20:45:00+03:00",
-  "home": "Slovan Bratislava",
-  "away": "Shakhtar Donetsk",
-  "p": [
-   0.1696495815899582,
-   0.24126046025104603,
-   0.5890899581589959
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [
-    "M. Kianga",
-    "M. Kukharevych",
-    "J. Medvedev",
-    "A. Mustafic",
-    "A. Sporar",
-    "A. Yirajang"
-   ],
-   "away": [
-    "Eguinaldo",
-    "Kaua Elias",
-    "V. Korniyenko",
-    "G. Mendoza",
-    "Pedrinho",
-    "T. Puzankov",
-    "M. Shved",
-    "D. Tvardovskyi"
-   ]
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "A. Popović",
-     "D. Matsuoka",
-     "K. Bajrič",
-     "S. Marković",
-     "Sandro Cruz",
-     "A. Gajdoš",
-     "P. Pokorný",
-     "R. Ibrahim",
-     "Suleiman Camara",
-     "A. Griger",
-     "N. Marcelli"
-    ]
-   },
-   "away": {
-    "formation": "4-1-4-1",
-    "xi": [
-     "D. Riznyk",
-     "Vinícius Tobias",
-     "A. Ghram",
-     "M. Matvienko",
-     "Pedrinho",
-     "E. Nazaryna",
-     "Alisson Santana",
-     "O. Ocheretko",
-     "Marlon Gomes",
-     "G. Mendoza",
-     "Luca Meirelles"
-    ]
-   }
-  },
-  "ou": [
-   0.5142118863049095,
-   0.4857881136950904
-  ],
-  "btts": [
-   0.5107272141592942,
-   0.4892727858407057
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 5.66,
-    "edge": -0.03978336820083661
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.16,
-    "edge": 0.00364351464435142
-   },
-   {
-    "book": "Betano",
-    "odd": 1.7,
-    "edge": 0.0014529288702929133
-   }
-  ],
-  "nbooks": 10,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 0,
-   "ga": 3,
-   "at": "2026-12-09T19:31:11.882400+00:00"
-  }
- },
- {
   "league": "الدوري المصري",
   "type": "arab",
   "en": "Egypt Premier League",
@@ -279,10 +79,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 67,
+   "min": 81,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-09T19:31:11.882400+00:00"
+   "at": "2026-12-09T19:45:43.006271+00:00"
   }
  },
  {
@@ -364,10 +164,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 69,
+   "min": 83,
    "gh": 1,
    "ga": 1,
-   "at": "2026-12-09T19:31:11.882400+00:00"
+   "at": "2026-12-09T19:45:43.006271+00:00"
   }
  },
  {
@@ -456,11 +256,11 @@
   ],
   "nbooks": 3,
   "live": {
-   "st": "1H",
+   "st": "HT",
    "min": 45,
    "gh": 0,
    "ga": 2,
-   "at": "2026-12-09T19:31:11.882400+00:00"
+   "at": "2026-12-09T19:45:43.006271+00:00"
   }
  },
  {
@@ -1172,7 +972,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Munir El Kajoui",
+     "Haytam Manaout",
+     "Ismael Kandouss",
+     "Jamal Harkass",
+     "Hamza El Moussaoui",
+     "Abdelghafour Lamirat",
+     "Yassine Labhiri",
+     "Youssef Mehri",
+     "Mohamed Amine Essahel",
+     "Ryan Mendes",
+     "Oussama Lamlioui"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Ahmed Reda Tagnaouti",
+     "Nadir  Lougmani",
+     "Marouane Louadni",
+     "Fallou Formose Mendy",
+     "Jamal Ech-Chammakh",
+     "Anas Bach",
+     "Khalid Ait Ouarkhane",
+     "Ahmed Hammoudan",
+     "Merveille Ndockyt",
+     "Abdelfettah Hadraf",
+     "Youssef El Fahli"
+    ]
+   }
+  },
   "ou": [
    0.39897698209718674,
    0.6010230179028133
@@ -1903,9 +1736,9 @@
   "home": "Celje",
   "away": "Olympiakos Piraeus",
   "p": [
-   0.15497185828611948,
-   0.215903975294071,
-   0.6291241664198096
+   0.15675785131361458,
+   0.2172420450853061,
+   0.6260001036010794
   ],
   "source": "Pinnacle",
   "out": {
@@ -1944,27 +1777,27 @@
   ],
   "best": [
    {
-    "book": "Pinnacle",
-    "odd": 6.13,
-    "edge": -0.0500225087060876
+    "book": "1xBet",
+    "odd": 6.08,
+    "edge": -0.04691226401322335
    },
    {
     "book": "1xBet",
     "odd": 4.46,
-    "edge": -0.037068270188443386
+    "edge": -0.031100478919534824
    },
    {
     "book": "1xBet",
     "odd": 1.56,
-    "edge": -0.01856630038509699
+    "edge": -0.023439838382316114
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    -0.01630926187192827,
-    -0.008421652525216095,
-    0.024730914397144366
+    -0.014523268844433168,
+    -0.007083582733980992,
+    0.021606851578414132
    ],
    "since": "07/12 00:01"
   }
@@ -2116,9 +1949,9 @@
   "home": "Marseille",
   "away": "Celta Vigo",
   "p": [
-   0.4308943089430894,
-   0.26132404181184665,
-   0.30778164924506385
+   0.4250464235311595,
+   0.2633439797964792,
+   0.31160959667236127
   ],
   "source": "Pinnacle",
   "out": {
@@ -2137,32 +1970,32 @@
    0.4677002583979328
   ],
   "btts": [
-   0.572417798114478,
-   0.42758220188552204
+   0.5719879558479011,
+   0.428012044152099
   ],
   "best": [
    {
     "book": "Marathonbet",
     "odd": 2.32,
-    "edge": -0.00032520325203266864
+    "edge": -0.01389229740771003
    },
    {
-    "book": "Pinnacle",
-    "odd": 3.71,
-    "edge": -0.03048780487804892
+    "book": "Bet365",
+    "odd": 3.7,
+    "edge": -0.02562727475302684
    },
    {
-    "book": "Pinnacle",
-    "odd": 3.15,
-    "edge": -0.03048780487804892
+    "book": "Marathonbet",
+    "odd": 3.12,
+    "edge": -0.027778058382232795
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    0.037293717889843536,
-    -0.017524190333747303,
-    -0.019769527556096234
+    0.03144583247791366,
+    -0.015504252349114733,
+    -0.015941580128798816
    ],
    "since": "07/12 00:01"
   }
@@ -2243,9 +2076,9 @@
   "home": "Rennes",
   "away": "Dinamo Zagreb",
   "p": [
-   0.5496649210148985,
-   0.23421682594969817,
-   0.21611825303540327
+   0.5462412114656571,
+   0.23526230394808006,
+   0.2184964845862629
   ],
   "source": "Pinnacle",
   "out": {
@@ -2265,36 +2098,36 @@
   },
   "lineups": null,
   "ou": [
-   0.5862944162436549,
-   0.4137055837563452
+   0.5877862595419847,
+   0.41221374045801523
   ],
   "btts": [
-   0.5781071172872064,
-   0.4218928827127936
+   0.5796152616500476,
+   0.42038473834995244
   ],
   "best": [
    {
     "book": "1xBet",
     "odd": 1.82,
-    "edge": 0.00039015624711535857
+    "edge": -0.005840995132504134
    },
    {
     "book": "Bet365",
     "odd": 4.1,
-    "edge": -0.03971101360623763
+    "edge": -0.035424553812871795
    },
    {
-    "book": "Pinnacle",
-    "odd": 4.4,
-    "edge": -0.04907968664422557
+    "book": "1xBet",
+    "odd": 4.36,
+    "edge": -0.04735532720389368
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    0.002170005133959374,
-    -0.0027585854017531386,
-    0.0005885802677937368
+    -0.0012537044152820531,
+    -0.0017131074033712446,
+    0.002966811818653353
    ],
    "since": "07/12 00:01"
   }
