@@ -219,7 +219,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Mostafa Makhlouf",
+     "Ali Fawzi",
+     "Ahmed Youssef",
+     "M. Halawani",
+     "A. Redjem",
+     "Mohamed Sabry",
+     "Ghanam Mohamed",
+     "Mohamed Gharib",
+     "K. A. Kaboria",
+     "Abdel Rahman Rizk",
+     "Mahmoud Mamdouh"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Mohamed Shaaban",
+     "Ossama Fathy",
+     "Mohamed El Shebini",
+     "M. Mahdy",
+     "Mohab Samy",
+     "Mahmoud Behiry",
+     "Mohamed El Kott",
+     "M. Wayo",
+     "Momen Rady",
+     "M. Hany",
+     "Hazem Abou Sena"
+    ]
+   }
+  },
   "ou": [
    0.3802469135802469,
    0.619753086419753
@@ -273,7 +306,39 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "Omar Gaber",
+     "Ahmed Hossam",
+     "El Sayed Osama",
+     "Ahmed Abou El Fotouh",
+     "Mohamed Shehata",
+     "Ahmed Rabie",
+     "Abdalla El Said",
+     "Chico Banza",
+     "Ahmed Sherif",
+     "M. Bentayg"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Mohamed El Sayed",
+     "Karim El Eraki",
+     "B. El Mohamady",
+     "Mostafa Al Aash",
+     "Khaled Sobhy",
+     "Mohamed Makhlouf",
+     "A. Sawafta",
+     "Ahmed El Armouty",
+     "A. Deghmoum",
+     "A. Ziani",
+     "Mohamed El Shamy"
+    ]
+   }
+  },
   "ou": [
    0.4055415617128464,
    0.5944584382871536
