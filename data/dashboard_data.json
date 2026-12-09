@@ -29,7 +29,40 @@
     "J. Rodriguez"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Álvaro Vallés",
+     "Aitor Ruibal",
+     "Diego Llorente",
+     "Natan",
+     "Fran García",
+     "F. Bernal",
+     "Dani Ceballos",
+     "Antony",
+     "Isco",
+     "A. Ezzalzouli",
+     "T. Parrott"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "J. Butez",
+     "Yan Couto",
+     "Jacobo Ramón Naveros",
+     "M. Kempf",
+     "Álex Valle",
+     "T. Chalobah",
+     "M. Perrone",
+     "L. da Cunha",
+     "N. Paz",
+     "M. Caqueret",
+     "Assane Diao"
+    ]
+   }
+  },
   "ou": [
    0.6420047732696897,
    0.3579952267303103
@@ -99,7 +132,40 @@
     "D. Tvardovskyi"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "A. Popović",
+     "D. Matsuoka",
+     "K. Bajrič",
+     "S. Marković",
+     "Sandro Cruz",
+     "A. Gajdoš",
+     "P. Pokorný",
+     "R. Ibrahim",
+     "Suleiman Camara",
+     "A. Griger",
+     "N. Marcelli"
+    ]
+   },
+   "away": {
+    "formation": "4-1-4-1",
+    "xi": [
+     "D. Riznyk",
+     "Vinícius Tobias",
+     "A. Ghram",
+     "M. Matvienko",
+     "Pedrinho",
+     "E. Nazaryna",
+     "Alisson Santana",
+     "O. Ocheretko",
+     "Marlon Gomes",
+     "G. Mendoza",
+     "Luca Meirelles"
+    ]
+   }
+  },
   "ou": [
    0.5142118863049095,
    0.4857881136950904
