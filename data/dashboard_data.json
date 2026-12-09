@@ -91,10 +91,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 74,
+   "min": 90,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-09T19:15:48.487481+00:00"
+   "at": "2026-12-09T19:31:11.882400+00:00"
   }
  },
  {
@@ -193,10 +193,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 74,
+   "min": 90,
    "gh": 0,
    "ga": 3,
-   "at": "2026-12-09T19:15:48.487481+00:00"
+   "at": "2026-12-09T19:31:11.882400+00:00"
   }
  },
  {
@@ -279,10 +279,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 51,
+   "min": 67,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-09T19:15:48.487481+00:00"
+   "at": "2026-12-09T19:31:11.882400+00:00"
   }
  },
  {
@@ -364,10 +364,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 54,
+   "min": 69,
    "gh": 1,
    "ga": 1,
-   "at": "2026-12-09T19:15:48.487481+00:00"
+   "at": "2026-12-09T19:31:11.882400+00:00"
   }
  },
  {
@@ -457,10 +457,10 @@
   "nbooks": 3,
   "live": {
    "st": "1H",
-   "min": 41,
+   "min": 45,
    "gh": 0,
-   "ga": 1,
-   "at": "2026-12-09T19:15:48.487481+00:00"
+   "ga": 2,
+   "at": "2026-12-09T19:31:11.882400+00:00"
   }
  },
  {
@@ -488,7 +488,40 @@
     "Rodrygo"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "David Raya",
+     "J. Timber",
+     "E. Konsa",
+     "Gabriel Magalhães",
+     "P. Hincapié",
+     "D. Rice",
+     "M. Lewis-Skelly",
+     "N. Madueke",
+     "M. Ødegaard",
+     "C. Tzolis",
+     "V. Gyökeres"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "T. Courtois",
+     "F. Valverde",
+     "I. Konaté",
+     "D. Huijsen",
+     "Marc Cucurella",
+     "A. Tchouaméni",
+     "E. Camavinga",
+     "A. Güler",
+     "J. Bellingham",
+     "Y. Diomande",
+     "Kylian Mbappé"
+    ]
+   }
+  },
   "ou": [
    0.5829145728643217,
    0.4170854271356784
@@ -556,7 +589,40 @@
     "H. Calhanoglu"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "G. Kobel",
+     "Kouakou Joane Gadou",
+     "F. Mané",
+     "N. Schlotterbeck",
+     "J. Ryerson",
+     "F. Nmecha",
+     "J. Veerman",
+     "R. Bensebaïni",
+     "E. Nwaneri",
+     "C. Chukwuemeka",
+     "S. Guirassy"
+    ]
+   },
+   "away": {
+    "formation": "3-5-2",
+    "xi": [
+     "Josep Martínez",
+     "B. Pavard",
+     "M. Akanji",
+     "Y. Bisseck",
+     "A. Diouf",
+     "N. Barella",
+     "P. Sučić",
+     "P. Zieliński",
+     "F. Dimarco",
+     "Lautaro Martínez",
+     "M. Thuram"
+    ]
+   }
+  },
   "ou": [
    0.6396181384248211,
    0.360381861575179
@@ -622,7 +688,40 @@
     "M. Yandas"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-4-3",
+    "xi": [
+     "T. Schützenauer",
+     "X. Mbuyamba",
+     "Alemão",
+     "M. Freckleton",
+     "K. Jørgensen",
+     "S. Horvath",
+     "M. Bogarde",
+     "Y. Dibango",
+     "M. Usor",
+     "R. Ljubičić",
+     "S. Adeniran"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "Ederson",
+     "M. Müldür",
+     "M. Škriniar",
+     "N. Aké",
+     "A. Brown",
+     "M. Guendouzi",
+     "İ. Yüksek",
+     "N. Kanté",
+     "M. Greenwood",
+     "V. Muriqi",
+     "N. Dorgeles"
+    ]
+   }
+  },
   "ou": [
    0.6643518518518519,
    0.3356481481481481
@@ -685,7 +784,40 @@
     "A. Mikkelsen"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-4-3",
+    "xi": [
+     "R. Risser",
+     "I. Ganiou",
+     "S. Baidoo",
+     "J. Todibo",
+     "Saud Abdulhamid",
+     "A. Bulatović",
+     "Y. Titraoui",
+     "M. Udol",
+     "F. Thauvin",
+     "F. Ivanović",
+     "F. Sotoca"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "N. Haikin",
+     "F. Sjøvold",
+     "O. Bjørtuft",
+     "H. Aleesami",
+     "F. Bjørkan",
+     "S. Auklend",
+     "P. Berg",
+     "S. Fet",
+     "O. Didrik Blomberg",
+     "O. Brynhildsen",
+     "J. Hauge"
+    ]
+   }
+  },
   "ou": [
    0.6517647058823529,
    0.3482352941176471
@@ -754,7 +886,40 @@
     "V. Sousa"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Alisson Becker",
+     "R. Araújo",
+     "J. Jacquet",
+     "J. Gomez",
+     "K. Tsimikas",
+     "T. Nyoni",
+     "A. Mac Allister",
+     "R. Ngumoha",
+     "F. Wirtz",
+     "B. Barcola",
+     "L. Koumas"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "Diogo Costa",
+     "Alberto Baio",
+     "J. Bednarek",
+     "J. Kiwior",
+     "Z. Sanusi",
+     "Victor Mow Froholdt",
+     "P. Rosario",
+     "Gabri Veiga",
+     "William",
+     "Samu",
+     "Pepê Aquino"
+    ]
+   }
+  },
   "ou": [
    0.6361445783132531,
    0.363855421686747
@@ -819,7 +984,40 @@
     "A. Sorloth"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "M. Kovář",
+     "S. Dest",
+     "L. Geertruida",
+     "A. Obispo",
+     "Yarek Gasiorowski",
+     "K. Sano",
+     "G. Til",
+     "P. Wanner",
+     "I. Perišić",
+     "R. Pepi",
+     "R. van Bommel"
+    ]
+   },
+   "away": {
+    "formation": "4-4-2",
+    "xi": [
+     "J. Oblak",
+     "M. Llorente",
+     "Marc Pubill",
+     "Robin Le Normand",
+     "Álex Grimaldo",
+     "G. Simeone",
+     "Koke",
+     "J. Cardoso",
+     "Pablo Barrios",
+     "Álex Baena",
+     "J. Álvarez"
+    ]
+   }
+  },
   "ou": [
    0.6469194312796209,
    0.35308056872037913
@@ -887,7 +1085,40 @@
     "T. Santos"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "D. Seimen",
+     "J. Vagnoman",
+     "A. Al Dakhil",
+     "L. Jaquez",
+     "R. Hendriks",
+     "N. Nartey",
+     "A. Stiller",
+     "B. El Khannouss",
+     "D. Undav",
+     "C. Führich",
+     "E. Demirović"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "B. Özer",
+     "N. Ngoy",
+     "Alexsandro Ribeiro",
+     "I. Cossier",
+     "R. Perraud",
+     "N. Mukau",
+     "N. Bentaleb",
+     "B. André",
+     "S. Diaoune",
+     "A. Ueda",
+     "H. Haraldsson"
+    ]
+   }
+  },
   "ou": [
    0.6517647058823529,
    0.3482352941176471
