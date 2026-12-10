@@ -2965,48 +2965,6 @@
   }
  },
  {
-  "league": "الدوري العراقي",
-  "type": "arab",
-  "en": "Iraq Iraqi League",
-  "id": 1628075,
-  "kickoff": "2026-12-11T19:00:00+03:00",
-  "home": "Al Zawra'a",
-  "away": "Newroz",
-  "p": null,
-  "source": null,
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": null,
-  "btts": null,
-  "best": null,
-  "nbooks": 0,
-  "move": null
- },
- {
-  "league": "الدوري العراقي",
-  "type": "arab",
-  "en": "Iraq Iraqi League",
-  "id": 1628078,
-  "kickoff": "2026-12-11T19:00:00+03:00",
-  "home": "Erbil",
-  "away": "Naft",
-  "p": null,
-  "source": null,
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": null,
-  "btts": null,
-  "best": null,
-  "nbooks": 0,
-  "move": null
- },
- {
   "league": "الدوري الأردني",
   "type": "arab",
   "en": "Jordan League",
@@ -5889,6 +5847,27 @@
   }
  },
  {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628078,
+  "kickoff": "2026-12-13T17:00:00+03:00",
+  "home": "Erbil",
+  "away": "Naft",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
   "league": "الدوري الكويتي",
   "type": "arab",
   "en": "Kuwait Premier League",
@@ -6332,6 +6311,48 @@
    ],
    "since": "10/12 00:01"
   }
+ },
+ {
+  "league": "الدوري العراقي",
+  "type": "arab",
+  "en": "Iraq Iraqi League",
+  "id": 1628075,
+  "kickoff": "2026-12-13T19:30:00+03:00",
+  "home": "Al Zawra'a",
+  "away": "Newroz",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
+  "league": "الدوري الكويتي",
+  "type": "arab",
+  "en": "Kuwait Premier League",
+  "id": 1622678,
+  "kickoff": "2026-12-13T19:35:00+03:00",
+  "home": "Kazma",
+  "away": "Al Nasar",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
  },
  {
   "league": "الدوري الكويتي",
