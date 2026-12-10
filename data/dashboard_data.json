@@ -1,91 +1,5 @@
 [
  {
-  "league": "الدوري السعودي",
-  "type": "arab",
-  "en": "Saudi-Arabia Pro League",
-  "id": 1603098,
-  "kickoff": "2026-12-10T15:30:00+03:00",
-  "home": "Abha",
-  "away": "Al Riyadh",
-  "p": [
-   0.4116751131676505,
-   0.2645668317310108,
-   0.32375805510133865
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-5-1",
-    "xi": [
-     "D. Léon",
-     "Mohammed Al Dossary",
-     "Abdullah Al Fahad",
-     "A. Diallo",
-     "Safwan Saud",
-     "A. Gory",
-     "M. Borrell",
-     "N. Fekir",
-     "L. Rosier",
-     "G. Nkoudou",
-     "M. Batshuayi"
-    ]
-   },
-   "away": {
-    "formation": "4-4-2",
-    "xi": [
-     "M. Borjan",
-     "Awad Dahal",
-     "Mohammed Al Khaibari",
-     "R. Abascal",
-     "Hussain Qasim",
-     "T. Okou",
-     "K. Keita",
-     "V. Lekhal",
-     "A. M. Al Harthi",
-     "Trézéguet",
-     "Leandro Antunes"
-    ]
-   }
-  },
-  "ou": [
-   0.5104166666666667,
-   0.48958333333333337
-  ],
-  "btts": [
-   0.5579997206185298,
-   0.44200027938147024
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 2.35,
-    "edge": -0.032563484056021275
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.61,
-    "edge": -0.044913737451050983
-   },
-   {
-    "book": "Betano",
-    "odd": 3.0,
-    "edge": -0.028725834695984
-   }
-  ],
-  "nbooks": 10,
-  "live": {
-   "st": "2H",
-   "min": 82,
-   "gh": 0,
-   "ga": 0,
-   "at": "2026-12-10T14:15:45.443456+00:00"
-  }
- },
- {
   "league": "الدوري التونسي",
   "type": "arab",
   "en": "Tunisia Ligue 1",
@@ -132,10 +46,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 55,
+   "min": 70,
    "gh": 0,
    "ga": 1,
-   "at": "2026-12-10T14:15:45.443456+00:00"
+   "at": "2026-12-10T14:31:05.401541+00:00"
   }
  },
  {
@@ -156,7 +70,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Mohammed Hameed",
+     "Alaa mhawi",
+     "Anouar Tarkhatt",
+     "Ahmed Ibrahim",
+     "Hamzah Adnan",
+     "Mbaye Ly",
+     "Shihab Razzaq",
+     "H. Tanjy",
+     "Omar Abd Mjbas",
+     "D. Coulibaly",
+     "Ibrahima Ndiaye"
+    ]
+   },
+   "away": {
+    "formation": "4-4-2",
+    "xi": [
+     "Ali Ibadi",
+     "Hasan Ashour Kadhim·Al-Hraishawi",
+     "S. Bindjeme",
+     "Mohamed Ramdane Zweide",
+     "Saed",
+     "Ahmad Rasul",
+     "Alwan",
+     "Dare·Olatunji",
+     "Aws",
+     "Jaafar Obeis",
+     "A. Amutu"
+    ]
+   }
+  },
   "ou": [
    0.5160427807486632,
    0.48395721925133695
@@ -297,7 +244,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "Omar Salah",
+     "Omar Diyaa",
+     "Youssef Abdel-Tawab",
+     "Ahmed Bahbah",
+     "Islam Abdallah",
+     "Mohamed Ibrahim Dodo",
+     "Adham Hamed",
+     "Badr Moussa",
+     "A. Liadi",
+     "Mohamed Osman",
+     "Karim El Deeb"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Ahmed El Shenawy",
+     "M. Chibi",
+     "Mostafa Fathi",
+     "Ahmed Samy",
+     "H. Karim",
+     "Youssef Obama",
+     "Odeh Al Fakhouri",
+     "Eyad El Askalany",
+     "Ahmed Tawfik",
+     "Ahmed Fawzi",
+     "Mahmoud Zalaka"
+    ]
+   }
+  },
   "ou": [
    0.53125,
    0.46874999999999994
