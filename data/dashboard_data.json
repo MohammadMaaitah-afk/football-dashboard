@@ -44,13 +44,12 @@
    }
   ],
   "nbooks": 7,
-  "move": {
-   "diff": [
-    -0.05583070837490128,
-    0.07752178169030244,
-    -0.021691073315401044
-   ],
-   "since": "09/12 15:01"
+  "live": {
+   "st": "1H",
+   "min": 2,
+   "gh": 0,
+   "ga": 0,
+   "at": "2026-12-10T12:01:21.984898+00:00"
   }
  },
  {
@@ -71,7 +70,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-5-1",
+    "xi": [
+     "D. Léon",
+     "Mohammed Al Dossary",
+     "Abdullah Al Fahad",
+     "A. Diallo",
+     "Safwan Saud",
+     "A. Gory",
+     "M. Borrell",
+     "N. Fekir",
+     "L. Rosier",
+     "G. Nkoudou",
+     "M. Batshuayi"
+    ]
+   },
+   "away": {
+    "formation": "4-4-2",
+    "xi": [
+     "M. Borjan",
+     "Awad Dahal",
+     "Mohammed Al Khaibari",
+     "R. Abascal",
+     "Hussain Qasim",
+     "T. Okou",
+     "K. Keita",
+     "V. Lekhal",
+     "A. M. Al Harthi",
+     "Trézéguet",
+     "Leandro Antunes"
+    ]
+   }
+  },
   "ou": [
    0.5104166666666667,
    0.48958333333333337
