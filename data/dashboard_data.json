@@ -1,91 +1,5 @@
 [
  {
-  "league": "الدوري السعودي",
-  "type": "arab",
-  "en": "Saudi-Arabia Pro League",
-  "id": 1603099,
-  "kickoff": "2026-12-10T20:30:00+03:00",
-  "home": "Al Diriyah",
-  "away": "Al-Fayha",
-  "p": [
-   0.5286721218504417,
-   0.2409138783115936,
-   0.23041399983796487
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-4-3",
-    "xi": [
-     "N. Vasilj",
-     "Qassem Lajami",
-     "C. Mbemba",
-     "Khalid Al Asiri",
-     "Abdulaziz Al Faraj",
-     "I. Gueye",
-     "Sultan Al Farhan",
-     "A. Boulbina",
-     "C. Diandy",
-     "E. Millot",
-     "D. Núñez"
-    ]
-   },
-   "away": {
-    "formation": "4-4-2",
-    "xi": [
-     "O. Mosquera",
-     "Mohammed Al Baqawi",
-     "Ziyad Al Sahafi",
-     "O. Colley",
-     "R. Enad",
-     "Yago Santana",
-     "Alfa Semedo",
-     "Hugo Moura",
-     "Ali Al Hussain",
-     "Lázaro",
-     "F. Sakala"
-    ]
-   }
-  },
-  "ou": [
-   0.5492227979274612,
-   0.45077720207253885
-  ],
-  "btts": [
-   0.5725704901723387,
-   0.42742950982766137
-  ],
-  "best": [
-   {
-    "book": "Betano",
-    "odd": 1.85,
-    "edge": -0.021956574576682875
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.95,
-    "edge": -0.048390180669205196
-   },
-   {
-    "book": "1xBet",
-    "odd": 4.16,
-    "edge": -0.041477760674066055
-   }
-  ],
-  "nbooks": 10,
-  "live": {
-   "st": "2H",
-   "min": 88,
-   "gh": 1,
-   "ga": 1,
-   "at": "2026-12-10T19:15:43.131260+00:00"
-  }
- },
- {
   "league": "الدوري الأوروبي",
   "type": "euro",
   "en": "Europa League",
@@ -178,10 +92,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 75,
+   "min": 90,
    "gh": 0,
    "ga": 4,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -276,10 +190,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 73,
+   "min": 88,
    "gh": 2,
    "ga": 2,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -376,10 +290,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 74,
-   "gh": 0,
+   "min": 89,
+   "gh": 1,
    "ga": 0,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -482,10 +396,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 75,
+   "min": 90,
    "gh": 1,
    "ga": 1,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -583,10 +497,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 72,
+   "min": 87,
    "gh": 0,
-   "ga": 4,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "ga": 5,
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -685,10 +599,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 69,
+   "min": 84,
    "gh": 2,
    "ga": 2,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -778,10 +692,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 73,
-   "gh": 0,
+   "min": 88,
+   "gh": 1,
    "ga": 1,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -884,10 +798,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 73,
+   "min": 88,
    "gh": 2,
    "ga": 2,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -985,10 +899,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 73,
-   "gh": 1,
+   "min": 88,
+   "gh": 2,
    "ga": 1,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -1071,10 +985,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 74,
+   "min": 89,
    "gh": 1,
    "ga": 0,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -1157,10 +1071,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 73,
+   "min": 88,
    "gh": 1,
    "ga": 1,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -1243,10 +1157,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 74,
+   "min": 89,
    "gh": 2,
    "ga": 1,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -1329,10 +1243,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 73,
+   "min": 88,
    "gh": 4,
    "ga": 1,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -1415,10 +1329,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 73,
+   "min": 88,
    "gh": 0,
    "ga": 1,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -1501,10 +1415,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 75,
+   "min": 90,
    "gh": 0,
    "ga": 1,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -1587,10 +1501,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 71,
+   "min": 86,
    "gh": 0,
-   "ga": 2,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "ga": 3,
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -1673,10 +1587,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 73,
-   "gh": 0,
-   "ga": 4,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "min": 88,
+   "gh": 1,
+   "ga": 5,
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -1759,10 +1673,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 71,
+   "min": 86,
    "gh": 1,
    "ga": 0,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -1845,10 +1759,10 @@
   "nbooks": 9,
   "live": {
    "st": "2H",
-   "min": 47,
-   "gh": 0,
+   "min": 62,
+   "gh": 1,
    "ga": 0,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -1931,10 +1845,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 48,
+   "min": 63,
    "gh": 1,
    "ga": 1,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -2017,10 +1931,10 @@
   "nbooks": 10,
   "live": {
    "st": "1H",
-   "min": 16,
+   "min": 31,
    "gh": 0,
-   "ga": 0,
-   "at": "2026-12-10T19:15:43.131260+00:00"
+   "ga": 1,
+   "at": "2026-12-10T19:31:01.309543+00:00"
   }
  },
  {
@@ -2063,7 +1977,40 @@
     "O. Alderete"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "M. Maignan",
+     "F. Terracciano",
+     "K. De Winter",
+     "S. Pavlović",
+     "O. Hutchinson",
+     "Y. Musah",
+     "A. Jashari",
+     "D. Bartesaghi",
+     "F. Camarda",
+     "A. Cissè",
+     "Gonçalo Ramos"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "R. Roefs",
+     "T. Meunier",
+     "K. Danso",
+     "L. O&apos;Nien",
+     "D. Methalie",
+     "Jules Ahoka",
+     "N. Sadiki",
+     "N. Angulo",
+     "C. Talbi",
+     "M. Fofana",
+     "W. Isidor"
+    ]
+   }
+  },
   "ou": [
    0.48071979434447304,
    0.5192802056555269
@@ -2128,7 +2075,40 @@
     "D. Vlahovic"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "M. Flekken",
+     "G. Doué",
+     "L. Badé",
+     "E. Tapsoba",
+     "F. Medina",
+     "E. Fernández",
+     "Aleix García",
+     "N. Tella",
+     "I. Maza",
+     "Afonso Moreira",
+     "P. Schick"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "A. Nübel",
+     "Taylan  Bulut",
+     "Tiago Djaló",
+     "E. Topçu",
+     "R. Yılmaz",
+     "F. Miretti",
+     "S. Özcan",
+     "O. Kökçü",
+     "E. Poku",
+     "Oh Hyeon-Gyu",
+     "L. Trossard"
+    ]
+   }
+  },
   "ou": [
    0.7282157676348547,
    0.27178423236514526
@@ -2194,7 +2174,40 @@
     "A. Poungouras"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "A. Trubin",
+     "A. Bah",
+     "A. Circati",
+     "Tomás Araújo",
+     "S. Dahl",
+     "F. Aursnes",
+     "João Palhinha",
+     "A. Schjelderup",
+     "C. Echeverri",
+     "G. Prestianni",
+     "V. Pavlidis"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "N. Christogeorgos",
+     "K. Kostoulas",
+     "C. Sielis",
+     "K. Krizmanić",
+     "T. Androutsos",
+     "Z. Karachalios",
+     "A. Bouchalakis",
+     "N. Athanasiou",
+     "Aitor Cantalapiedra",
+     "T. Fountas",
+     "T. Nuss"
+    ]
+   }
+  },
   "ou": [
    0.7693761814744802,
    0.2306238185255198
@@ -2262,7 +2275,40 @@
     "M. Tvrdon"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "M. Di Gregorio",
+     "A. Smith",
+     "Harold William",
+     "António Silva",
+     "J. Soler",
+     "D. Brooks",
+     "L. Cook",
+     "R. Christie",
+     "A. Adli",
+     "E. Kroupi",
+     "Á. Rodríguez"
+    ]
+   },
+   "away": {
+    "formation": "3-4-3",
+    "xi": [
+     "F. Wiegele",
+     "S. Dweh",
+     "D. Vavro",
+     "F. Prebsl",
+     "T. Pališčák",
+     "P. Hrošovský",
+     "L. Červ",
+     "Merchas Doski",
+     "A. Memić",
+     "P. Adu",
+     "C. Kabongo"
+    ]
+   }
+  },
   "ou": [
    0.6449275362318841,
    0.355072463768116
@@ -2335,7 +2381,40 @@
     "M. Gomez"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "M. Lis",
+     "Joel Pereira",
+     "R. Gumny",
+     "M. Skrzypczak",
+     "M. Gurgul",
+     "G. Berggren",
+     "R. Murawski",
+     "P. Wålemark",
+     "A. Sayyadmanesh",
+     "L. Bengtsson",
+     "Y. Agnero"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "D. Dibusz",
+     "A. Osváth",
+     "G. Zohoré",
+     "T. Raemaekers",
+     "Cadu",
+     "M. Corbu",
+     "Á. Nagy",
+     "M. Bero",
+     "K. Zachariassen",
+     "L. Joseph",
+     "D. Arzani"
+    ]
+   }
+  },
   "ou": [
    0.5637755102040817,
    0.4362244897959184
@@ -2403,7 +2482,40 @@
     "F. Gulbrandsen"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "S. Vutsov",
+     "Aldair",
+     "K. Dimitrov",
+     "N. Serafimov",
+     "Maicon",
+     "M. Grujić",
+     "E. El Moubarik",
+     "Everton Bala",
+     "Serginho",
+     "A. Oko-Flex",
+     "Reinaldo"
+    ]
+   },
+   "away": {
+    "formation": "4-1-4-1",
+    "xi": [
+     "P. Dahlberg",
+     "L. Ranger",
+     "R. Gabrielsen",
+     "S. Kristiansen",
+     "Y. Paintsil",
+     "F. Ottosson",
+     "C. Jebara",
+     "Y. Ibrahimaj",
+     "G. Nyheim",
+     "S. Akanji",
+     "T. Lehne Olsen"
+    ]
+   }
+  },
   "ou": [
    0.48711340206185555,
    0.5128865979381443
@@ -2475,7 +2587,40 @@
     "N. Havenaar"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "R. Descamps",
+     "Z. Athekame",
+     "R. Kluivert",
+     "M. Niakhaté",
+     "N. Tagliafico",
+     "N. Nartey",
+     "T. Tessmann",
+     "C. Tolisso",
+     "K. Boudache",
+     "R. Himbert",
+     "Abner"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "H. Koffi",
+     "N. Chibani",
+     "M. Sylla",
+     "O. Kričfaluši",
+     "L. Patris",
+     "K. Van de Perre",
+     "A. Zorgane",
+     "Guilherme Henriques da Silva Carvalho",
+     "R. Mofokeng",
+     "B. Zeneli",
+     "K. Rodríguez"
+    ]
+   }
+  },
   "ou": [
    0.5256410256410255,
    0.4743589743589744
@@ -2538,7 +2683,40 @@
     "A. Baradji"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Unai Marrero",
+     "Héctor Fort",
+     "Zubeldia",
+     "M. Sarr",
+     "Sergio Gómez",
+     "Jon Gorrotxategi",
+     "Beñat Turrientes",
+     "T. Kubo",
+     "A. Zakharyan",
+     "Gonçalo Guedes",
+     "Mikel Oyarzabal"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Lucas Paes",
+     "David Bruno",
+     "M. Diadie",
+     "Volnei Feltes",
+     "Javi Vázquez",
+     "A. Oudrhiri",
+     "Alejandro Alfaro",
+     "Manu Pozo",
+     "João Marques",
+     "D. Jean",
+     "Jorge Aguirre"
+    ]
+   }
+  },
   "ou": [
    0.7278481012658228,
    0.2721518987341772
@@ -2613,7 +2791,40 @@
     "V. Vitalyos"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Christian Zawieschitzky",
+     "L. Morgalla",
+     "A. Chase",
+     "Valentin Zabransky",
+     "F. Krätzig",
+     "S. Diabaté",
+     "B. Mazurek",
+     "D. Redzic",
+     "Y. Vertessen",
+     "E. Baidoo",
+     "K. Konaté"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "K. Hegyi",
+     "K. Hoever",
+     "L. Mbe Soh",
+     "T. Guddal",
+     "J. Zelený",
+     "A. Irving",
+     "S. Mannsverk",
+     "P. Vydra",
+     "J. Mercado",
+     "J. Braut Brunes",
+     "M. Jurásek"
+    ]
+   }
+  },
   "ou": [
    0.6476190476190476,
    0.35238095238095235
@@ -2667,7 +2878,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-4-3",
+    "xi": [
+     "M. Hedenstad Christiansen",
+     "Luka Callø",
+     "C. Rösler",
+     "J. Andersen",
+     "G. Links",
+     "M. Solbakken",
+     "M. Knudsen",
+     "E. Kahl",
+     "T. Bech",
+     "Kristian Fredrik Malt Arnstad",
+     "J. Bogere"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "J. Drommel",
+     "M. Rosiak",
+     "R. Pröpper",
+     "S. Lemkin",
+     "K. Kurowski",
+     "D. Weidmann",
+     "R. Zerrouki",
+     "D. Rots",
+     "Y. Taha",
+     "S. Ørjasæter",
+     "Lucas Vennegoor of Hesselink"
+    ]
+   }
+  },
   "ou": [
    0.5526992287917738,
    0.44730077120822626
@@ -2721,7 +2965,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "B. Verbruggen",
+     "F. Kadıoğlu",
+     "L. Vušković",
+     "M. Svoboda",
+     "O. Boscagli",
+     "José María Andrés Baixauli",
+     "P. Groß",
+     "I. Osman",
+     "Y. Ayari",
+     "J. Hinshelwood",
+     "G. Rutter"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "L. Hrádecký",
+     "J. Teze",
+     "E. Dier",
+     "C. Mawissa Elebi",
+     "Vanderson",
+     "L. Camara",
+     "D. Zakaria",
+     "Flávio Nazinho",
+     "A. Soubeir",
+     "M. Abline",
+     "F. Balogun"
+    ]
+   }
+  },
   "ou": [
    0.538860103626943,
    0.4611398963730569
@@ -2775,7 +3052,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "M. Dajsinani",
+     "Guillem Jaime",
+     "E. Bitri",
+     "N. Ajetovikj",
+     "Andrey Yago",
+     "A. Kryeziu",
+     "A. Aleksi",
+     "Fernando Medeiros",
+     "I. Gruda",
+     "D. Adjessa",
+     "A. Albanese"
+    ]
+   },
+   "away": {
+    "formation": "4-1-4-1",
+    "xi": [
+     "T. Švedkauskas",
+     "L. Kastrati",
+     "R. Lekiatas",
+     "A. Hernández",
+     "N. Edokpolor",
+     "Y. Karashima",
+     "J. Moutachy",
+     "A. Kalik",
+     "V. Slivka",
+     "M. Burba",
+     "G. Debeljuh"
+    ]
+   }
+  },
   "ou": [
    0.538860103626943,
    0.4611398963730569
@@ -2829,7 +3139,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "D. Stipica",
+     "M. Acapandié",
+     "D. Hadžikadunić",
+     "D. Marešić",
+     "Š. Hrgović",
+     "K. Fayad",
+     "Alberto del Moral",
+     "A. Sanyang",
+     "Dali",
+     "M. Šotiček",
+     "M. Šego"
+    ]
+   },
+   "away": {
+    "formation": "3-4-3",
+    "xi": [
+     "A. Hansen",
+     "T. Salquist",
+     "V. Nelsson",
+     "Noah Markmann",
+     "P. Ankersen",
+     "Justin Janssen",
+     "M. Brink",
+     "J. LÃ¤hteenmÃ¤ki",
+     "R. Norheim",
+     "H. Boe Rasmussen",
+     "Ibrahim Adel"
+    ]
+   }
+  },
   "ou": [
    0.5324675324675325,
    0.4675324675324676
@@ -2883,7 +3226,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "B. Reus",
+     "J. Altena",
+     "J. McCart",
+     "S. Findlay",
+     "C. Borchgrevink",
+     "S. Kerjota",
+     "L. Mendy",
+     "B. Spittal",
+     "J. McPake",
+     "Cláudio Braga",
+     "P. Kabore"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "M. Jurkas",
+     "B. Cipetić",
+     "B. Meijers",
+     "S. Saničanin",
+     "E. Riđan",
+     "M. Jojić",
+     "M. Deket",
+     "A. Hiroš",
+     "A. Roguljić",
+     "L. Juričić",
+     "D. VukoviÄ"
+    ]
+   }
+  },
   "ou": [
    0.5954773869346733,
    0.4045226130653266
@@ -2937,7 +3313,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "3-4-3",
+    "xi": [
+     "A. Lundin",
+     "Abdullah Iqbal",
+     "A. Norén",
+     "T. Pettersson",
+     "Villiam Granath",
+     "V. Gustafson",
+     "J. Gustavsson",
+     "M. Agnarsson",
+     "J. Kjær",
+     "A. Youssef",
+     "M. Enggård"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "R. Majecki",
+     "David Goldar",
+     "S. Mmaee",
+     "David Luiz",
+     "K. Sema",
+     "Pêpê Rodrigues",
+     "Biel",
+     "Alexandre Miguel Soares Carvalho Brito",
+     "João Correia",
+     "Lelê",
+     "Anderson Silva"
+    ]
+   }
+  },
   "ou": [
    0.4987080103359174,
    0.5012919896640827
@@ -2991,7 +3400,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "L. Kokubo",
+     "R. Vanwesemael",
+     "S. Taniguchi",
+     "V. Musliu",
+     "J. Pupe",
+     "N. Ishiwatari",
+     "A. Sissako",
+     "N. Mbuku",
+     "S. Shinkawa",
+     "I. Sebaoui",
+     "S. Baždar"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "M. Paes",
+     "A. Gaaei",
+     "T. Kehrer",
+     "Y. Baas",
+     "Jofre Torrents",
+     "D. Klaassen",
+     "S. Amrabat",
+     "J. Brandt",
+     "V. Tsygankov",
+     "T. Arokodare",
+     "A. Ouazane"
+    ]
+   }
+  },
   "ou": [
    0.6442307692307693,
    0.3557692307692308
@@ -3045,7 +3487,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "N. Steffen",
+     "F. Fehr",
+     "N. Bürgy",
+     "M. Bürki",
+     "T. Strannegård",
+     "N. Reichmuth",
+     "J. Roth",
+     "N. Zoukit",
+     "N. Maier",
+     "B. Labeau",
+     "F. Dursun"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "D. Roef",
+     "M. Samoise",
+     "M. Paskotši",
+     "S. Van der Heyden",
+     "Tiago Araújo",
+     "A. Kadri",
+     "Leonardo Lopes",
+     "M. Delorge-Knieper",
+     "B. Goore",
+     "I. Cisse",
+     "M. Sonko"
+    ]
+   }
+  },
   "ou": [
    0.6148148148148148,
    0.3851851851851852
@@ -3630,9 +4105,9 @@
   "home": "Hamburger SV",
   "away": "FC Schalke 04",
   "p": [
-   0.4146709169323083,
-   0.27028689293080815,
-   0.31504219013688356
+   0.40636224864783366,
+   0.27204643536927803,
+   0.32159131598288826
   ],
   "source": "Pinnacle",
   "out": {
@@ -3655,36 +4130,36 @@
   },
   "lineups": null,
   "ou": [
-   0.5372750642673522,
-   0.46272493573264784
+   0.5358974358974359,
+   0.46410256410256406
   ],
   "btts": [
-   0.5835147947786573,
-   0.41648520522134264
+   0.5824509233265102,
+   0.41754907667348984
   ],
   "best": [
    {
-    "book": "Betano",
-    "odd": 2.35,
-    "edge": -0.02552334520907551
+    "book": "1xBet",
+    "odd": 2.45,
+    "edge": -0.004412490812807479
    },
    {
     "book": "1xBet",
-    "odd": 3.72,
-    "edge": 0.0054672417026064846
+    "odd": 3.64,
+    "edge": -0.00975097525582791
    },
    {
-    "book": "1xBet",
-    "odd": 3.18,
-    "edge": 0.0018341646352897367
+    "book": "Pinnacle",
+    "odd": 3.02,
+    "edge": -0.028794225731677447
    }
   ],
   "nbooks": 9,
   "move": {
    "diff": [
-    0.0035910821414315564,
-    0.0015477211561629733,
-    -0.005138803297594641
+    -0.004717586143043073,
+    0.0033072635946328477,
+    0.001410322548410059
    ],
    "since": "08/12 00:01"
   }
