@@ -1,91 +1,5 @@
 [
  {
-  "league": "دوري المؤتمر الأوروبي",
-  "type": "euro",
-  "en": "Conference League",
-  "id": 1636433,
-  "kickoff": "2026-12-10T18:30:00+03:00",
-  "home": "Kairat Almaty",
-  "away": "Universitatea Craiova",
-  "p": [
-   0.24470430365187387,
-   0.2895300169334484,
-   0.46576567941467784
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-3-2-1",
-    "xi": [
-     "T. Anarbekov",
-     "A. Mrynskiy",
-     "A. Martynovich",
-     "A. Shirobokov",
-     "Luís Mata",
-     "Gustavo Mendonça",
-     "J. Oksanen",
-     "D. Kasabulat",
-     "O. Jukkola",
-     "Edmilson",
-     "Marc Gual"
-    ]
-   },
-   "away": {
-    "formation": "3-4-3",
-    "xi": [
-     "L. Popescu",
-     "O. Romanchuk",
-     "N. Stevanović",
-     "A. Rus",
-     "C. Mora",
-     "T. Băluță",
-     "A. Cicâldău",
-     "N. Bancu",
-     "M. Etim",
-     "A. Al Hamlawi",
-     "Ș. Baiaram"
-    ]
-   }
-  },
-  "ou": [
-   0.44072164948453607,
-   0.5592783505154639
-  ],
-  "btts": [
-   0.5005384603510541,
-   0.49946153964894596
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 3.94,
-    "edge": -0.03586504361161691
-   },
-   {
-    "book": "Bet365",
-    "odd": 3.4,
-    "edge": -0.015597942426275546
-   },
-   {
-    "book": "SBO",
-    "odd": 2.15,
-    "edge": 0.0013962107415572689
-   }
-  ],
-  "nbooks": 10,
-  "live": {
-   "st": "2H",
-   "min": 89,
-   "gh": 0,
-   "ga": 3,
-   "at": "2026-12-10T17:15:43.587705+00:00"
-  }
- },
- {
   "league": "الدوري السعودي",
   "type": "arab",
   "en": "Saudi-Arabia Pro League",
@@ -163,13 +77,12 @@
    }
   ],
   "nbooks": 10,
-  "move": {
-   "diff": [
-    -0.021501326608779014,
-    -0.00014149859064224724,
-    0.021642825199421345
-   ],
-   "since": "07/12 00:01"
+  "live": {
+   "st": "1H",
+   "min": 1,
+   "gh": 0,
+   "ga": 0,
+   "at": "2026-12-10T17:31:07.444010+00:00"
   }
  },
  {
@@ -1888,7 +1801,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-5-1",
+    "xi": [
+     "Mohamed Zakaria Shika",
+     "M. Alaa",
+     "Ahmed Awad",
+     "Ahmed Fayez",
+     "Ahmed Dahesh",
+     "Mostafa Rahim",
+     "Mohamed Ashraf",
+     "R. Milad",
+     "O. Ibrahim",
+     "Prince Tweneboah",
+     "Ali Hussein"
+    ]
+   },
+   "away": {
+    "formation": "4-1-4-1",
+    "xi": [
+     "Ahmed Mayhoub",
+     "Hesham Hafez",
+     "C. Niyigena",
+     "Abdel Ghani Mohamed",
+     "Mohamed Desouki",
+     "Amr El Sisi",
+     "K. Mohamed",
+     "Hesham Balaha",
+     "Khaled El Ghandour",
+     "Mohamed Saeed",
+     "Fady Farid"
+    ]
+   }
+  },
   "ou": [
    0.30648769574944074,
    0.6935123042505593
