@@ -1,91 +1,5 @@
 [
  {
-  "league": "الدوري المصري",
-  "type": "arab",
-  "en": "Egypt Premier League",
-  "id": 1612296,
-  "kickoff": "2026-12-10T18:00:00+03:00",
-  "home": "Asyut Petrol",
-  "away": "Masr",
-  "p": [
-   0.11430468581530455,
-   0.2792252295722835,
-   0.606470084612412
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": {
-   "home": {
-    "formation": "3-4-3",
-    "xi": [
-     "Amgad Youssef",
-     "Abdelrahman Medhat",
-     "A. Shokry",
-     "Ahmed Magdy",
-     "Ahmed Younes",
-     "I. Abbas",
-     "Alabi Salam",
-     "Zeyad Tarek",
-     "Mostafa Sadafa",
-     "Joshua Egagy",
-     "C. C. Bodne"
-    ]
-   },
-   "away": {
-    "formation": "4-1-4-1",
-    "xi": [
-     "Aly Lotfy",
-     "Tarek Alaa",
-     "Abdel Rahman Gouda",
-     "Abdallah Bakri",
-     "Sameh Ibrahim",
-     "Ahmed El Sageery",
-     "Walid Farag",
-     "Marwane Hajij",
-     "M. Magassa",
-     "Ahmed Elkalamawy",
-     "Ahmed Atef"
-    ]
-   }
-  },
-  "ou": [
-   0.3022222222222222,
-   0.6977777777777777
-  ],
-  "btts": [
-   0.3181097536154686,
-   0.6818902463845313
-  ],
-  "best": [
-   {
-    "book": "Pinnacle",
-    "odd": 8.33,
-    "edge": -0.04784196715851308
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 3.41,
-    "edge": -0.04784196715851319
-   },
-   {
-    "book": "SBO",
-    "odd": 1.85,
-    "edge": 0.12196965653296221
-   }
-  ],
-  "nbooks": 10,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 0,
-   "ga": 2,
-   "at": "2026-12-10T17:01:20.327320+00:00"
-  }
- },
- {
   "league": "دوري المؤتمر الأوروبي",
   "type": "euro",
   "en": "Conference League",
@@ -165,10 +79,10 @@
   "nbooks": 10,
   "live": {
    "st": "2H",
-   "min": 74,
+   "min": 89,
    "gh": 0,
-   "ga": 2,
-   "at": "2026-12-10T17:01:20.327320+00:00"
+   "ga": 3,
+   "at": "2026-12-10T17:15:43.587705+00:00"
   }
  },
  {
@@ -289,7 +203,40 @@
     "A. Kramaric"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "C. Coosemans",
+     "A. Maamar",
+     "L. Pétrot",
+     "G. Biancone",
+     "L. Augustinsson",
+     "T. Aasgaard",
+     "M. Stroeykens",
+     "L. Ambros",
+     "D. Sikan",
+     "M. CvetkoviÄ",
+     "M. Winkler"
+    ]
+   },
+   "away": {
+    "formation": "4-1-3-2",
+    "xi": [
+     "O. Baumann",
+     "V. Coufal",
+     "O. Kabak",
+     "K. Machida",
+     "M. Rots",
+     "L. Avdullahu",
+     "B. Conté",
+     "A. Prass",
+     "A. Daghim",
+     "F. Asllani",
+     "A. Hložek"
+    ]
+   }
+  },
   "ou": [
    0.6277372262773723,
    0.3722627737226277
@@ -355,7 +302,40 @@
     "A. Thomas"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "A. Nersesyan",
+     "J. Julio",
+     "Bruno Wilson",
+     "Luís Felipe",
+     "Bruno Pereira",
+     "K. Muradyan",
+     "J. Balanta",
+     "A. Serobyan",
+     "França",
+     "K. Hovhannisyan",
+     "Sandro Lima"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "G. Crettaz",
+     "Gabriel Brás",
+     "A. Kaplan",
+     "Deveron Fonville",
+     "W. Willumsson",
+     "N. Lebreton",
+     "Jamiro Monteiro",
+     "Clement Bischoff",
+     "T. Chery",
+     "D. Tadić",
+     "B. Linssen"
+    ]
+   }
+  },
   "ou": [
    0.6459330143540669,
    0.354066985645933
@@ -423,7 +403,40 @@
     "A. Malic"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "J. De Busser",
+     "D. Kasius",
+     "W. Goes",
+     "W. Hoedt",
+     "M. de Wit",
+     "D. Kwakman",
+     "P. Koopmeiners",
+     "C. Stengs",
+     "V. Byskov",
+     "R. Daal",
+     "M. Meerdink"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "A. Helac",
+     "A. Malic",
+     "J. Quarshie",
+     "P. Koller",
+     "Jacob Peter Hödl",
+     "Luca Weinhandl",
+     "J. Gorenc Stankovič",
+     "L. Balbo",
+     "S. Seidl",
+     "V. Matoshi",
+     "O. Diakité"
+    ]
+   }
+  },
   "ou": [
    0.6619718309859154,
    0.3380281690140845
@@ -497,7 +510,40 @@
     "Y. Yazici"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "Žan-Luk Leban",
+     "M. Ivanšek",
+     "Ł. Bejger",
+     "Ž. Žužek",
+     "M. Avdyli",
+     "S. Sešlar",
+     "M. Zabukovnik",
+     "M. Kvesić",
+     "V. Tusha",
+     "A. Kučys",
+     "B. Verbič"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "S. Ortega",
+     "M. Saliakas",
+     "P. Retsos",
+     "L. Pirola",
+     "N. Tiknizyan",
+     "R. Freuler",
+     "Gustavo Sá",
+     "Gelson Martins",
+     "Jota Silva",
+     "K. Fortounis",
+     "R. Yaremchuk"
+    ]
+   }
+  },
   "ou": [
    0.5725190839694657,
    0.4274809160305344
@@ -566,7 +612,40 @@
     "E. Zhegrova"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "M. Wolff",
+     "G. Mizrahi",
+     "M. Vítor",
+     "I. Nachmias",
+     "Pedro Amador",
+     "A. Forson",
+     "N. Yehoshua",
+     "E. Peretz",
+     "M. Abu Rumi",
+     "I. Zlatanović",
+     "Z. Ahmed"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Neto",
+     "F. Gatti",
+     "J. Lucumí",
+     "Bremer",
+     "Z. Çelik",
+     "Douglas Luiz",
+     "P. Sarr",
+     "A. Cambiaso",
+     "J. Ekhator",
+     "N. González",
+     "R. Kolo Muani"
+    ]
+   }
+  },
   "ou": [
    0.6643356643356644,
    0.3356643356643357
@@ -636,7 +715,40 @@
     "I. Sarr"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "S. Abramowicz",
+     "N. Wojtuszek",
+     "A. Konstantopoulos",
+     "Y. Kobayashi",
+     "Guilherme Manuel Serrão Montóia",
+     "K. Jóźwiak",
+     "T. Romanczuk",
+     "A. Klynge",
+     "K. Szmyt",
+     "O. Sow",
+     "N. Prelec"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "D. Henderson",
+     "T. Tomiyasu",
+     "A. Disasi",
+     "H. Ahanor",
+     "A. Khalaili",
+     "W. Hughes",
+     "Q. Timber",
+     "D. McNeil",
+     "D. Osorio",
+     "E. Nketiah",
+     "J. Strand Larsen"
+    ]
+   }
+  },
   "ou": [
    0.5601023017902813,
    0.43989769820971864
@@ -697,7 +809,40 @@
     "A. Nunez"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "J. de Lange",
+     "K. Bezahaf",
+     "C. Egan-Riley",
+     "N. Aguerd",
+     "U. Garcia",
+     "T. Nnadi",
+     "H. Abdelli",
+     "K. Abdallah",
+     "A. Gomes",
+     "A. Harit",
+     "A. Gouiri"
+    ]
+   },
+   "away": {
+    "formation": "3-4-3",
+    "xi": [
+     "I. Radu",
+     "Javi Rodríguez",
+     "S. Cáceres",
+     "Marcos Alonso",
+     "Sergio Carreira",
+     "Hugo Burcio",
+     "I. Moriba",
+     "Javi Galán",
+     "Pablo Durán",
+     "Borja Iglesias",
+     "W. Swedberg"
+    ]
+   }
+  },
   "ou": [
    0.4910025706940874,
    0.5089974293059126
@@ -771,7 +916,40 @@
     "D. Murray"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "Fabiano",
+     "L. Négo",
+     "S. Coulibaly",
+     "J. Balkovec",
+     "J. Duverne",
+     "Ewandro",
+     "P. Andreou",
+     "M. Marić",
+     "J. Montnor",
+     "L. Diony",
+     "M. Tankovic"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "S. Johnstone",
+     "Colby Donovan",
+     "C. Carter-Vickers",
+     "L. Scales",
+     "K. Tierney",
+     "A. Oxlade-Chamberlain",
+     "C. McGregor",
+     "Yang Hyun-Jun",
+     "B. Nygren",
+     "Jota",
+     "C. Durán"
+    ]
+   }
+  },
   "ou": [
    0.6029776674937966,
    0.39702233250620345
@@ -840,7 +1018,40 @@
     "J. Misic"
    ]
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "Kilian Belazzoug",
+     "B. Reynolds",
+     "C. Cresswell",
+     "Gonçalo Oliveira",
+     "M. Nagida",
+     "S. Szymański",
+     "V. Rongier",
+     "A. Thomasson",
+     "A. Nordin",
+     "E. Lepaul",
+     "B. Dia"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "D. Kotarski",
+     "M. Valinčić",
+     "N. Galešić",
+     "S. McKenna",
+     "Olof Matteo Perez Vinlöf",
+     "L. Kačavenda",
+     "K. Kravtsov",
+     "L. Stojković",
+     "Dani Rodríguez",
+     "D. Beljo",
+     "A. Hoxha"
+    ]
+   }
+  },
   "ou": [
    0.6572769953051644,
    0.34272300469483574
@@ -894,7 +1105,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "S. Nilsen",
+     "L. Cornic",
+     "N. Kasanwirjo",
+     "V. Dragsnes",
+     "J. Soltvedt",
+     "K. Ingason",
+     "N. Jensen Wassberg",
+     "E. Guðmundsson",
+     "U. Mathisen",
+     "N. Holm",
+     "N. Castro"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Bernardo Fontes",
+     "Diogo Travassos",
+     "A. Barišić",
+     "Sergio Barcia",
+     "A. Bajrami",
+     "E. Tıknaz",
+     "João Moutinho",
+     "Pau Victor",
+     "Ricardo Horta",
+     "Gabri Martínez",
+     "Fran Navarro"
+    ]
+   }
+  },
   "ou": [
    0.6352657004830918,
    0.3647342995169083
@@ -948,7 +1192,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "R. Rúnarsson",
+     "R. Huescas",
+     "J. Suzuki",
+     "F. Beijmo",
+     "M. López",
+     "M. Emil Madsen",
+     "W. Clem",
+     "T. Maseko",
+     "M. Elyounoussi",
+     "Robert",
+     "A. Cornelius"
+    ]
+   },
+   "away": {
+    "formation": "3-5-2",
+    "xi": [
+     "D. von Ballmoos",
+     "A. Papadopoulos",
+     "D. Kelvin",
+     "J. Bichsel",
+     "M. Zanotti",
+     "Y. Cimignani",
+     "Daniel Dos Santos",
+     "U. Bislimi",
+     "Martim Marques",
+     "D. Moncada",
+     "B. Castro"
+    ]
+   }
+  },
   "ou": [
    0.5298701298701299,
    0.4701298701298701
@@ -1002,7 +1279,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "M. Backhaus",
+     "L. Kübler",
+     "M. Ginter",
+     "P. Lienhart",
+     "J. Makengo",
+     "R. Yamamoto",
+     "M. Eggestein",
+     "Cyriaque Kalou Irié",
+     "Y. Suzuki",
+     "V. Grifo",
+     "I. Matanović"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "Iñaki Peña",
+     "D. Calabria",
+     "S. de Vrij",
+     "E. Palmer-Brown",
+     "V. Kristiansen",
+     "Adriano Jagušić",
+     "I. Louza",
+     "K. Kangwa",
+     "V. Taborda",
+     "E. Rastoder",
+     "F. Pellistri"
+    ]
+   }
+  },
   "ou": [
    0.5489690721649485,
    0.4510309278350516
@@ -1056,7 +1366,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "David Soria",
+     "Andrés García",
+     "S. Boselli",
+     "Z. Romero",
+     "Davinchi",
+     "Ramón Terrats",
+     "Francho Serrano",
+     "Mario Martín",
+     "Iván Azón",
+     "E. Ünal",
+     "M. Satriano"
+    ]
+   },
+   "away": {
+    "formation": "3-5-1-1",
+    "xi": [
+     "Javi Díaz",
+     "Robin Hugues Lafarge",
+     "Álex Sánchez",
+     "Habib Hernandez Anwar",
+     "M. Pochettino",
+     "L. Diaby",
+     "Víctor Alonso",
+     "David López",
+     "J. Torres",
+     "Pablo Serafín",
+     "Faysal Chouaib"
+    ]
+   }
+  },
   "ou": [
    0.5644329896907216,
    0.43556701030927836
@@ -1110,7 +1453,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "G. Makaridze",
+     "Z. Natchkebia",
+     "A. Amisulashvili",
+     "V. Selimović",
+     "J. Jinjolava",
+     "N. Dadiani",
+     "G. Kutsia",
+     "B. Kardava",
+     "Lucas Brune",
+     "A. Dzagania",
+     "N. Sikharulashvili"
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Matheus",
+     "M. Gashtarov",
+     "S. Gudelj",
+     "Y. Nakayama",
+     "O. Bukari",
+     "Tomás Händel",
+     "R. Krunić",
+     "V. Kostov",
+     "V. Lučić",
+     "M. Ivanić",
+     "M. Arnautović"
+    ]
+   }
+  },
   "ou": [
    0.5909090909090909,
    0.40909090909090917
@@ -1164,7 +1540,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "H. Riihimäki",
+     "K. Adams",
+     "T. Hämäläinen",
+     "A. Lötjönen",
+     "C. Antwi",
+     "P. Pennanen",
+     "V. Gasc",
+     "J. Luyeye-Lutumba",
+     "T. Jyry",
+     "J. Eskesen",
+     "P. Parzyszek"
+    ]
+   },
+   "away": {
+    "formation": "5-3-2",
+    "xi": [
+     "F. Lapoukhov",
+     "Tamimou Ouorou",
+     "Dinis Almeida",
+     "J. Gbamin",
+     "Facundo Santiago Rodríguez",
+     "Á. Martino",
+     "M. Ebong",
+     "S. Sensi",
+     "Bruno Jordão",
+     "S. Godoy",
+     "I. Pittas"
+    ]
+   }
+  },
   "ou": [
    0.5440414507772021,
    0.4559585492227979
@@ -1218,7 +1627,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "5-3-2",
+    "xi": [
+     "J. Hankins",
+     "J. Eersteling",
+     "G. Cardozo",
+     "G. Torrilla",
+     "Christian Rutjens",
+     "Nano",
+     "Mandi",
+     "Toni García",
+     "Álex Mula",
+     "Yussef Flalhi Idrissi",
+     "K. Gómez"
+    ]
+   },
+   "away": {
+    "formation": "3-4-3",
+    "xi": [
+     "E. Ólafsson",
+     "O. Diao",
+     "M. Erlić",
+     "M. Bech",
+     "A. Ndiaye",
+     "P. Bravo",
+     "K. WÃ¤tjen",
+     "V. Bak Jensen",
+     "M. Rajović",
+     "F. Etim",
+     "Mikel Johan Gogorza Krüger-Johnsen"
+    ]
+   }
+  },
   "ou": [
    0.6611764705882353,
    0.33882352941176475
@@ -1272,7 +1714,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "F. Orols",
+     "M. Toņiševs",
+     "K. Wassom",
+     "Paulo",
+     "A. Salazar",
+     "A. Ankrah",
+     "O. Galo",
+     "M. Diop",
+     "S. Oulad M&apos;Hand",
+     "Samuel Pedro",
+     "M. Badamosi"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "M. Sportiello",
+     "D. Zappacosta",
+     "G. Scalvini",
+     "S. Kolašinac",
+     "L. Bernasconi",
+     "G. Gaetano",
+     "Éderson",
+     "E. Elmas",
+     "C. De Ketelaere",
+     "J. Rowe",
+     "G. Scamacca"
+    ]
+   }
+  },
   "ou": [
    0.6059850374064838,
    0.3940149625935162
@@ -1326,7 +1801,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "A. Onana",
+     "Wagner Pina",
+     "S. Akaydin",
+     "C. Özkacar",
+     "M. Eskihellaç",
+     "M. Kabasakal",
+     "B. Mendy",
+     "E. Muçi",
+     "Mohamed Salah",
+     "P. Onuachu",
+     "N. Saviolo"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "K. Mihelak",
+     "V. Tchanturishvili",
+     "N. Tekijaški",
+     "D. Pavlović",
+     "J. Sláma",
+     "R. Sedláček",
+     "N. Okeke",
+     "G. Kuol",
+     "J. Suchan",
+     "M. Polidar",
+     "L. Jawo"
+    ]
+   }
+  },
   "ou": [
    0.6301703163017031,
    0.3698296836982968
