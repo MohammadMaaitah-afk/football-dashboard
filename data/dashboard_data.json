@@ -54,146 +54,6 @@
   }
  },
  {
-  "league": "الدوري الليبي",
-  "type": "arab",
-  "en": "Libya Premier League",
-  "id": 1649309,
-  "kickoff": "2026-12-11T16:30:00+03:00",
-  "home": "Al-Sharara",
-  "away": "Al Ta'awon",
-  "p": [
-   0.0756768752774079,
-   0.24208462790353602,
-   0.6822384968190561
-  ],
-  "source": "متوسط 1 شركات",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": [
-   0.30769230769230765,
-   0.6923076923076923
-  ],
-  "btts": [
-   0.24444444444444438,
-   0.7555555555555555
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 11.9,
-    "edge": -0.09944518419884585
-   },
-   {
-    "book": "1xBet",
-    "odd": 3.72,
-    "edge": -0.09944518419884596
-   },
-   {
-    "book": "1xBet",
-    "odd": 1.32,
-    "edge": -0.09944518419884585
-   }
-  ],
-  "nbooks": 1,
-  "move": {
-   "diff": [
-    0.0,
-    0.0,
-    0.0
-   ],
-   "since": "11/12 19:16"
-  }
- },
- {
-  "league": "الدوري السعودي",
-  "type": "arab",
-  "en": "Saudi-Arabia Pro League",
-  "id": 1603103,
-  "kickoff": "2026-12-11T17:50:00+03:00",
-  "home": "Al Kholood",
-  "away": "Al-Hilal Saudi FC",
-  "p": [
-   0.0859543682877359,
-   0.12553861684129847,
-   0.7885070148709656
-  ],
-  "source": "Pinnacle",
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "Hamed Abdullah Yousef",
-     "Ramzi Solan",
-     "E. Utkus",
-     "Mansour Camara",
-     "S. Pinas",
-     "Iker Kortajarena",
-     "S. Cissé",
-     "Abdulrahman Al Dosari",
-     "A. Essomba",
-     "J. Domingues",
-     "Coba"
-    ]
-   },
-   "away": {
-    "formation": "4-4-2",
-    "xi": [
-     "Y. Bounou",
-     "Mohammed Mater Mohsin Mahzari",
-     "K. Koulibaly",
-     "Yusuf Akçiçek",
-     "T. Hernández",
-     "S. Milinković-Savić",
-     "Mohamed Kanno",
-     "Rúben Neves",
-     "Salem Al Dawsari",
-     "Gabriel Martinelli",
-     "O. Watkins"
-    ]
-   }
-  },
-  "ou": [
-   0.6689976689976691,
-   0.331002331002331
-  ],
-  "btts": [
-   0.4882665092423261,
-   0.5117334907576738
-  ],
-  "best": [
-   {
-    "book": "1xBet",
-    "odd": 12.8,
-    "edge": 0.10021591408301944
-   },
-   {
-    "book": "Pinnacle",
-    "odd": 7.6,
-    "edge": -0.04590651200613172
-   },
-   {
-    "book": "Betano",
-    "odd": 1.26,
-    "edge": -0.006481161262583246
-   }
-  ],
-  "nbooks": 9,
-  "live": {
-   "st": "2H",
-   "min": 90,
-   "gh": 1,
-   "ga": 2,
-   "at": "2026-12-11T16:45:41.318640+00:00"
-  }
- },
- {
   "league": "الدوري العُماني",
   "type": "arab",
   "en": "Oman Professional League",
@@ -314,11 +174,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "1H",
+   "st": "HT",
    "min": 45,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-11T16:45:41.318640+00:00"
+   "at": "2026-12-11T17:01:15.317469+00:00"
   }
  },
  {
@@ -401,10 +261,10 @@
   "nbooks": 8,
   "live": {
    "st": "1H",
-   "min": 13,
+   "min": 29,
    "gh": 0,
    "ga": 0,
-   "at": "2026-12-11T16:45:41.318640+00:00"
+   "at": "2026-12-11T17:01:15.317469+00:00"
   }
  },
  {
@@ -425,7 +285,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "M. Hadid",
+     "S. Radouani",
+     "C. Malone",
+     "H. Loucif",
+     "A. Abada",
+     "G. Likonza",
+     "Z. Draoui",
+     "F. Boulaya",
+     "A. Benguit",
+     "A. Khaldi",
+     "ghiles guenaoui"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "kamel soufi",
+     "M. Hadded",
+     "abderrahim hamra",
+     "O. Kaddour",
+     "A. Kerroum",
+     "B. Benkhedim",
+     "Ousmane coumbassa",
+     "O. Embarek",
+     "abdelaziz mouley",
+     "E. Matouti",
+     "I. Saâdi"
+    ]
+   }
+  },
   "ou": [
    0.36724565756823824,
    0.6327543424317617
@@ -479,7 +372,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "P. Rajković",
+     "Muhannad Al Shanqiti",
+     "Danilo Pereira",
+     "Ahmed Sharahili",
+     "F. Abdi",
+     "Mukhtar Ali",
+     "H. Aouar",
+     "D. Lopy",
+     "Marwan Al Sahafi",
+     "G. Ilenikhena",
+     "S. Bergwijn"
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "É. Mendy",
+     "Mohammed Yousef",
+     "M. Demiral",
+     "Mohammed Bakor",
+     "Saad Yaslam",
+     "V. Atangana Edoa",
+     "Ziyad Al Johani",
+     "E. Spertsyan",
+     "Trincão",
+     "I. Toney",
+     "Galeno"
+    ]
+   }
+  },
   "ou": [
    0.6188118811881189,
    0.38118811881188125
