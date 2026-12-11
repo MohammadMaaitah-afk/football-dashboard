@@ -46,10 +46,10 @@
   "nbooks": 7,
   "live": {
    "st": "2H",
-   "min": 68,
-   "gh": 0,
+   "min": 83,
+   "gh": 1,
    "ga": 1,
-   "at": "2026-12-11T15:45:51.435922+00:00"
+   "at": "2026-12-11T16:01:14.551581+00:00"
   }
  },
  {
@@ -131,11 +131,11 @@
   ],
   "nbooks": 9,
   "live": {
-   "st": "HT",
-   "min": 45,
+   "st": "2H",
+   "min": 46,
    "gh": 1,
    "ga": 0,
-   "at": "2026-12-11T15:45:51.435922+00:00"
+   "at": "2026-12-11T16:01:14.551581+00:00"
   }
  },
  {
@@ -183,13 +183,12 @@
    }
   ],
   "nbooks": 9,
-  "move": {
-   "diff": [
-    -0.015219849062476531,
-    0.017788520195292756,
-    -0.002568671132816197
-   ],
-   "since": "10/12 22:01"
+  "live": {
+   "st": "1H",
+   "min": 1,
+   "gh": 0,
+   "ga": 0,
+   "at": "2026-12-11T16:01:14.551581+00:00"
   }
  },
  {
@@ -210,7 +209,40 @@
    "home": [],
    "away": []
   },
-  "lineups": null,
+  "lineups": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "Laith Sajid Qasim Al-Maliki",
+     "Y. Al Alousi",
+     "Kerrar Amer",
+     "Ayoub Mouddne",
+     "Mohammad Abu Hasheesh",
+     "Amouri Eidan",
+     "daniel ajibola",
+     "Ahmed Hasan Al Reeshawee",
+     "Saadeh",
+     "Wakaa Rammdan",
+     "Moamel Abdulridha Ogaili"
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Mohammed",
+     "Karrar Saad",
+     "C. Karaboue",
+     "A. J. Khalaf",
+     "Hussein Amer Ojaimi",
+     "Mohammed Mezher",
+     "K Al-Mukhtar",
+     "Muntadher Abdulameer Alhasan",
+     "Alaa Abdul-Zahra",
+     "Aziz Chtioui",
+     "Ali Yousif Hashim"
+    ]
+   }
+  },
   "ou": [
    0.49595687331536387,
    0.5040431266846361
