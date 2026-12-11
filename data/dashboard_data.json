@@ -4189,27 +4189,6 @@
   "move": null
  },
  {
-  "league": "الدوري الكويتي",
-  "type": "arab",
-  "en": "Kuwait Premier League",
-  "id": 1634799,
-  "kickoff": "2026-12-13T19:35:00+03:00",
-  "home": "Al Sahel",
-  "away": "Al Jahra",
-  "p": null,
-  "source": null,
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": null,
-  "btts": null,
-  "best": null,
-  "nbooks": 0,
-  "move": null
- },
- {
   "league": "الدوري الإيطالي",
   "type": "top",
   "en": "Serie A",
@@ -4745,6 +4724,27 @@
    ],
    "since": "11/12 00:01"
   }
+ },
+ {
+  "league": "الدوري الكويتي",
+  "type": "arab",
+  "en": "Kuwait Premier League",
+  "id": 1634799,
+  "kickoff": "2026-12-14T19:35:00+03:00",
+  "home": "Al Sahel",
+  "away": "Al Jahra",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
  },
  {
   "league": "الدوري الإيطالي",
