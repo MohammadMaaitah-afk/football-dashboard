@@ -4921,6 +4921,27 @@
   "move": null
  },
  {
+  "league": "الدوري اللبناني",
+  "type": "arab",
+  "en": "Lebanon Premier League",
+  "id": 1642097,
+  "kickoff": "2026-12-14T15:15:00+03:00",
+  "home": "Al Ansar",
+  "away": "Shabab Al Ghazieh",
+  "p": null,
+  "source": null,
+  "out": {
+   "home": [],
+   "away": []
+  },
+  "lineups": null,
+  "ou": null,
+  "btts": null,
+  "best": null,
+  "nbooks": 0,
+  "move": null
+ },
+ {
   "league": "الدوري الليبي",
   "type": "arab",
   "en": "Libya Premier League",
@@ -5261,27 +5282,6 @@
    ],
    "since": "11/12 00:01"
   }
- },
- {
-  "league": "الدوري اللبناني",
-  "type": "arab",
-  "en": "Lebanon Premier League",
-  "id": 1642097,
-  "kickoff": "2026-12-14T22:45:00+03:00",
-  "home": "Al Ansar",
-  "away": "Shabab Al Ghazieh",
-  "p": null,
-  "source": null,
-  "out": {
-   "home": [],
-   "away": []
-  },
-  "lineups": null,
-  "ou": null,
-  "btts": null,
-  "best": null,
-  "nbooks": 0,
-  "move": null
  },
  {
   "league": "الدوري الإنجليزي",
